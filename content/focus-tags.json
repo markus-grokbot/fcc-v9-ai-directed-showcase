@@ -1,0 +1,14 @@
+{
+  "_note": "Focus tags for per-application deep links (?focus=typescript on the project-repos page). A repository matches when its stack list contains one of the tag's stack names (case-insensitive). Certificates shown are the ones of the listed section codes. Keep tags short and lower case; applications.focus in the progress database must be one of these.",
+  "tags": [
+    { "tag": "html-css", "label": "HTML and CSS", "stack": ["HTML", "CSS"], "sections": ["RWD"] },
+    { "tag": "javascript", "label": "JavaScript", "stack": ["JavaScript", "Node.js"], "sections": ["JS"] },
+    { "tag": "typescript", "label": "TypeScript", "stack": ["TypeScript"], "sections": ["FEDL"] },
+    { "tag": "react", "label": "React", "stack": ["React"], "sections": ["FEDL"] },
+    { "tag": "python", "label": "Python", "stack": ["Python", "FastAPI"], "sections": ["PY"] },
+    { "tag": "sql", "label": "SQL and PostgreSQL", "stack": ["SQL", "PostgreSQL"], "sections": ["RDB"] },
+    { "tag": "api", "label": "APIs and back end", "stack": ["FastAPI", "Express", "Node.js", "MCP"], "sections": ["BEDA"] },
+    { "tag": "csharp", "label": "C#", "stack": ["C#"], "sections": ["CS"] },
+    { "tag": "accessibility", "label": "Accessibility", "stack": [], "sections": ["RWD"] }
+  ]
+}

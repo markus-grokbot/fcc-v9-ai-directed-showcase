@@ -276,6 +276,10 @@ h3 {
   vertical-align: top;
 }
 
+.table-wrap {
+  overflow-x: auto;
+}
+
 .sheet caption {
   text-align: left;
   margin-bottom: var(--space-2);
@@ -283,6 +287,11 @@ h3 {
 }
 
 @media (max-width: 48rem) {
+  .sheet th,
+  .sheet td {
+    padding: var(--space-1);
+  }
+
   .gallery {
     grid-template-columns: 1fr;
   }

@@ -1,6 +1,8 @@
 {
-  "note": "Only these exact URLs (or FCC certificate URLs for this profile) may appear in public content. Add a repo here deliberately, one at a time. Course submission repos are concept sources, not links (D-28), so none are listed. The XERJ contributor page is listed as an external quality signal (D-33). The flywheel repository is listed for section 11 and the project-repos page (D-39, D-44).",
+  "note": "Only these exact URLs (or FCC certificate URLs for this profile) may appear in public content. Add a repo here deliberately, one at a time. Course submission repos are concept sources, not links (D-28), so none are listed. The XERJ contributor page is listed as an external quality signal (D-33). The flywheel repository is listed for section 11 and the project-repos page (D-39, D-44). The test workflow page and its badge are listed for the start page and the README (D-45).",
   "certPrefix": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/",
+  "workflowUrl": "https://github.com/markus-grokbot/fcc-v9-ai-directed-showcase/actions/workflows/pages.yml",
+  "badgeUrl": "https://github.com/markus-grokbot/fcc-v9-ai-directed-showcase/actions/workflows/pages.yml/badge.svg",
   "urls": [
     "https://github.com/MarkusIsaksson1982/ops-pack-demo",
     "https://github.com/MarkusIsaksson1982/desk-and-room",
@@ -25,6 +27,8 @@
     "https://github.com/MarkusIsaksson1982/rag-vector-eval",
     "https://github.com/MarkusIsaksson1982/agent-trace-evals",
     "https://github.com/MarkusIsaksson1982/hybrid-audit-ts",
-    "https://github.com/MarkusIsaksson1982/polyglot-adapters"
+    "https://github.com/MarkusIsaksson1982/polyglot-adapters",
+    "https://github.com/markus-grokbot/fcc-v9-ai-directed-showcase/actions/workflows/pages.yml",
+    "https://github.com/markus-grokbot/fcc-v9-ai-directed-showcase/actions/workflows/pages.yml/badge.svg"
   ]
 }

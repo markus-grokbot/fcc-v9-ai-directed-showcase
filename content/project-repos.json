@@ -233,5 +233,13 @@
         "en": "PHP and C#/.NET adapters, plus a small ASP.NET API and a plain JavaScript page, for the same Python-centred workflow so the same idea can be called from more than one language."
       }
     }
+  ],
+  "gaps": [
+    {
+      "section": "JS",
+      "note": {
+        "en": "No repository on this page is mainly JavaScript yet. A piece built for a specific application will fill this gap."
+      }
+    }
   ]
 }

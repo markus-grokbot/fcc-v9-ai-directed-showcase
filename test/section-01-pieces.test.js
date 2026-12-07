@@ -45,7 +45,7 @@ test('structure: doctype, language, meta, title, skip link, landmarks, one h1, s
     assert.match(html, /<nav\b/, slug)
     assert.match(html, /<main\b[^>]*id="main"[^>]*tabindex="-1"/, slug)
     assert.match(html, /<footer\b/, slug)
-    const links = [...html.matchAll(/<link\b[^>]*>/gi)].map((m) => m[0])
+    const links = [...html.matchAll(/<link\b[^>]*>/gi)].map((m) => m[0]).filter((link) => /rel="stylesheet"/.test(link))
     assert.ok(links.length >= 2, slug)
     assert.match(links[0], /href="\.\.\/\.\.\/styles\/tokens\.css"/, slug)
     assert.match(links[1], /href="\.\.\/workshop\.css"/, slug)

@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="data:,"><meta name="description" content="Workshop ledger and stock: a small piece in a showcase that follows freeCodeCamp study order, with synthetic data.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Workshop ledger and stock</title>
 <link rel="stylesheet" href="../../styles/tokens.css">
@@ -21,7 +22,7 @@
 </nav>
 </header>
 <main id="main" class="wrap" tabindex="-1">
-<h1>Workshop ledger and stock</h1>
+<h1>Workshop ledger and stock</h1><p id="load-error" role="alert"></p>
 <label for="filter">Show status</label><select id="filter"><option value="all">All</option><option>in stock</option><option>low</option><option>out</option></select><div class="table-wrap"><table><caption>Materials on the rack</caption><thead><tr><th scope="col">Material</th><th scope="col">Unit</th><th scope="col">Quantity</th><th scope="col">Status</th></tr></thead><tbody id="stock"></tbody></table></div><form id="change" action="#" method="get"><label for="item">Material</label><select id="item"></select><label for="qty">Quantity</label><input id="qty" type="number" min="1" step="1" required><label for="action">Action</label><select id="action"><option value="issue">Issue</option><option value="receive">Receive</option></select><button type="submit">Update stock</button></form><p id="error" aria-live="polite"></p>
 <p><a href="../../01-responsive-web-design/stock-list/">Related section 1 page</a></p>
 </main>

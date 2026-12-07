@@ -16,6 +16,7 @@ test('the built app has an index.html with relative asset paths only', async () 
   const html = await readFile(path.join(app, 'index.html'), 'utf8');
   assert.match(html, /<title>[^<]+<\/title>/);
   for (const match of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
+    if (match[1].startsWith('data:')) continue; // inline icon
     assert.match(match[1], /^\.\//, `asset path ${match[1]} must be relative`);
     assert.ok(await exists(path.join(app, match[1])), match[1]);
   }

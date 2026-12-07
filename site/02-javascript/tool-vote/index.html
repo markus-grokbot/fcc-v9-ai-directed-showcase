@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="data:,"><meta name="description" content="Next-tool vote: a small piece in a showcase that follows freeCodeCamp study order, with synthetic data.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Next-tool vote</title>
 <link rel="stylesheet" href="../../styles/tokens.css">
@@ -21,8 +22,8 @@
 </nav>
 </header>
 <main id="main" class="wrap" tabindex="-1">
-<h1>Next-tool vote</h1>
-<form id="vote"><fieldset><legend>Choose the next tool</legend><div id="options"></div></fieldset><button type="submit">Cast vote</button></form><p id="message" aria-live="polite"></p><ul id="results"></ul>
+<h1>Next-tool vote</h1><p id="load-error" role="alert"></p>
+<form id="vote"><fieldset><legend>Choose the next tool</legend><div id="options"></div></fieldset><button type="submit">Cast vote</button></form><p id="message" aria-live="polite"></p><ul id="results" aria-live="polite" aria-label="Vote tally"></ul>
 <p><a href="../../01-responsive-web-design/tool-cards/">Related section 1 page</a></p>
 </main>
 <footer class="site-footer">

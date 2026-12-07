@@ -45,6 +45,7 @@ export function ShopFloor() {
           {notice}
         </p>
       ) : null}
+      <div className="table-wrap" role="region" aria-label="Materials table" tabIndex={0}>
       <table className="sheet">
         <caption>Materials through the stock ledger</caption>
         <thead>
@@ -75,6 +76,7 @@ export function ShopFloor() {
           ))}
         </tbody>
       </table>
+      </div>
       <form
         className="stack"
         onSubmit={(event) => {

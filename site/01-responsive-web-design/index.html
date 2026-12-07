@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>1. Responsive Web Design</title><link rel="stylesheet" href="../styles/tokens.css"><style>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="description" content="The workshop&#39;s public face: a job request form, a handbook, a stock list, tool cards and an open-day page. All static HTML and CSS."><meta name="viewport" content="width=device-width, initial-scale=1"><title>1. Responsive Web Design</title><link rel="stylesheet" href="../styles/tokens.css"><style>
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--type-base)/1.6 var(--font-sans); }
 a { color: var(--color-green); }
@@ -45,6 +45,16 @@ nav.pager { display: flex; justify-content: space-between; margin-top: var(--spa
 .paths { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-4); margin-block: var(--space-4); }
 .repo-groups { display: grid; gap: var(--space-8); }
 .repo { margin: 0; }
+.quick { display: grid; gap: var(--space-3); margin-block: var(--space-4); }
+.quick dt { font-weight: 700; }
+.quick dd { margin: 0; }
+.focus-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; list-style: none; }
+.focus-tags a[aria-current] { color: var(--color-bg); background: var(--color-green); border-radius: var(--radius-sm); padding: 0 var(--space-2); text-decoration: none; }
+.focus-bar { border: 1px solid var(--color-green); border-radius: var(--radius-md); padding: var(--space-3); margin-block: var(--space-4); }
+.checklist { padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+.checklist li { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: baseline; }
+.figure { font-size: var(--type-xl); font-weight: 700; margin: 0; }
+progress { accent-color: var(--color-green); width: min(24rem, 100%); }
 </style></head><body><a class="skip" href="#main">Skip to main content</a><header><nav aria-label="Showcase navigation"><a href="../">Full-stack showcase</a></nav></header><main id="main" tabindex="-1"><p><a href="../">Back to the showcase</a></p>
 <h1>1. Responsive Web Design</h1>
 <p><a class="meta" href="https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/responsive-web-design-v9">Earned 2026-11-30 — Verify</a></p>

@@ -40,20 +40,22 @@ const token = login.body.token;
 for (const [method, path, body] of [['POST', '/api/lend', { tool: 'Saw', borrower: 'bench worker' }], ['GET', '/api/lend'], ['DELETE', '/api/lend/Saw']]) {
   sections.push({ method, path, ...(await call(method, path, body, token)) });
 }
-const docs = sections.map(item => `<section><h2>${item.method} ${escapeText(item.path)}</h2><p>Status: ${item.status}</p><pre><code>${escapeText(JSON.stringify(item.body, null, 2) ?? '')}</code></pre></section>`).join('\n');
+const docs = sections.map(item => `<section><h2>${item.method} ${escapeText(item.path)}</h2><p>Status: ${item.status}</p><pre tabindex="0"><code>${escapeText(JSON.stringify(item.body, null, 2) ?? '')}</code></pre></section>`).join('\n');
 const html = `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Section 6 API reference</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Recorded requests and responses from the section 6 workshop API, generated from the code and its test data.">
   <link rel="stylesheet" href="../../styles/tokens.css">
   <style>
-    body { color: var(--color-text); background: var(--color-background); font-family: var(--font-body); font-size: var(--type-body); margin: var(--space-4); }
-    a { color: var(--color-link); }
+    body { color: var(--color-text); background: var(--color-bg); font-family: var(--font-sans); font-size: var(--type-base); margin: var(--space-4); }
+    a { color: var(--color-green); }
     main { max-width: 56rem; margin: 0 auto; }
-    section { border-radius: var(--radius-medium); padding: var(--space-3); margin-block: var(--space-3); border: 1px solid var(--color-border); }
-    pre { overflow-x: auto; padding: var(--space-2); background: var(--color-surface); }
+    section { border-radius: var(--radius-md); padding: var(--space-3); margin-block: var(--space-3); border: 1px solid var(--color-line-strong); }
+    pre { overflow-x: auto; padding: var(--space-2); background: var(--color-panel); }
   </style>
 </head>
 <body>

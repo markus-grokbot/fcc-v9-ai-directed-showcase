@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="data:,"><meta name="description" content="Bench timer pads: a small piece in a showcase that follows freeCodeCamp study order, with synthetic data.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bench timer pads</title>
 <link rel="stylesheet" href="../../styles/tokens.css">
@@ -21,8 +22,8 @@
 </nav>
 </header>
 <main id="main" class="wrap" tabindex="-1">
-<h1>Bench timer pads</h1>
-<label for="job">Job</label><input id="job" value="shelf"><div id="pads"></div><button id="stop" type="button">Stop step</button><ul id="log"></ul><h2>Job durations</h2><table><thead><tr><th>Job</th><th>Start</th><th>Minutes</th><th>End</th></tr></thead><tbody id="jobs"></tbody></table><p>Sound is left out on purpose.</p>
+<h1>Bench timer pads</h1><p id="load-error" role="alert"></p>
+<label for="job">Job</label><input id="job" value="shelf"><div id="pads"></div><button id="stop" type="button">Stop step</button><ul id="log" aria-live="polite" aria-label="Step log"></ul><h2>Job durations</h2><table><caption>Jobs from the shared workshop data</caption><thead><tr><th scope="col">Job</th><th scope="col">Start</th><th scope="col">Minutes</th><th scope="col">End</th></tr></thead><tbody id="jobs"></tbody></table><p>Sound is left out on purpose.</p>
 <p><a href="../../01-responsive-web-design/handbook/">Related section 1 page</a></p>
 </main>
 <footer class="site-footer">

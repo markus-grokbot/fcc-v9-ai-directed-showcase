@@ -1,0 +1,46 @@
+{
+  "_note": "Source rows for the progress-tracking database in section 5 (sections/05-relational-databases/progress.sql). make_progress_seed.py turns these rows, content/fcc-extract.json and the showcase content files into progress_seed.sql, and the start page derives its progress display from the same rows with src/progress.js. The cycle is 12 applications in December 2026; each application is 1/12 of the cycle; an application's share is its closed improvements divided by its checklist (every improvement that is not dropped). No company names or job ads are stored here: an application is an open slot until an ad is picked.",
+  "cycle": { "month": "2026-12", "slots": 12 },
+  "applications": [
+    { "slot": 1, "status": "open", "title": null, "focus": null, "chosenOn": null },
+    { "slot": 2, "status": "open", "title": null, "focus": null, "chosenOn": null },
+    { "slot": 3, "status": "open", "title": null, "focus": null, "chosenOn": null },
+    { "slot": 4, "status": "open", "title": null, "focus": null, "chosenOn": null },
+    { "slot": 5, "status": "open", "title": null, "focus": null, "chosenOn": null },
+    { "slot": 6, "status": "open", "title": null, "focus": null, "chosenOn": null },
+    { "slot": 7, "status": "open", "title": null, "focus": null, "chosenOn": null },
+    { "slot": 8, "status": "open", "title": null, "focus": null, "chosenOn": null },
+    { "slot": 9, "status": "open", "title": null, "focus": null, "chosenOn": null },
+    { "slot": 10, "status": "open", "title": null, "focus": null, "chosenOn": null },
+    { "slot": 11, "status": "open", "title": null, "focus": null, "chosenOn": null },
+    { "slot": 12, "status": "open", "title": null, "focus": null, "chosenOn": null }
+  ],
+  "siteItems": [
+    { "id": "site-whole", "title": "The published site (all pages)", "path": "" },
+    { "id": "site-start-page", "title": "Start page", "path": "" },
+    { "id": "site-project-repos", "title": "Project repos page", "path": "project-repos/" },
+    { "id": "site-not-found", "title": "404 page", "path": "404.html" },
+    { "id": "site-readme", "title": "Repository README", "path": "" }
+  ],
+  "requirements": [
+    { "id": 1, "application": 1, "kind": "baseline", "name": "Works in browsers and on phones, passes accessibility and Lighthouse checks", "focus": "accessibility" },
+    { "id": 2, "application": 1, "kind": "baseline", "name": "Errors and missing pages explain themselves and keep their styling", "focus": "javascript" },
+    { "id": 3, "application": 1, "kind": "baseline", "name": "A reader understands what the site is in 30 seconds", "focus": null },
+    { "id": 4, "application": 1, "kind": "baseline", "name": "Unbuilt sections do not crowd the page", "focus": null },
+    { "id": 5, "application": 1, "kind": "baseline", "name": "A JavaScript project is visible in the repo path", "focus": "javascript" },
+    { "id": 6, "application": 1, "kind": "baseline", "name": "An application can link to a view filtered to its stack", "focus": null },
+    { "id": 7, "application": 1, "kind": "pending", "name": "Stack gaps named by the chosen ad", "focus": null }
+  ],
+  "improvements": [
+    { "id": 1, "application": 1, "requirement": 1, "item": "site-whole", "scope": "baseline", "title": "Browser, mobile, accessibility (axe) and Lighthouse QA of the live site, including the React app in section 3; fix what turns up", "status": "closed", "closedOn": "2026-12-07", "commit": "e21afa1" },
+    { "id": 2, "application": 1, "requirement": 2, "item": "section-JS", "scope": "baseline", "title": "Parked fixes: section 2 fetch-error messages, accessibility details, and the 404 page stylesheet on deep paths", "status": "closed", "closedOn": "2026-12-07", "commit": "e21afa1" },
+    { "id": 3, "application": 1, "requirement": 3, "item": "site-start-page", "scope": "baseline", "title": "A 30-second README and start-page intro: what it is, how it is organised, how to run it, a test badge", "status": "closed", "closedOn": "2026-12-07", "commit": "e21afa1" },
+    { "id": 4, "application": 1, "requirement": 4, "item": "site-start-page", "scope": "baseline", "title": "Collapse the sections 7 to 14 planned markers into one short \"more coming\" line", "status": "closed", "closedOn": "2026-12-07", "commit": "e21afa1" },
+    { "id": 5, "application": 1, "requirement": 5, "item": "site-project-repos", "scope": "baseline", "title": "Note the JavaScript gap in the project-repos path; fill it with an application-specific piece (the note is done, the piece waits for the ad)", "status": "in_progress", "closedOn": null, "commit": null },
+    { "id": 6, "application": 1, "requirement": 6, "item": "site-project-repos", "scope": "baseline", "title": "Per-application deep links that open a filtered view (?focus=typescript shows matching repos and certificates)", "status": "closed", "closedOn": "2026-12-07", "commit": "e21afa1" },
+    { "id": 7, "application": 1, "requirement": 7, "item": "site-project-repos", "scope": "ad", "title": "Ad-specific pieces: close the stack gaps the chosen ad names (pending until the ad is picked)", "status": "pending", "closedOn": null, "commit": null }
+  ],
+  "snapshots": [
+    { "takenOn": "2026-12-07", "label": "baseline", "closed": 0, "total": 7 }
+  ]
+}

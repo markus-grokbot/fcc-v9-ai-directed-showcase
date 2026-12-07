@@ -145,9 +145,10 @@ test('partially built primary sections get an in progress chip', async () => {
   assert.match(html, /Responsive Web Design<\/a><p>Five static pages[\s\S]*?<span class="chip">In progress<\/span>/);
 });
 
-test('legacy section cards say section planned and show concepts', async () => {
+test('legacy section cards show concepts under one "more coming" line', async () => {
   const html = await read('site/index.html');
-  assert.ok(html.includes('Section planned'));
+  assert.ok(!html.includes('Section planned'), 'the cards carry no per-card marker');
+  assert.equal((html.match(/More coming: sections 7 to 14 are planned and not built yet\./g) ?? []).length, 1);
   assert.ok(html.includes('Charts and graphs with D3'));
   assert.ok(!html.includes('Data visualization is the work of turning numbers'));
 });
@@ -179,10 +180,11 @@ test('all generated pages have a skip link and main tabindex', async () => {
   }
 });
 
-test('generated pages have no scripts; the owner is named only in the footer', async () => {
+test('generated pages have no scripts except the focus filter; the owner is named only in the footer', async () => {
   for (const page of await generatedPages()) {
     const html = await read(page);
-    assert.doesNotMatch(html, /<script\b/i);
+    if (page === 'site/project-repos/index.html') assert.deepEqual(html.match(/<script\b[^>]*>/gi), ['<script type="module" src="./focus.js">']);
+    else assert.doesNotMatch(html, /<script\b/i);
     assert.match(html, /A showcase by Markus Isaksson.<\/footer>/);
     const names = html.match(/Markus Isaksson/g) ?? [];
     if (page === 'site/index.html') assert.equal(names.length, 13, page); // title and desc in each of six figures, plus the footer

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>7. Data Visualization</title><link rel="stylesheet" href="../styles/tokens.css"><style>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="description" content="Data visualization is the work of turning numbers into charts, graphs, and maps so patterns are easy to see. It matters in software work because reports and dashboards often need to show data clearly rather than list rows of figures."><meta name="viewport" content="width=device-width, initial-scale=1"><title>7. Data Visualization</title><link rel="stylesheet" href="../styles/tokens.css"><style>
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--type-base)/1.6 var(--font-sans); }
 a { color: var(--color-green); }
@@ -45,6 +45,16 @@ nav.pager { display: flex; justify-content: space-between; margin-top: var(--spa
 .paths { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-4); margin-block: var(--space-4); }
 .repo-groups { display: grid; gap: var(--space-8); }
 .repo { margin: 0; }
+.quick { display: grid; gap: var(--space-3); margin-block: var(--space-4); }
+.quick dt { font-weight: 700; }
+.quick dd { margin: 0; }
+.focus-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; list-style: none; }
+.focus-tags a[aria-current] { color: var(--color-bg); background: var(--color-green); border-radius: var(--radius-sm); padding: 0 var(--space-2); text-decoration: none; }
+.focus-bar { border: 1px solid var(--color-green); border-radius: var(--radius-md); padding: var(--space-3); margin-block: var(--space-4); }
+.checklist { padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+.checklist li { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: baseline; }
+.figure { font-size: var(--type-xl); font-weight: 700; margin: 0; }
+progress { accent-color: var(--color-green); width: min(24rem, 100%); }
 </style></head><body><a class="skip" href="#main">Skip to main content</a><header><nav aria-label="Showcase navigation"><a href="../">Full-stack showcase</a></nav></header><main id="main" tabindex="-1"><p><a href="../">Back to the showcase</a></p>
 <h1>7. Data Visualization</h1>
 <p><a class="meta" href="https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/data-visualization">Earned 2024-11-10 — Verify</a></p>
@@ -52,5 +62,4 @@ nav.pager { display: flex; justify-content: space-between; margin-top: var(--spa
 <h2>What this section covers</h2><ul><li>Charts and graphs with D3</li><li>Maps</li><li>JSON (a text format for data)</li><li>Fetching data from an API (a service that returns data)</li><li>Background requests that load data without reloading the page (AJAX)</li><li>Presenting different data types</li></ul>
 <h2>Beyond the six current certificates</h2><p>The six current certificates rarely cover turning stored data into charts and maps, or fetching JSON through an API, so this section adds a visual presentation layer on top of back-end and front-end work.</p>
 <h2>Planned showcase piece</h2><p>A workshop stock chart board that reads a synthetic ledger from the relational-database (RDB) piece through the back-end development and APIs (BEDA) piece&#39;s JSON route and lays the chart into the front-end development libraries (FEDL) piece&#39;s page, because charting data is natural once there are stored records, an API to fetch them, and a page to show them.</p>
-<h2>Builds on</h2><p><a href="../05-relational-databases/">Relational Databases</a>, <a href="../06-back-end-apis/">Back-End Development and APIs</a>, <a href="../03-front-end-libraries/">Front End Development Libraries</a></p>
-<p><span class="chip">Section planned</span></p><nav class="pager" aria-label="Previous and next sections"><a rel="prev" href="../06-back-end-apis/">← Back-End Development and APIs</a><a rel="next" href="../08-quality-assurance/">Quality Assurance →</a></nav></main><footer>Synthetic workshop examples. A showcase by Markus Isaksson.</footer></body></html>
+<h2>Builds on</h2><p><a href="../05-relational-databases/">Relational Databases</a>, <a href="../06-back-end-apis/">Back-End Development and APIs</a>, <a href="../03-front-end-libraries/">Front End Development Libraries</a></p><nav class="pager" aria-label="Previous and next sections"><a rel="prev" href="../06-back-end-apis/">← Back-End Development and APIs</a><a rel="next" href="../08-quality-assurance/">Quality Assurance →</a></nav></main><footer>Synthetic workshop examples. A showcase by Markus Isaksson.</footer></body></html>

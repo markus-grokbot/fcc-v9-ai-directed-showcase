@@ -1,0 +1,719 @@
+{
+ "note": "Derived by scripts/derive-fcc-extract.js from a private freeCodeCamp export and the public curriculum structure. Counts, certificate dates and project titles only: no identifiers, no email, no challenge ids, no solutions. Days are Europe/Stockholm calendar days. Sections can share challenges, so section counts add up to more than the distinct total under totals. A date is the first day the account completed that challenge: certificate versions share challenges, so a section can show days older than its own certificate.",
+ "exportDate": "2026-12-07",
+ "curriculumCommit": "3d9b652a2072aea0e04541986e0b1449981daee0",
+ "totals": {
+  "completedChallenges": 12288,
+  "matchedInShowcaseSections": 10904,
+  "otherCurriculum": 1384
+ },
+ "certs": [
+  {
+   "id": "responsive-web-design-v9",
+   "title": "Responsive Web Design",
+   "track": "v9",
+   "earned": true,
+   "date": "2026-11-30"
+  },
+  {
+   "id": "javascript-v9",
+   "title": "JavaScript",
+   "track": "v9",
+   "earned": true,
+   "date": "2026-11-16"
+  },
+  {
+   "id": "front-end-development-libraries-v9",
+   "title": "Front End Development Libraries",
+   "track": "v9",
+   "earned": true,
+   "date": "2026-12-06"
+  },
+  {
+   "id": "python-v9",
+   "title": "Python",
+   "track": "v9",
+   "earned": true,
+   "date": "2026-12-07"
+  },
+  {
+   "id": "relational-databases-v9",
+   "title": "Relational Database",
+   "track": "v9",
+   "earned": true,
+   "date": "2026-11-22"
+  },
+  {
+   "id": "back-end-development-and-apis-v9",
+   "title": "Backend Development and APIs",
+   "track": "v9",
+   "earned": true,
+   "date": "2026-11-16"
+  },
+  {
+   "id": "full-stack-developer-v9",
+   "title": "Full Stack Developer",
+   "track": "v9-umbrella",
+   "earned": false,
+   "date": null
+  },
+  {
+   "id": "responsive-web-design",
+   "title": "Legacy Responsive Web Design V8",
+   "track": "legacy",
+   "earned": true,
+   "date": "2024-10-06"
+  },
+  {
+   "id": "javascript-algorithms-and-data-structures",
+   "title": "Legacy JavaScript Algorithms and Data Structures V7",
+   "track": "legacy",
+   "earned": true,
+   "date": "2025-11-11"
+  },
+  {
+   "id": "javascript-algorithms-and-data-structures-v8",
+   "title": "Legacy JavaScript Algorithms and Data Structures V8",
+   "track": "legacy",
+   "earned": true,
+   "date": "2024-10-23"
+  },
+  {
+   "id": "front-end-development-libraries",
+   "title": "Frontend Development Libraries V8",
+   "track": "legacy",
+   "earned": true,
+   "date": "2024-11-04"
+  },
+  {
+   "id": "data-visualization",
+   "title": "Data Visualization V8",
+   "track": "legacy",
+   "earned": true,
+   "date": "2024-11-10"
+  },
+  {
+   "id": "relational-database-v8",
+   "title": "Relational Database V8",
+   "track": "legacy",
+   "earned": true,
+   "date": "2024-11-11"
+  },
+  {
+   "id": "back-end-development-and-apis",
+   "title": "Backend Development and APIs V8",
+   "track": "legacy",
+   "earned": true,
+   "date": "2024-11-12"
+  },
+  {
+   "id": "quality-assurance-v7",
+   "title": "Quality Assurance",
+   "track": "legacy",
+   "earned": true,
+   "date": "2025-02-05"
+  },
+  {
+   "id": "information-security-and-quality-assurance",
+   "title": "Legacy Information Security and Quality Assurance",
+   "track": "legacy",
+   "earned": true,
+   "date": "2025-11-07"
+  },
+  {
+   "id": "scientific-computing-with-python-v7",
+   "title": "Scientific Computing with Python",
+   "track": "legacy",
+   "earned": true,
+   "date": "2024-11-29"
+  },
+  {
+   "id": "data-analysis-with-python-v7",
+   "title": "Data Analysis with Python",
+   "track": "legacy",
+   "earned": true,
+   "date": "2025-02-07"
+  },
+  {
+   "id": "information-security-v7",
+   "title": "Information Security",
+   "track": "legacy",
+   "earned": true,
+   "date": "2025-02-27"
+  },
+  {
+   "id": "machine-learning-with-python-v7",
+   "title": "Machine Learning with Python",
+   "track": "legacy",
+   "earned": true,
+   "date": "2025-02-13"
+  },
+  {
+   "id": "college-algebra-with-python-v8",
+   "title": "College Algebra with Python",
+   "track": "legacy",
+   "earned": true,
+   "date": "2025-02-27"
+  },
+  {
+   "id": "full-stack",
+   "title": "Legacy Full-Stack",
+   "track": "legacy",
+   "earned": true,
+   "date": "2025-11-11"
+  },
+  {
+   "id": "foundational-c-sharp-with-microsoft",
+   "title": "Foundational C# with Microsoft",
+   "track": "legacy",
+   "earned": true,
+   "date": "2025-03-22"
+  },
+  {
+   "id": "a2-english-for-developers",
+   "title": "A2 English for Developers",
+   "track": "legacy",
+   "earned": true,
+   "date": "2025-12-22"
+  },
+  {
+   "id": "b1-english-for-developers",
+   "title": "B1 English for Developers",
+   "track": "legacy",
+   "earned": true,
+   "date": "2026-01-09"
+  }
+ ],
+ "sections": [
+  {
+   "slug": "responsive-web-design-v9",
+   "title": "Responsive Web Design (v9)",
+   "total": 1553,
+   "completed": 1553,
+   "firstDay": "2024-10-01",
+   "lastDay": "2026-11-30",
+   "byMonth": {
+    "2024-10": 984,
+    "2024-11": 3,
+    "2025-03": 344,
+    "2025-06": 13,
+    "2025-07": 2,
+    "2025-08": 7,
+    "2025-09": 9,
+    "2025-10": 23,
+    "2025-11": 60,
+    "2025-12": 40,
+    "2026-01": 15,
+    "2026-05": 9,
+    "2026-08": 1,
+    "2026-09": 20,
+    "2026-11": 23
+   },
+   "projects": [
+    {
+     "title": "Build a Survey Form",
+     "date": "2024-10-03"
+    },
+    {
+     "title": "Build a Technical Documentation Page",
+     "date": "2024-10-05"
+    },
+    {
+     "title": "Build a Product Landing Page",
+     "date": "2024-10-06"
+    },
+    {
+     "title": "Build a Page of Playing Cards",
+     "date": "2025-03-17"
+    },
+    {
+     "title": "Build a Book Inventory App",
+     "date": "2025-03-18"
+    }
+   ]
+  },
+  {
+   "slug": "javascript-v9",
+   "title": "JavaScript (v9)",
+   "total": 1421,
+   "completed": 1406,
+   "firstDay": "2024-10-13",
+   "lastDay": "2026-11-15",
+   "byMonth": {
+    "2024-10": 288,
+    "2024-11": 2,
+    "2024-12": 3,
+    "2025-03": 499,
+    "2025-06": 5,
+    "2025-07": 22,
+    "2025-08": 2,
+    "2025-09": 73,
+    "2025-10": 13,
+    "2025-11": 30,
+    "2025-12": 16,
+    "2026-01": 1,
+    "2026-02": 7,
+    "2026-05": 12,
+    "2026-11": 433
+   },
+   "projects": [
+    {
+     "title": "Build a Bank Account Management Program",
+     "date": "2025-03-19"
+    },
+    {
+     "title": "Build a Drum Machine",
+     "date": "2025-03-19"
+    },
+    {
+     "title": "Build a Markdown to HTML Converter",
+     "date": "2025-03-19"
+    },
+    {
+     "title": "Build a Voting System",
+     "date": "2025-03-19"
+    },
+    {
+     "title": "Build a Weather App",
+     "date": "2025-03-20"
+    }
+   ]
+  },
+  {
+   "slug": "front-end-development-libraries-v9",
+   "title": "Front End Development Libraries (v9)",
+   "total": 529,
+   "completed": 529,
+   "firstDay": "2025-03-20",
+   "lastDay": "2026-12-06",
+   "byMonth": {
+    "2025-03": 32,
+    "2025-06": 32,
+    "2025-07": 112,
+    "2025-08": 9,
+    "2025-09": 94,
+    "2026-11": 249,
+    "2026-12": 1
+   },
+   "projects": [
+    {
+     "title": "Build a Tic-Tac-Toe Game",
+     "date": "2025-07-30"
+    },
+    {
+     "title": "Build an Currency Converter",
+     "date": "2025-07-30"
+    },
+    {
+     "title": "Design a Photography Exhibit",
+     "date": "2025-09-04"
+    },
+    {
+     "title": "Build a Digital Pet Game",
+     "date": "2026-11-09"
+    },
+    {
+     "title": "Build a Flashcard Quiz App",
+     "date": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "slug": "python-v9",
+   "title": "Python (v9)",
+   "total": 591,
+   "completed": 591,
+   "firstDay": "2024-11-24",
+   "lastDay": "2026-12-06",
+   "byMonth": {
+    "2024-11": 27,
+    "2025-09": 129,
+    "2025-11": 302,
+    "2025-12": 3,
+    "2026-01": 9,
+    "2026-02": 42,
+    "2026-11": 78,
+    "2026-12": 1
+   },
+   "projects": [
+    {
+     "title": "Build a Budget App",
+     "date": "2024-11-25"
+    },
+    {
+     "title": "Build a Polygon Area Calculator",
+     "date": "2024-11-28"
+    },
+    {
+     "title": "Build a User Configuration Manager",
+     "date": "2025-09-04"
+    },
+    {
+     "title": "Build a Hash Table",
+     "date": "2025-11-08"
+    },
+    {
+     "title": "Implement the Tower of Hanoi Algorithm",
+     "date": "2025-11-08"
+    }
+   ]
+  },
+  {
+   "slug": "relational-databases-v9",
+   "title": "Relational Databases (v9)",
+   "total": 65,
+   "completed": 65,
+   "firstDay": "2024-11-06",
+   "lastDay": "2026-11-22",
+   "byMonth": {
+    "2024-11": 14,
+    "2025-03": 5,
+    "2025-11": 44,
+    "2026-11": 2
+   },
+   "projects": [
+    {
+     "title": "Build a Celestial Bodies Database",
+     "date": "2024-11-06"
+    },
+    {
+     "title": "Build a World Cup Database",
+     "date": "2024-11-07"
+    },
+    {
+     "title": "Build a Number Guessing Game",
+     "date": "2024-11-08"
+    },
+    {
+     "title": "Build a Periodic Table Database",
+     "date": "2024-11-08"
+    },
+    {
+     "title": "Build a Salon Appointment Scheduler",
+     "date": "2024-11-08"
+    }
+   ]
+  },
+  {
+   "slug": "back-end-development-and-apis-v9",
+   "title": "Back End Development and APIs (v9)",
+   "total": 112,
+   "completed": 112,
+   "firstDay": "2026-11-11",
+   "lastDay": "2026-11-15",
+   "byMonth": {
+    "2026-11": 112
+   },
+   "projects": [
+    {
+     "title": "Build a Personal Profile App",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Build a Prime Number Checker Module",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Build a Chat App",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "Build a Family Movie Watchlist API",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "Build a Timestamp Microservice",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "slug": "full-stack-developer-v9",
+   "title": "Certified Full Stack Developer (v9)",
+   "total": 1,
+   "completed": 0,
+   "firstDay": null,
+   "lastDay": null,
+   "byMonth": {},
+   "projects": []
+  },
+  {
+   "slug": "data-visualization",
+   "title": "Data Visualization",
+   "total": 44,
+   "completed": 44,
+   "firstDay": "2024-11-05",
+   "lastDay": "2024-11-05",
+   "byMonth": {
+    "2024-11": 44
+   },
+   "projects": [
+    {
+     "title": "Visualize Data with a Bar Chart",
+     "date": "2024-11-05"
+    },
+    {
+     "title": "Visualize Data with a Choropleth Map",
+     "date": "2024-11-05"
+    },
+    {
+     "title": "Visualize Data with a Heat Map",
+     "date": "2024-11-05"
+    },
+    {
+     "title": "Visualize Data with a Scatterplot Graph",
+     "date": "2024-11-05"
+    },
+    {
+     "title": "Visualize Data with a Treemap Diagram",
+     "date": "2024-11-05"
+    }
+   ]
+  },
+  {
+   "slug": "quality-assurance",
+   "title": "Quality Assurance",
+   "total": 52,
+   "completed": 52,
+   "firstDay": "2024-11-12",
+   "lastDay": "2025-02-05",
+   "byMonth": {
+    "2024-11": 47,
+    "2024-12": 4,
+    "2025-02": 1
+   },
+   "projects": [
+    {
+     "title": "Issue Tracker",
+     "date": "2024-12-10"
+    },
+    {
+     "title": "Metric-Imperial Converter",
+     "date": "2024-12-10"
+    },
+    {
+     "title": "Personal Library",
+     "date": "2024-12-10"
+    },
+    {
+     "title": "Sudoku Solver",
+     "date": "2024-12-11"
+    },
+    {
+     "title": "American British Translator",
+     "date": "2025-02-05"
+    }
+   ]
+  },
+  {
+   "slug": "scientific-computing-with-python",
+   "title": "Scientific Computing with Python",
+   "total": 759,
+   "completed": 759,
+   "firstDay": "2024-11-15",
+   "lastDay": "2024-11-29",
+   "byMonth": {
+    "2024-11": 759
+   },
+   "projects": [
+    {
+     "title": "Build an Arithmetic Formatter Project",
+     "date": "2024-11-16"
+    },
+    {
+     "title": "Build a Time Calculator Project",
+     "date": "2024-11-24"
+    },
+    {
+     "title": "Build a Budget App Project",
+     "date": "2024-11-25"
+    },
+    {
+     "title": "Build a Polygon Area Calculator Project",
+     "date": "2024-11-28"
+    },
+    {
+     "title": "Build a Probability Calculator Project",
+     "date": "2024-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "data-analysis-with-python",
+   "title": "Data Analysis with Python",
+   "total": 42,
+   "completed": 42,
+   "firstDay": "2024-11-29",
+   "lastDay": "2025-02-06",
+   "byMonth": {
+    "2024-11": 15,
+    "2024-12": 22,
+    "2025-02": 5
+   },
+   "projects": [
+    {
+     "title": "Demographic Data Analyzer",
+     "date": "2025-02-05"
+    },
+    {
+     "title": "Mean-Variance-Standard Deviation Calculator",
+     "date": "2025-02-05"
+    },
+    {
+     "title": "Page View Time Series Visualizer",
+     "date": "2025-02-05"
+    },
+    {
+     "title": "Sea Level Predictor",
+     "date": "2025-02-05"
+    },
+    {
+     "title": "Medical Data Visualizer",
+     "date": "2025-02-06"
+    }
+   ]
+  },
+  {
+   "slug": "information-security",
+   "title": "Information Security",
+   "total": 26,
+   "completed": 26,
+   "firstDay": "2025-02-06",
+   "lastDay": "2025-02-09",
+   "byMonth": {
+    "2025-02": 26
+   },
+   "projects": [
+    {
+     "title": "Anonymous Message Board",
+     "date": "2025-02-07"
+    },
+    {
+     "title": "Stock Price Checker",
+     "date": "2025-02-07"
+    },
+    {
+     "title": "Port Scanner",
+     "date": "2025-02-08"
+    },
+    {
+     "title": "Secure Real Time Multiplayer Game",
+     "date": "2025-02-09"
+    },
+    {
+     "title": "SHA-1 Password Cracker",
+     "date": "2025-02-09"
+    }
+   ]
+  },
+  {
+   "slug": "machine-learning-with-python",
+   "title": "Machine Learning with Python",
+   "total": 41,
+   "completed": 41,
+   "firstDay": "2025-02-08",
+   "lastDay": "2025-02-13",
+   "byMonth": {
+    "2025-02": 41
+   },
+   "projects": [
+    {
+     "title": "Cat and Dog Image Classifier",
+     "date": "2025-02-10"
+    },
+    {
+     "title": "Book Recommendation Engine using KNN",
+     "date": "2025-02-11"
+    },
+    {
+     "title": "Linear Regression Health Costs Calculator",
+     "date": "2025-02-11"
+    },
+    {
+     "title": "Neural Network SMS Text Classifier",
+     "date": "2025-02-11"
+    },
+    {
+     "title": "Rock Paper Scissors",
+     "date": "2025-02-13"
+    }
+   ]
+  },
+  {
+   "slug": "college-algebra-with-python",
+   "title": "College Algebra with Python",
+   "total": 35,
+   "completed": 35,
+   "firstDay": "2025-02-16",
+   "lastDay": "2025-02-20",
+   "byMonth": {
+    "2025-02": 35
+   },
+   "projects": [
+    {
+     "title": "Build a Multi-Function Calculator",
+     "date": "2025-02-16"
+    },
+    {
+     "title": "Build a Data Graph Explorer",
+     "date": "2025-02-19"
+    },
+    {
+     "title": "Build a Financial Calculator",
+     "date": "2025-02-19"
+    },
+    {
+     "title": "Build a Graphing Calculator",
+     "date": "2025-02-20"
+    },
+    {
+     "title": "Build Three Math Games",
+     "date": "2025-02-20"
+    }
+   ]
+  },
+  {
+   "slug": "foundational-c-sharp-with-microsoft",
+   "title": "Foundational C# with Microsoft",
+   "total": 41,
+   "completed": 37,
+   "firstDay": "2025-03-19",
+   "lastDay": "2025-03-22",
+   "byMonth": {
+    "2025-03": 37
+   },
+   "projects": []
+  },
+  {
+   "slug": "a2-english-for-developers",
+   "title": "A2 English for Developers",
+   "total": 2253,
+   "completed": 2226,
+   "firstDay": "2025-04-03",
+   "lastDay": "2025-12-15",
+   "byMonth": {
+    "2025-04": 2168,
+    "2025-06": 43,
+    "2025-07": 14,
+    "2025-12": 1
+   },
+   "projects": []
+  },
+  {
+   "slug": "b1-english-for-developers",
+   "title": "B1 English for Developers",
+   "total": 3437,
+   "completed": 3413,
+   "firstDay": "2025-03-26",
+   "lastDay": "2025-12-22",
+   "byMonth": {
+    "2025-03": 426,
+    "2025-04": 1772,
+    "2025-06": 51,
+    "2025-07": 1163,
+    "2025-12": 1
+   },
+   "projects": []
+  }
+ ]
+}

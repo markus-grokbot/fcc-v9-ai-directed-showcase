@@ -42,7 +42,9 @@ test('the project-repos page lists every entry under its section heading and lin
   for (const section of sections) {
     const items = data.repos.filter(repo => repo.section === section.code);
     if (!items.length) {
-      assert.doesNotMatch(html, new RegExp(`<h2>${section.n}\\. ${section.title}</h2>`));
+      const gap = (data.gaps ?? []).find(item => item.section === section.code);
+      if (gap) assert.match(html, new RegExp(`<h2>${section.n}\\. ${section.title}</h2><p class="meta">${gap.note.en}</p><`));
+      else assert.doesNotMatch(html, new RegExp(`<h2>${section.n}\\. ${section.title}</h2>`));
       continue;
     }
     const heading = html.indexOf(`${section.n}. ${section.title}`, cursor);
@@ -53,7 +55,7 @@ test('the project-repos page lists every entry under its section heading and lin
       assert.ok(at >= 0, repo.id);
     }
   }
-  assert.doesNotMatch(html, /<h2>2\. JavaScript<\/h2>/);
+  assert.match(html, /<h2>2\. JavaScript<\/h2><p class="meta">No repository on this page is mainly JavaScript yet\./);
   const flywheel = html.indexOf('Data flywheel simulation');
   const ml = html.indexOf('Machine Learning with Python');
   assert.ok(flywheel > ml && ml >= 0);

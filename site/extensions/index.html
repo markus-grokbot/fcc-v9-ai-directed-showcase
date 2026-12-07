@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Extensions</title><link rel="stylesheet" href="../styles/tokens.css"><style>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="description" content="Open slots for add-on pieces."><meta name="viewport" content="width=device-width, initial-scale=1"><title>Extensions</title><link rel="stylesheet" href="../styles/tokens.css"><style>
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--type-base)/1.6 var(--font-sans); }
 a { color: var(--color-green); }
@@ -45,5 +45,15 @@ nav.pager { display: flex; justify-content: space-between; margin-top: var(--spa
 .paths { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-4); margin-block: var(--space-4); }
 .repo-groups { display: grid; gap: var(--space-8); }
 .repo { margin: 0; }
+.quick { display: grid; gap: var(--space-3); margin-block: var(--space-4); }
+.quick dt { font-weight: 700; }
+.quick dd { margin: 0; }
+.focus-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; list-style: none; }
+.focus-tags a[aria-current] { color: var(--color-bg); background: var(--color-green); border-radius: var(--radius-sm); padding: 0 var(--space-2); text-decoration: none; }
+.focus-bar { border: 1px solid var(--color-green); border-radius: var(--radius-md); padding: var(--space-3); margin-block: var(--space-4); }
+.checklist { padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+.checklist li { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: baseline; }
+.figure { font-size: var(--type-xl); font-weight: 700; margin: 0; }
+progress { accent-color: var(--color-green); width: min(24rem, 100%); }
 </style></head><body><a class="skip" href="#main">Skip to main content</a><header><nav aria-label="Showcase navigation"><a href="../">Full-stack showcase</a></nav></header><main id="main" tabindex="-1"><p><a href="../">Back to the showcase</a></p>
 <h1>Extensions</h1><div class="cards"><article class="card"><h2>Model Context Protocol piece</h2><p>Attaches to: <a href="../06-back-end-apis/">Back-End Development and APIs</a>, <a href="../10-information-security/">Information Security</a></p><p><span class="chip">Slot</span></p><p>No build yet. The back-end section is kept open so a Model Context Protocol piece can be added cleanly when it is wanted; see docs/EXTENDING.md.</p></article><article class="card"><h2>Multi-model comparison notes</h2><p>Attaches to: <a href="../11-machine-learning/">Machine Learning with Python</a>, <a href="../04-python/">Python</a></p><p><span class="chip">Planned</span></p><p>Planned: documented experiments comparing several AI models, next to the classic machine-learning library demos in section 11.</p></article><article class="card"><h2>Agent skills with bundled reference code</h2><p>Attaches to: <a href="../11-machine-learning/">Machine Learning with Python</a></p><p><span class="chip">Planned</span></p><p>Planned: one new skill that turns a programming concept into a small, tested demo, with a little bundled reference code that ties it to the curriculum. Skills I have published on Agensi have around 500 uses in total (December 2026). The specification is written; nothing is published until the skill exists.</p></article><article class="card"><h2>Corpus-style demo material</h2><p>Attaches to: <a href="../04-python/">Python</a>, <a href="../06-back-end-apis/">Back-End Development and APIs</a></p><p><span class="chip">Planned</span></p><p>Planned: demo content to be reused or extended from a project that appears in an external code corpus.</p></article></div><p>How to add a piece: see docs/EXTENDING.md in the repository.</p></main><footer>Synthetic workshop examples. A showcase by Markus Isaksson.</footer></body></html>
