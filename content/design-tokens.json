@@ -15,7 +15,15 @@
     "amber-dim": "#3a2e16",
     "cyan": "#7ec8c4",
     "cyan-dim": "#163332",
-    "danger-quiet": "#c47a6a"
+    "danger-quiet": "#c47a6a",
+    "cert-paper": "#ffffff",
+    "cert-ink": "#1b2433",
+    "cert-banner": "#1b2433",
+    "cert-banner-text": "#e8eef6",
+    "cert-frame": "#1b2433",
+    "cert-pattern": "#c5cad3",
+    "cert-ribbon": "#1b2433",
+    "cert-line": "#5a6270"
   },
   "font": {
     "mono": "ui-monospace, \"Cascadia Code\", \"Source Code Pro\", Menlo, Consolas, monospace",
@@ -76,6 +84,26 @@
         "text",
         "panel",
         4.5
+      ],
+      [
+        "cert-ink",
+        "cert-paper",
+        4.5
+      ],
+      [
+        "cert-banner-text",
+        "cert-banner",
+        4.5
+      ],
+      [
+        "cert-frame",
+        "cert-paper",
+        3.0
+      ],
+      [
+        "cert-line",
+        "cert-paper",
+        3.0
       ]
     ]
   }

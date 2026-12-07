@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { escapeHtml } from '../src/escape.js';
 import { pick, t } from '../src/i18n.js';
+import { renderCertificate } from '../src/certificate.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const h = escapeHtml;
@@ -46,6 +47,13 @@ nav.pager { display: flex; justify-content: space-between; margin-top: var(--spa
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+.certificates { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--space-6); padding: 0; list-style: none; }
+.certificate { margin: 0; display: grid; gap: var(--space-3); }
+.certificate-art { width: 100%; height: auto; display: block; }
+.certificate figcaption { font-size: var(--type-sm); color: var(--color-muted); overflow-wrap: anywhere; }
+.paths { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-4); margin-block: var(--space-4); }
+.repo-groups { display: grid; gap: var(--space-8); }
+.repo { margin: 0; }
 </style>`;
 
 const tr = (strings, key) => h(t(strings, `site.${key}`, 'en'));
@@ -80,6 +88,18 @@ function certStatus(cert, allowlist, strings) {
     return `<a class="meta" href="${h(url)}">${content}</a>`;
   }
   return `<span class="meta">${content}</span>`;
+}
+
+function certTitle(section) {
+  return typeof section.title === 'string' ? section.title : (pick(section.title, 'en') ?? '');
+}
+
+function certificateFigure(section, cert, allowlist, strings) {
+  const url = `${allowlist.certPrefix}${cert.id}`;
+  if (!url.startsWith(allowlist.certPrefix)) throw Error(`Certificate URL is not allowed: ${url}`);
+  const art = renderCertificate({ holder: 'Markus Isaksson', section: certTitle(section), date: cert.date, id: cert.id });
+  const label = `${tr(strings, 'verify')} ${h(certTitle(section))}`;
+  return `<figure class="certificate">${art}<figcaption><p>${tr(strings, 'certGeneric')}</p><p><a href="${h(url)}">${label}</a> <span aria-hidden="true">${h(url)}</span></p></figcaption></figure>`;
 }
 
 function titleLink(section, prefix = './') {
@@ -132,7 +152,8 @@ export function renderLanding({ sections, projects, certs, allowlist, strings, e
   const legacy = sections.filter(section => section.kind === 'legacy');
   const certsHtml = primary.map(section => {
     const cert = certs.find(item => item.id === section.cert);
-    return `<li class="card"><strong>${val(section.title)}</strong><br>${certStatus(cert, allowlist, strings)}</li>`;
+    if (!cert?.earned || !cert.date) throw Error(`Landing needs an earned dated certificate for ${section.code}`);
+    return `<li>${certificateFigure(section, cert, allowlist, strings)}</li>`;
   }).join('');
   const pathHtml = primary.map(section => {
     const combines = section.combinesWith.length
@@ -156,8 +177,9 @@ export function renderLanding({ sections, projects, certs, allowlist, strings, e
   const body = `<h1>${tr(strings, 'heading')}</h1>
 <p>${tr(strings, 'intro1')}</p>
 <p>${tr(strings, 'intro2')}</p>
-<section><h2>${tr(strings, 'certHeading')}</h2><ul class="chips">${certsHtml}</ul><p>${tr(strings, 'certNote')}</p></section>
-<section><h2>${tr(strings, 'pathHeading')}</h2><ol>${pathHtml}</ol></section>
+<section><h2>${tr(strings, 'certHeading')}</h2><ul class="certificates">${certsHtml}</ul><p>${tr(strings, 'certNote')}</p></section>
+<section><h2>${tr(strings, 'browseHeading')}</h2><p>${tr(strings, 'browseIntro')}</p><div class="paths"><article class="card"><h3><a href="#built-here">${tr(strings, 'builtHere')}</a></h3><p>${tr(strings, 'builtHereNote')}</p></article><article class="card"><h3><a href="./project-repos/">${tr(strings, 'projectRepos')}</a></h3><p>${tr(strings, 'projectReposNote')}</p></article></div></section>
+<section id="built-here"><h2>${tr(strings, 'pathHeading')}</h2><ol>${pathHtml}</ol></section>
 <section><h2>${tr(strings, 'beyondHeading')}</h2><p>${tr(strings, 'beyondIntro')}</p><div class="cards">${beyondHtml}</div></section>
 <section><h2>${tr(strings, 'extHeading')}</h2><p>${tr(strings, 'extIntro')}</p>${extensionsHtml}<p><a href="./extensions/">${tr(strings, 'allExtensions')}</a></p></section>
 <p>${signalHtml}</p>`;
@@ -217,6 +239,24 @@ export function renderExtensions({ sections, strings }) {
   return shell('Extensions', '../styles/tokens.css', body, strings, '../');
 }
 
+// Render the application-pack repositories, grouped in curriculum study order (D-44).
+export function renderProjectRepos({ sections, repos, allowlist, strings }) {
+  const groups = sections.map(section => {
+    const items = repos.filter(repo => repo.section === section.code);
+    if (!items.length) return '';
+    const articles = items.map(repo => {
+      if (!allowlist.urls.includes(repo.url)) throw Error(`Repo URL is not allowlisted: ${repo.url}`);
+      return `<article class="repo card"><h3><a href="${h(repo.url)}">${h(repo.title)}</a></h3><p>${val(repo.description)}</p><p class="meta">${repo.stack.map(item => h(item)).join(', ')}</p></article>`;
+    }).join('');
+    return `<section><h2>${h(String(section.n))}. ${val(section.title)}</h2>${articles}</section>`;
+  }).join('');
+  const body = `<p><a href="../">${tr(strings, 'back')}</a></p>
+<h1>${tr(strings, 'projectRepos')}</h1>
+<p>${tr(strings, 'projectReposLead')}</p>
+<div class="repo-groups">${groups}</div>`;
+  return shell('Project repos', '../styles/tokens.css', body, strings, '../');
+}
+
 export async function buildSite() {
   const read = async file => JSON.parse(await readFile(path.join(root, file), 'utf8'));
   const files = [
@@ -224,9 +264,10 @@ export async function buildSite() {
     'content/cert-projects.json',
     'content/certs.json',
     'content/link-allowlist.json',
-    'content/i18n/en.json'
+    'content/i18n/en.json',
+    'content/project-repos.json'
   ];
-  const [master, data, certs, allowlist, en] = await Promise.all(files.map(read));
+  const [master, data, certs, allowlist, en, projectRepos] = await Promise.all(files.map(read));
   const strings = { en };
   const model = {
     sections: master.sections,
@@ -249,6 +290,11 @@ export async function buildSite() {
   await writeFile(
     path.join(root, 'site/extensions/index.html'),
     renderExtensions({ sections: extensionSections, strings })
+  );
+  await mkdir(path.join(root, 'site/project-repos'), { recursive: true });
+  await writeFile(
+    path.join(root, 'site/project-repos/index.html'),
+    renderProjectRepos({ sections: master.sections, repos: projectRepos.repos, allowlist, strings })
   );
 }
 

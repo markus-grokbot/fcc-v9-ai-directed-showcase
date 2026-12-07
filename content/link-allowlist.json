@@ -1,10 +1,30 @@
 {
-  "note": "Only these exact URLs (or FCC certificate URLs for this profile) may appear in public content. Add a repo here deliberately, one at a time. Course submission repos are concept sources, not links (D-28), so none are listed. The XERJ contributor page is listed as an external quality signal (D-33). The flywheel repository is listed for section 11 only (D-39); the denylist scopes it to that section's folders.",
+  "note": "Only these exact URLs (or FCC certificate URLs for this profile) may appear in public content. Add a repo here deliberately, one at a time. Course submission repos are concept sources, not links (D-28), so none are listed. The XERJ contributor page is listed as an external quality signal (D-33). The flywheel repository is listed for section 11 and the project-repos page (D-39, D-44).",
   "certPrefix": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/",
   "urls": [
     "https://github.com/MarkusIsaksson1982/ops-pack-demo",
     "https://github.com/MarkusIsaksson1982/desk-and-room",
     "https://hub.xerj.org/contributors/MarkusIsaksson1982",
-    "https://github.com/MarkusIsaksson1982/ai-data-flywheel"
+    "https://github.com/MarkusIsaksson1982/ai-data-flywheel",
+    "https://github.com/MarkusIsaksson1982/inbox-agent-ts",
+    "https://github.com/MarkusIsaksson1982/agent-action-gate",
+    "https://github.com/MarkusIsaksson1982/plugin-action-gate",
+    "https://github.com/MarkusIsaksson1982/ad-assistant-ts",
+    "https://github.com/MarkusIsaksson1982/uthyrning-match-agent",
+    "https://github.com/MarkusIsaksson1982/grok-bot-local-first",
+    "https://github.com/MarkusIsaksson1982/dealflow-pipeline",
+    "https://github.com/MarkusIsaksson1982/arende-triage",
+    "https://github.com/MarkusIsaksson1982/graph-plan-gate",
+    "https://github.com/MarkusIsaksson1982/omop-query-guard",
+    "https://github.com/MarkusIsaksson1982/eval-gate-api",
+    "https://github.com/MarkusIsaksson1982/fastapi-ai-automation-gateway",
+    "https://github.com/MarkusIsaksson1982/llm-json-fixer",
+    "https://github.com/MarkusIsaksson1982/smhi-mcp",
+    "https://github.com/MarkusIsaksson1982/fullstack-observatory",
+    "https://github.com/MarkusIsaksson1982/observatory",
+    "https://github.com/MarkusIsaksson1982/rag-vector-eval",
+    "https://github.com/MarkusIsaksson1982/agent-trace-evals",
+    "https://github.com/MarkusIsaksson1982/hybrid-audit-ts",
+    "https://github.com/MarkusIsaksson1982/polyglot-adapters"
   ]
 }

@@ -40,7 +40,7 @@ async function generatedPages() {
     }
   }
   await visit('site');
-  return output.filter(file => /^site\/(index|extensions\/index|\d\d-[a-z-]+\/index)\.html$/.test(file)).sort();
+  return output.filter(file => /^site\/(index|extensions\/index|project-repos\/index|\d\d-[a-z-]+\/index)\.html$/.test(file)).sort();
 }
 
 async function landing(model) {
@@ -71,14 +71,14 @@ test('generated site is deterministic', async () => {
   assert.deepEqual(await Promise.all(pages.map(read)), before);
 });
 
-test('generator writes landing, fourteen sections, and extensions', async () => {
+test('generator writes landing, fourteen sections, extensions, and project repos', async () => {
   await buildSite();
-  assert.equal((await generatedPages()).length, 16);
+  assert.equal((await generatedPages()).length, 17);
 });
 
 test('landing sections appear in curriculum order', async () => {
   const html = await read('site/index.html');
-  const positions = ['Six current certificates', 'The path', 'Beyond the six', 'Extensions']
+  const positions = ['Six current certificates', 'Two ways to browse', 'The path', 'Beyond the six', 'Extensions']
     .map(heading => html.indexOf(heading));
   assert.ok(positions.every((position, index) => position >= 0 && (!index || position > positions[index - 1])));
 });
@@ -91,26 +91,28 @@ test('landing contains the accurate certificate note', async () => {
   assert.ok((await read('site/index.html')).includes('planned sections are marked as such'));
 });
 
-test('landing has six certificate cards', async () => {
+test('landing has six generic certificate figures with verify links', async () => {
   const html = await read('site/index.html');
-  assert.equal((html.match(/<li class="card">/g) ?? []).length, 6);
+  assert.equal((html.match(/<figure class="certificate">/g) ?? []).length, 6);
+  assert.equal((html.match(/class="certificate-art"/g) ?? []).length, 6);
+  assert.match(html, /Developer Certification/);
+  const art = html.slice(html.indexOf('class="certificates"'), html.indexOf('id="built-here"'));
+  assert.doesNotMatch(art, /🔥|approximately 300 hours/i);
+  assert.doesNotMatch(art, /freeCodeCamp\(/);
 });
 
-test('certificate chips show each date exactly once', async () => {
+test('certificate figures use the snapshot dates and section names as plain text', async () => {
   const html = await read('site/index.html');
-  const cards = [...html.matchAll(/<li class="card">([\s\S]*?)<\/li>/g)].map(match => match[1]);
-  assert.equal(cards.length, 6);
-  for (const card of cards) {
-    const dates = card.match(/202\d-\d\d-\d\d/g) ?? [];
-    assert.equal(dates.length, 1);
-    assert.match(card, /Earned 202\d-\d\d-\d\d — Verify/);
-  }
+  assert.match(html, /30 November 2026/);
+  assert.match(html, /Responsive Web Design/);
+  assert.match(html, /Relational Database/);
 });
 
-test('certificate chips use section titles', async () => {
+test('landing offers built-here and project-repos browse paths', async () => {
   const html = await read('site/index.html');
-  assert.ok(html.includes('<strong>Relational Databases</strong>'));
-  assert.ok(html.includes('<strong>Back-End Development and APIs</strong>'));
+  assert.match(html, /href="#built-here"/);
+  assert.match(html, /href="\.\/project-repos\/"/);
+  assert.match(html, /id="built-here"/);
 });
 
 test('landing quality signal link is present and the final https link', async () => {
@@ -181,7 +183,10 @@ test('generated pages have no scripts; the owner is named only in the footer', a
   for (const page of await generatedPages()) {
     const html = await read(page);
     assert.doesNotMatch(html, /<script\b/i);
-    assert.equal((html.match(/Markus Isaksson/g) ?? []).length, html.includes('A showcase by Markus Isaksson.</footer>') ? 1 : 0, page);
+    assert.match(html, /A showcase by Markus Isaksson.<\/footer>/);
+    const names = html.match(/Markus Isaksson/g) ?? [];
+    if (page === 'site/index.html') assert.equal(names.length, 13, page); // title and desc in each of six figures, plus the footer
+    else assert.equal(names.length, 1, page);
   }
 });
 

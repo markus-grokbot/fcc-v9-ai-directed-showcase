@@ -1,0 +1,237 @@
+{
+  "note": "Public repositories Markus has attached or linked in job applications, grouped to follow freeCodeCamp's study order (D-44). Descriptions are short and taken from the public repo text, without inflated claims. Stars are mentioned only where checked on the date below. Private, denylisted, course-submission and excluded repos are omitted.",
+  "checked": "2026-12-07",
+  "repos": [
+    {
+      "id": "desk-and-room",
+      "title": "Desk and room",
+      "url": "https://github.com/MarkusIsaksson1982/desk-and-room",
+      "section": "RWD",
+      "stack": ["HTML", "CSS", "Python"],
+      "description": {
+        "en": "A design-process showcase for a teacher's live-lesson board that still works on a small laptop screen. It covers layout, personas, user flows and accessibility, with synthetic classroom data only."
+      }
+    },
+    {
+      "id": "inbox-agent-ts",
+      "title": "Inbox agent",
+      "url": "https://github.com/MarkusIsaksson1982/inbox-agent-ts",
+      "section": "FEDL",
+      "stack": ["TypeScript", "Node.js"],
+      "description": {
+        "en": "A TypeScript background agent that turns email and CRM events into typed knowledge-graph records. The types and validation are the point of the demo."
+      }
+    },
+    {
+      "id": "agent-action-gate",
+      "title": "Agent action gate",
+      "url": "https://github.com/MarkusIsaksson1982/agent-action-gate",
+      "section": "FEDL",
+      "stack": ["TypeScript"],
+      "description": {
+        "en": "A policy gate that sits between a language-model agent and real actions. It checks schemas, enforces limits, and requires a human approval step before anything is carried out."
+      }
+    },
+    {
+      "id": "plugin-action-gate",
+      "title": "Plugin action gate",
+      "url": "https://github.com/MarkusIsaksson1982/plugin-action-gate",
+      "section": "FEDL",
+      "stack": ["TypeScript"],
+      "description": {
+        "en": "A small TypeScript demo of a plugin and action gate, with tenant isolation, scopes and schema checks before a plugin is allowed to run an action."
+      }
+    },
+    {
+      "id": "ad-assistant-ts",
+      "title": "Ad budget assistant",
+      "url": "https://github.com/MarkusIsaksson1982/ad-assistant-ts",
+      "section": "FEDL",
+      "stack": ["TypeScript", "Node.js"],
+      "description": {
+        "en": "An offline TypeScript demo, built on Node's standard HTTP module, in which an assistant proposes ad-budget changes that are validated before they are accepted."
+      }
+    },
+    {
+      "id": "uthyrning-match-agent",
+      "title": "Rental match agent",
+      "url": "https://github.com/MarkusIsaksson1982/uthyrning-match-agent",
+      "section": "FEDL",
+      "stack": ["TypeScript", "MCP"],
+      "description": {
+        "en": "An offline TypeScript demo of a rental-matching workflow: rules rank and check eligibility first, a model step may only help when the rules are unsure, and every draft reply needs a human sign-off. All listings and applicants are invented."
+      }
+    },
+    {
+      "id": "ops-pack-demo",
+      "title": "Operations pack demo",
+      "url": "https://github.com/MarkusIsaksson1982/ops-pack-demo",
+      "section": "PY",
+      "stack": ["Python", "SQL"],
+      "description": {
+        "en": "A Python demo that routes Finance, Legal and operations requests with rules first, then SQL enrichment, deduplication and an approval step. The data is synthetic."
+      }
+    },
+    {
+      "id": "grok-bot-local-first",
+      "title": "Local-first Grok Bot skill",
+      "url": "https://github.com/MarkusIsaksson1982/grok-bot-local-first",
+      "section": "PY",
+      "stack": ["Python"],
+      "stars": { "count": 2, "checked": "2026-12-07" },
+      "description": {
+        "en": "A local-first skill that keeps Grok Bot turns for judgment and runs deterministic work on the machine instead. Checked on 7 December 2026 (Europe/Stockholm), the repository had 2 stars."
+      }
+    },
+    {
+      "id": "dealflow-pipeline",
+      "title": "Deal-flow pipeline",
+      "url": "https://github.com/MarkusIsaksson1982/dealflow-pipeline",
+      "section": "PY",
+      "stack": ["Python"],
+      "description": {
+        "en": "A small offline Python demo that turns pitch emails into validated deal records, with deduplication and a simple transition flow. The mail and records are invented."
+      }
+    },
+    {
+      "id": "arende-triage",
+      "title": "Case triage",
+      "url": "https://github.com/MarkusIsaksson1982/arende-triage",
+      "section": "PY",
+      "stack": ["Python"],
+      "description": {
+        "en": "An offline Python demo that suggests a label for a support ticket using rules first and a model step only when the rules are unsure. Identifiers are masked, uncertain cases go to a person, and all tickets are synthetic."
+      }
+    },
+    {
+      "id": "graph-plan-gate",
+      "title": "Graph plan gate",
+      "url": "https://github.com/MarkusIsaksson1982/graph-plan-gate",
+      "section": "PY",
+      "stack": ["Python"],
+      "description": {
+        "en": "A Python library that takes validated graph edits from a language model and compiles them into an execution plan gated by cost and confidence checks."
+      }
+    },
+    {
+      "id": "omop-query-guard",
+      "title": "Query guard",
+      "url": "https://github.com/MarkusIsaksson1982/omop-query-guard",
+      "section": "RDB",
+      "stack": ["Python", "SQL"],
+      "description": {
+        "en": "An offline demo that turns a short question into guarded, aggregate-only SQL over a minimal copy of a common observational health-data schema. The data is synthetic."
+      }
+    },
+    {
+      "id": "eval-gate-api",
+      "title": "Eval gate API",
+      "url": "https://github.com/MarkusIsaksson1982/eval-gate-api",
+      "section": "BEDA",
+      "stack": ["Python", "FastAPI"],
+      "description": {
+        "en": "A FastAPI service that exposes graph compile and edit endpoints around the graph-plan-gate and agent-trace-evals libraries, so those checks can be called over HTTP."
+      }
+    },
+    {
+      "id": "fastapi-ai-automation-gateway",
+      "title": "Automation gateway",
+      "url": "https://github.com/MarkusIsaksson1982/fastapi-ai-automation-gateway",
+      "section": "BEDA",
+      "stack": ["Python", "FastAPI"],
+      "description": {
+        "en": "A FastAPI gateway for automation jobs, with API keys and redaction of common Swedish personal identifiers in incoming text. It is a demo, not a production service."
+      }
+    },
+    {
+      "id": "llm-json-fixer",
+      "title": "JSON fixer",
+      "url": "https://github.com/MarkusIsaksson1982/llm-json-fixer",
+      "section": "BEDA",
+      "stack": ["Python", "MCP"],
+      "description": {
+        "en": "An MCP server that repairs malformed JSON from a language model with deterministic rules, so a caller can keep structured output even when the model’s text is slightly broken."
+      }
+    },
+    {
+      "id": "smhi-mcp",
+      "title": "Weather data MCP server",
+      "url": "https://github.com/MarkusIsaksson1982/smhi-mcp",
+      "section": "BEDA",
+      "stack": ["Python", "MCP"],
+      "description": {
+        "en": "An MCP server that reads open Swedish weather forecasts, warnings and observations from the official open-data API."
+      }
+    },
+    {
+      "id": "fullstack-observatory",
+      "title": "Full-stack observatory",
+      "url": "https://github.com/MarkusIsaksson1982/fullstack-observatory",
+      "section": "BEDA",
+      "stack": ["Python", "Express", "PostgreSQL", "Nginx"],
+      "description": {
+        "en": "A reference layout for a small stack: an Express API, PostgreSQL, Nginx, Terraform and Prometheus. It is a learning and portfolio repo, not a running production system."
+      }
+    },
+    {
+      "id": "observatory",
+      "title": "Observability stack",
+      "url": "https://github.com/MarkusIsaksson1982/observatory",
+      "section": "BEDA",
+      "stack": ["Python", "Grafana", "OpenTelemetry"],
+      "description": {
+        "en": "A self-hosted Grafana LGTM stack with OpenTelemetry instrumentation, service-level objectives and burn-rate alerts, used as a portfolio demo of an observability setup."
+      }
+    },
+    {
+      "id": "ai-data-flywheel",
+      "title": "Data flywheel simulation",
+      "url": "https://github.com/MarkusIsaksson1982/ai-data-flywheel",
+      "section": "ML",
+      "stack": ["Python"],
+      "description": {
+        "en": "A lightweight simulation of an AI data flywheel: how synthetic data, labelling and model updates can loop over time. It is a simulation, not a trained production model."
+      }
+    },
+    {
+      "id": "rag-vector-eval",
+      "title": "Retrieval evaluation",
+      "url": "https://github.com/MarkusIsaksson1982/rag-vector-eval",
+      "section": "ML",
+      "stack": ["Python", "Chroma", "SQL"],
+      "description": {
+        "en": "An offline evaluation of retrieval-augmented generation: vector search, then faithfulness, recall and ranking metrics, with SQL used to inspect the results."
+      }
+    },
+    {
+      "id": "agent-trace-evals",
+      "title": "Agent trace evaluations",
+      "url": "https://github.com/MarkusIsaksson1982/agent-trace-evals",
+      "section": "ML",
+      "stack": ["Python"],
+      "description": {
+        "en": "A Python evaluation harness, standard library only, that scores tool-using language-model agents from traces, including cases where the same prompt does not always give the same result."
+      }
+    },
+    {
+      "id": "hybrid-audit-ts",
+      "title": "Hybrid audit pipeline",
+      "url": "https://github.com/MarkusIsaksson1982/hybrid-audit-ts",
+      "section": "ML",
+      "stack": ["TypeScript"],
+      "description": {
+        "en": "A TypeScript audit pipeline that runs deterministic rules first and then a validated multi-prompt model step, so a model cannot silently override a hard rule."
+      }
+    },
+    {
+      "id": "polyglot-adapters",
+      "title": "Polyglot adapters",
+      "url": "https://github.com/MarkusIsaksson1982/polyglot-adapters",
+      "section": "CS",
+      "stack": ["C#", "PHP", "JavaScript"],
+      "description": {
+        "en": "PHP and C#/.NET adapters, plus a small ASP.NET API and a plain JavaScript page, for the same Python-centred workflow so the same idea can be called from more than one language."
+      }
+    }
+  ]
+}

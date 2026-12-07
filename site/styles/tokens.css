@@ -14,6 +14,14 @@
   --color-cyan: #7ec8c4;
   --color-cyan-dim: #163332;
   --color-danger-quiet: #c47a6a;
+  --color-cert-paper: #ffffff;
+  --color-cert-ink: #1b2433;
+  --color-cert-banner: #1b2433;
+  --color-cert-banner-text: #e8eef6;
+  --color-cert-frame: #1b2433;
+  --color-cert-pattern: #c5cad3;
+  --color-cert-ribbon: #1b2433;
+  --color-cert-line: #5a6270;
   --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
   --font-sans: system-ui, ui-sans-serif, "Segoe UI", Helvetica, Arial, sans-serif;
   --space-1: 0.25rem;

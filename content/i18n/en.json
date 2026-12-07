@@ -33,7 +33,7 @@
   "site.intro1": "This site demonstrates the skills I have learned and presents the freeCodeCamp curriculum itself: each section shows, through small pieces set in one invented workshop, what the section teaches.",
   "site.intro2": "Implementation is done by AI coding models under my direction and review. All examples use synthetic data.",
   "site.certHeading": "Six current certificates",
-  "site.certNote": "The certificates are the formal record. The built pieces show the skills in use; planned sections are marked as such.",
+  "site.certNote": "The verify links are the formal record on freeCodeCamp. The certificate images are generic illustrations in a similar layout, not copies of the official documents. The built pieces show the skills in use; planned sections are marked as such.",
   "site.pathHeading": "The path",
   "site.beyondHeading": "Beyond the six",
   "site.beyondIntro": "Older certificates, presented by the concepts learned rather than project by project.",
@@ -68,5 +68,13 @@
   "site.major": "Beyond the six current certificates",
   "site.plannedPiece": "Planned showcase piece",
   "site.attaches": "Attaches to",
-  "site.howAdd": "How to add a piece: see docs/EXTENDING.md in the repository."
+  "site.howAdd": "How to add a piece: see docs/EXTENDING.md in the repository.",
+  "site.browseHeading": "Two ways to browse",
+  "site.browseIntro": "You can follow the pieces built in this showcase, or look at public repositories I have attached or linked in job applications, grouped in the same study order.",
+  "site.builtHere": "Built here",
+  "site.builtHereNote": "The curriculum sections and the workshop pieces on this site.",
+  "site.projectRepos": "Project repos",
+  "site.projectReposNote": "Short descriptions of public repositories I have sent with applications, in freeCodeCamp study order.",
+  "site.projectReposLead": "These repositories are public and have been attached or linked in job applications. They are grouped under the curriculum section they most closely match. TypeScript-heavy repositories are listed under Front End Development Libraries even when they are not React interfaces. Descriptions stay short and do not go beyond what the repository itself shows. Planned curriculum sections can still appear here when a matching public repository exists.",
+  "site.certGeneric": "Generic illustration. The verify link is the official record."
 }

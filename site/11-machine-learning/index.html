@@ -38,6 +38,13 @@ nav.pager { display: flex; justify-content: space-between; margin-top: var(--spa
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+.certificates { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--space-6); padding: 0; list-style: none; }
+.certificate { margin: 0; display: grid; gap: var(--space-3); }
+.certificate-art { width: 100%; height: auto; display: block; }
+.certificate figcaption { font-size: var(--type-sm); color: var(--color-muted); overflow-wrap: anywhere; }
+.paths { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-4); margin-block: var(--space-4); }
+.repo-groups { display: grid; gap: var(--space-8); }
+.repo { margin: 0; }
 </style></head><body><a class="skip" href="#main">Skip to main content</a><header><nav aria-label="Showcase navigation"><a href="../">Full-stack showcase</a></nav></header><main id="main" tabindex="-1"><p><a href="../">Back to the showcase</a></p>
 <h1>11. Machine Learning with Python</h1>
 <p><a class="meta" href="https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/machine-learning-with-python-v7">Earned 2025-02-13 — Verify</a></p>
