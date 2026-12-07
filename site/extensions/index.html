@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Extensions</title><link rel="stylesheet" href="../styles/tokens.css"><style>
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--type-base)/1.6 var(--font-sans); }
+a { color: var(--color-green); }
+a:hover { color: var(--color-cyan); }
+:focus-visible { outline: 3px solid var(--color-amber); outline-offset: 3px; }
+.skip { position: absolute; left: -9999px; top: var(--space-2); background: var(--color-panel); padding: var(--space-2); }
+.skip:focus { left: var(--space-2); z-index: 2; }
+header, main, footer { width: min(76rem, calc(100% - 2rem)); margin-inline: auto; }
+header { padding-block: var(--space-4); border-bottom: 1px solid var(--color-line); }
+main { padding-block: var(--space-8); }
+footer { padding-block: var(--space-4); border-top: 1px solid var(--color-line); }
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: var(--type-2xl); }
+h2 { font-size: var(--type-xl); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--space-4); }
+.card { background: var(--color-panel); border: 1px solid var(--color-line); border-radius: var(--radius-md); padding: var(--space-4); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; list-style: none; }
+.chip { display: inline-block; border: 1px solid var(--color-line-strong); border-radius: var(--radius-sm); padding: 0 var(--space-2); font: var(--type-sm)/1.7 var(--font-mono); }
+.meta { color: var(--color-muted); }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; padding: var(--space-2); color: var(--color-text); }
+th, td { text-align: left; vertical-align: top; border: 1px solid var(--color-line-strong); padding: var(--space-3); }
+th { background: var(--color-bg-raise); }
+code { font-family: var(--font-mono); overflow-wrap: anywhere; }
+.adaptation { color: var(--color-text); }
+nav.pager { display: flex; justify-content: space-between; margin-top: var(--space-8); }
+@media (max-width: 47.999rem) {
+  table, tbody, tr, td { display: block; width: 100%; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  th { border: 0; }
+  tr { margin-block: var(--space-4); border: 1px solid var(--color-line-strong); }
+  td { border: 0; border-bottom: 1px solid var(--color-line); }
+  td::before { content: attr(data-label); display: block; color: var(--color-muted); font: var(--type-sm) var(--font-mono); margin-bottom: var(--space-1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+</style></head><body><a class="skip" href="#main">Skip to main content</a><header><nav aria-label="Showcase navigation"><a href="../">Full-stack showcase</a></nav></header><main id="main" tabindex="-1"><p><a href="../">Back to the showcase</a></p>
+<h1>Extensions</h1><div class="cards"><article class="card"><h2>Model Context Protocol piece</h2><p>Attaches to: <a href="../06-back-end-apis/">Back-End Development and APIs</a>, <a href="../10-information-security/">Information Security</a></p><p><span class="chip">Slot</span></p><p>No build yet. The back-end section is kept open so a Model Context Protocol piece can be added cleanly when it is wanted; see docs/EXTENDING.md.</p></article><article class="card"><h2>Multi-model comparison notes</h2><p>Attaches to: <a href="../11-machine-learning/">Machine Learning with Python</a>, <a href="../04-python/">Python</a></p><p><span class="chip">Planned</span></p><p>Planned: documented experiments comparing several AI models, next to the classic machine-learning library demos in section 11.</p></article><article class="card"><h2>Agent skills with bundled reference code</h2><p>Attaches to: <a href="../11-machine-learning/">Machine Learning with Python</a></p><p><span class="chip">Planned</span></p><p>Planned: one new skill that turns a programming concept into a small, tested demo, with a little bundled reference code that ties it to the curriculum. Skills I have published on Agensi have around 500 uses in total (December 2026). The specification is written; nothing is published until the skill exists.</p></article><article class="card"><h2>Corpus-style demo material</h2><p>Attaches to: <a href="../04-python/">Python</a>, <a href="../06-back-end-apis/">Back-End Development and APIs</a></p><p><span class="chip">Planned</span></p><p>Planned: demo content to be reused or extended from a project that appears in an external code corpus.</p></article></div><p>How to add a piece: see docs/EXTENDING.md in the repository.</p></main><footer>Synthetic workshop examples. A showcase by Markus Isaksson.</footer></body></html>

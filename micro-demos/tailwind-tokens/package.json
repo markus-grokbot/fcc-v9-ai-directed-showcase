@@ -1,0 +1,15 @@
+{
+  "name": "tailwind-tokens",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.3.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "vite": "^8.4.1",
+    "typescript": "^7.0.2"
+  }
+}

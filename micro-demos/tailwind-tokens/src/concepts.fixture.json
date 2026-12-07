@@ -1,0 +1,352 @@
+[
+  {
+    "id": "rwd-semantic-a11y",
+    "section": "RWD",
+    "concept": {
+      "en": "Semantic HTML and accessible structure"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "rwd-accessible-forms",
+    "section": "RWD",
+    "concept": {
+      "en": "Accessible forms: labels, fieldset and legend, hints"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "rwd-responsive-layout",
+    "section": "RWD",
+    "concept": {
+      "en": "Responsive layout with flexbox, grid, media queries and relative units"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "rwd-css-variables",
+    "section": "RWD",
+    "concept": {
+      "en": "CSS variables as design tokens"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "rwd-accessible-css",
+    "section": "RWD",
+    "concept": {
+      "en": "Accessible CSS: contrast, visible focus, reduced motion"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "be-node-http-core",
+    "section": "BEDA",
+    "concept": {
+      "en": "An HTTP server built from Node core modules (http, fs, path, url)"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "be-express-routing",
+    "section": "BEDA",
+    "concept": {
+      "en": "Express routing: GET routes, route parameters, routers mounted per resource"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "be-middleware",
+    "section": "BEDA",
+    "concept": {
+      "en": "Middleware chains: run once per router, short-circuit with an error response"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "be-rest-status",
+    "section": "BEDA",
+    "concept": {
+      "en": "REST resources with meaningful status codes (201, 400, 401, 403, 404, 405)"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "be-authn-jwt",
+    "section": "BEDA",
+    "concept": {
+      "en": "Authentication with a password hash check and a short-lived signed token"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "be-authz-roles",
+    "section": "BEDA",
+    "concept": {
+      "en": "Authorization by role and ownership, separate from authentication"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "be-security-headers",
+    "section": "BEDA",
+    "concept": {
+      "en": "Security headers and safe defaults for HTTP responses"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "be-output-escaping",
+    "section": "BEDA",
+    "concept": {
+      "en": "Treat user text as untrusted: escape before rendering"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "be-websockets",
+    "section": "BEDA",
+    "concept": {
+      "en": "WebSockets: a server that broadcasts to all open clients"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "be-health-errors",
+    "section": "BEDA",
+    "concept": {
+      "en": "Error handling and health checks: fail closed, never crash on bad input"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "be-npm",
+    "section": "BEDA",
+    "concept": {
+      "en": "npm packages and scripts"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "js-functions-loops-numbers",
+    "section": "JS",
+    "concept": {
+      "en": "Functions with input guards, loops and number methods"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "js-modules",
+    "section": "JS",
+    "concept": {
+      "en": "Modules: imports and exports"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "js-regex",
+    "section": "JS",
+    "concept": {
+      "en": "Regular expressions to classify and check text"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "js-dates",
+    "section": "JS",
+    "concept": {
+      "en": "Dates: parsing input and formatting in UTC"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "js-dom-events",
+    "section": "JS",
+    "concept": {
+      "en": "DOM manipulation and click events"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "js-json",
+    "section": "JS",
+    "concept": {
+      "en": "JSON: parse defensively, serialise for storage"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "js-hof",
+    "section": "JS",
+    "concept": {
+      "en": "Array methods and higher-order functions"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "js-async",
+    "section": "JS",
+    "concept": {
+      "en": "Asynchronous code with async/await"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "rdb-schema-constraints",
+    "section": "RDB",
+    "concept": {
+      "en": "Relational schema with primary keys, foreign keys, UNIQUE and NOT NULL"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "rdb-joins-aggregates",
+    "section": "RDB",
+    "concept": {
+      "en": "Joins and aggregate queries"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "rdb-bash-psql",
+    "section": "RDB",
+    "concept": {
+      "en": "Bash scripts that drive psql: loops, conditionals, functions"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "rdb-lookup-or-insert",
+    "section": "RDB",
+    "concept": {
+      "en": "Import with lookup-or-insert for reference rows"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "rdb-input-validation",
+    "section": "RDB",
+    "concept": {
+      "en": "Validating script input before it reaches the database"
+    },
+    "demo": {
+      "status": "built"
+    }
+  },
+  {
+    "id": "fedl-react-state",
+    "section": "FEDL",
+    "concept": {
+      "en": "React components, state and effects"
+    },
+    "demo": {
+      "status": "planned"
+    }
+  },
+  {
+    "id": "fedl-testing",
+    "section": "FEDL",
+    "concept": {
+      "en": "Types of front-end testing"
+    },
+    "demo": {
+      "status": "planned"
+    }
+  },
+  {
+    "id": "fedl-typescript",
+    "section": "FEDL",
+    "concept": {
+      "en": "TypeScript types, generics and narrowing"
+    },
+    "demo": {
+      "status": "planned"
+    }
+  },
+  {
+    "id": "py-oop",
+    "section": "PY",
+    "concept": {
+      "en": "Classes, encapsulation, inheritance and polymorphism"
+    },
+    "demo": {
+      "status": "planned"
+    }
+  },
+  {
+    "id": "py-errors",
+    "section": "PY",
+    "concept": {
+      "en": "Error handling"
+    },
+    "demo": {
+      "status": "planned"
+    }
+  },
+  {
+    "id": "py-algorithms",
+    "section": "PY",
+    "concept": {
+      "en": "Searching, sorting, recursion and dynamic programming"
+    },
+    "demo": {
+      "status": "planned"
+    }
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "_note": "Design tokens (D-06). Base values come from style variation B (dark developer / terminal), chosen by Markus on 2026-12-07. Colour values are a starting point; site/styles/tokens.css is generated from this file by scripts/build-tokens.js. Micro-pages and micro-demos may override tokens locally.",
+  "style": "B",
+  "color": {
+    "bg": "#0c0e0c",
+    "bg-raise": "#121612",
+    "panel": "#101410",
+    "line": "#2a332c",
+    "line-strong": "#3d4a40",
+    "text": "#d7e2d8",
+    "muted": "#8e9d90",
+    "green": "#7dcea0",
+    "green-dim": "#1c3a2c",
+    "amber": "#e0b15a",
+    "amber-dim": "#3a2e16",
+    "cyan": "#7ec8c4",
+    "cyan-dim": "#163332",
+    "danger-quiet": "#c47a6a"
+  },
+  "font": {
+    "mono": "ui-monospace, \"Cascadia Code\", \"Source Code Pro\", Menlo, Consolas, monospace",
+    "sans": "system-ui, ui-sans-serif, \"Segoe UI\", Helvetica, Arial, sans-serif"
+  },
+  "space": {
+    "1": "0.25rem",
+    "2": "0.5rem",
+    "3": "0.75rem",
+    "4": "1rem",
+    "6": "1.5rem",
+    "8": "2rem",
+    "12": "3rem"
+  },
+  "type": {
+    "sm": "0.82rem",
+    "base": "1.02rem",
+    "lg": "1.25rem",
+    "xl": "1.6rem",
+    "2xl": "2.2rem"
+  },
+  "radius": {
+    "sm": "2px",
+    "md": "4px"
+  },
+  "breakpoint": {
+    "md": "48rem",
+    "lg": "72rem"
+  },
+  "contrast": {
+    "pairs": [
+      [
+        "text",
+        "bg",
+        4.5
+      ],
+      [
+        "muted",
+        "bg",
+        4.5
+      ],
+      [
+        "green",
+        "bg",
+        4.5
+      ],
+      [
+        "cyan",
+        "bg",
+        4.5
+      ],
+      [
+        "amber",
+        "bg",
+        4.5
+      ],
+      [
+        "text",
+        "panel",
+        4.5
+      ]
+    ]
+  }
+}

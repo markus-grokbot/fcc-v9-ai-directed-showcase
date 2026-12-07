@@ -1,0 +1,74 @@
+{
+ "_note": "Order of freeCodeCamp's own curriculum registry (curriculum/structure/curriculum.json) at the pinned commit, filtered to the superblocks this showcase uses. The six v9 certifications appear in the order the Certified Full-Stack Developer path lists them; the legacy superblocks keep their registry order. position = index in the full registry.",
+ "commit": "3d9b652a2072aea0e04541986e0b1449981daee0",
+ "order": [
+  {
+   "superblock": "responsive-web-design-v9",
+   "position": 30
+  },
+  {
+   "superblock": "javascript-v9",
+   "position": 31
+  },
+  {
+   "superblock": "front-end-development-libraries-v9",
+   "position": 32
+  },
+  {
+   "superblock": "python-v9",
+   "position": 33
+  },
+  {
+   "superblock": "relational-databases-v9",
+   "position": 37
+  },
+  {
+   "superblock": "back-end-development-and-apis-v9",
+   "position": 38
+  },
+  {
+   "superblock": "full-stack-developer-v9",
+   "position": 39
+  },
+  {
+   "superblock": "data-visualization",
+   "position": 3
+  },
+  {
+   "superblock": "quality-assurance",
+   "position": 5
+  },
+  {
+   "superblock": "scientific-computing-with-python",
+   "position": 6
+  },
+  {
+   "superblock": "data-analysis-with-python",
+   "position": 7
+  },
+  {
+   "superblock": "information-security",
+   "position": 8
+  },
+  {
+   "superblock": "machine-learning-with-python",
+   "position": 10
+  },
+  {
+   "superblock": "college-algebra-with-python",
+   "position": 15
+  },
+  {
+   "superblock": "foundational-c-sharp-with-microsoft",
+   "position": 17
+  },
+  {
+   "superblock": "a2-english-for-developers",
+   "position": 18
+  },
+  {
+   "superblock": "b1-english-for-developers",
+   "position": 21
+  }
+ ]
+}

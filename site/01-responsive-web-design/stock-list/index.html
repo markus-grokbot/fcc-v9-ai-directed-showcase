@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock list</title>
+<link rel="stylesheet" href="../../styles/tokens.css">
+<link rel="stylesheet" href="../workshop.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main</a>
+<header class="site-header">
+<p class="brand">The workshop</p>
+<nav aria-label="Section pages">
+<a href="../">Section 1 overview</a>
+<a href="../job-request-form/">Job request</a>
+<a href="../tool-cards/">Tool cards</a>
+<a href="../handbook/">Handbook</a>
+<a href="../open-day/">Open day</a>
+</nav>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+<h1>Stock list</h1>
+<p class="summary">Eight materials. Three are low and two are out. Status uses a word and a symbol.</p>
+<div class="table-wrap">
+<table>
+<caption>Materials on the rack</caption>
+<thead>
+<tr>
+<th scope="col">Material</th>
+<th scope="col">Unit</th>
+<th scope="col">Quantity</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="in-stock" data-status="in stock">
+<th scope="row">Pine board</th>
+<td>metre</td>
+<td>24 <span class="level level-3" aria-hidden="true"><span></span><span></span><span></span></span></td>
+<td><span class="status">✓ in stock</span></td>
+</tr>
+<tr class="in-stock" data-status="in stock">
+<th scope="row">Birch ply</th>
+<td>sheet</td>
+<td>6 <span class="level level-3" aria-hidden="true"><span></span><span></span><span></span></span></td>
+<td><span class="status">✓ in stock</span></td>
+</tr>
+<tr class="low" data-status="low">
+<th scope="row">Oak strip</th>
+<td>metre</td>
+<td>3 <span class="level level-2" aria-hidden="true"><span></span><span></span><span></span></span></td>
+<td><span class="status">! low</span></td>
+</tr>
+<tr class="low" data-status="low">
+<th scope="row">Brass screw</th>
+<td>box</td>
+<td>2 <span class="level level-2" aria-hidden="true"><span></span><span></span><span></span></span></td>
+<td><span class="status">! low</span></td>
+</tr>
+<tr class="out" data-status="out">
+<th scope="row">Hide glue</th>
+<td>tin</td>
+<td>0 <span class="level level-1" aria-hidden="true"><span></span><span></span><span></span></span></td>
+<td><span class="status">× out</span></td>
+</tr>
+<tr class="in-stock" data-status="in stock">
+<th scope="row">Linseed oil</th>
+<td>litre</td>
+<td>8 <span class="level level-3" aria-hidden="true"><span></span><span></span><span></span></span></td>
+<td><span class="status">✓ in stock</span></td>
+</tr>
+<tr class="low" data-status="low">
+<th scope="row">Sandpaper</th>
+<td>pack</td>
+<td>1 <span class="level level-2" aria-hidden="true"><span></span><span></span><span></span></span></td>
+<td><span class="status">! low</span></td>
+</tr>
+<tr class="out" data-status="out">
+<th scope="row">Beeswax</th>
+<td>block</td>
+<td>0 <span class="level level-1" aria-hidden="true"><span></span><span></span><span></span></span></td>
+<td><span class="status">× out</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</main>
+<footer class="site-footer">
+<p>Synthetic workshop example.</p>
+<p>Demonstrates a captioned table, row status text, and a scrollable wrapper.</p>
+</footer>
+</body>
+</html>

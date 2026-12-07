@@ -1,0 +1,541 @@
+{
+  "_note": "Master order of the showcase (D-36). Sections 1-6 follow the order of the six current certifications in freeCodeCamp's curriculum registry (sources/fcc/study-order.json); 7-14 are the legacy certifications in registry order, presented by concepts learned. Scientific Computing with Python is folded into section 4 (three projects not in the newer Python certificate become section 4 pieces). combinesWith lists EARLIER sections only (cumulative rule, D-38).",
+  "sections": [
+    {
+      "n": 1,
+      "slug": "responsive-web-design",
+      "code": "RWD",
+      "kind": "primary",
+      "cert": "responsive-web-design-v9",
+      "superblock": "responsive-web-design-v9",
+      "title": "Responsive Web Design",
+      "combinesWith": [],
+      "cumulative": {
+        "en": "Five static pages for the workshop's public face. They stand alone: this is the first toolkit, so nothing earlier exists to combine with."
+      },
+      "generalRelevance": {
+        "en": "Page structure, accessible forms, responsive layout and shared colour, spacing and type settings."
+      },
+      "derived": true
+    },
+    {
+      "n": 2,
+      "slug": "javascript",
+      "code": "JS",
+      "kind": "primary",
+      "cert": "javascript-v9",
+      "superblock": "javascript-v9",
+      "title": "JavaScript",
+      "combinesWith": [
+        "RWD"
+      ],
+      "cumulative": {
+        "en": "Five scripts that give the section 1 pages their behaviour: job notes converted to HTML (handbook), bench timer pads (open day), a next-tool vote (tool cards), a stock ledger class that agrees with the stock list, and a forecast lookup. They load the same shared workshop data and style settings as section 1."
+      },
+      "generalRelevance": {
+        "en": "How a program thinks: text handling, events, data structures, classes and asynchronous calls."
+      },
+      "derived": true
+    },
+    {
+      "n": 3,
+      "slug": "front-end-libraries",
+      "code": "FEDL",
+      "kind": "primary",
+      "cert": "front-end-development-libraries-v9",
+      "superblock": "front-end-development-libraries-v9",
+      "title": "Front End Development Libraries",
+      "combinesWith": [
+        "RWD",
+        "JS"
+      ],
+      "cumulative": {
+        "en": "A React and TypeScript app with one panel per project (currency quote, peg board, gallery, flashcards, mascot) and a shop-floor panel. It imports the section 2 modules (the ledger, the vote and the notes converter), reads the shared workshop data and uses the same style settings."
+      },
+      "generalRelevance": {
+        "en": "How interfaces stay manageable as they grow: reusable interface parts, state, typed data and tests."
+      },
+      "derived": true
+    },
+    {
+      "n": 4,
+      "slug": "python",
+      "code": "PY",
+      "kind": "primary",
+      "cert": "python-v9",
+      "superblock": "python-v9",
+      "title": "Python",
+      "combinesWith": [
+        "RWD",
+        "JS"
+      ],
+      "cumulative": {
+        "en": "Python produces and checks the data the pages show: a stock export writes the shared workshop data file (stock status, tool ranks and job end times) that sections 1, 2 and 5 read or test against. Eight Python pieces with tests sit beside it."
+      },
+      "generalRelevance": {
+        "en": "How data and logic are organised in code: dictionaries, classes, recursion, clock arithmetic and simulation."
+      },
+      "derived": true
+    },
+    {
+      "n": 5,
+      "slug": "relational-databases",
+      "code": "RDB",
+      "kind": "primary",
+      "cert": "relational-databases-v9",
+      "superblock": "relational-databases-v9",
+      "title": "Relational Databases",
+      "combinesWith": [
+        "PY",
+        "JS"
+      ],
+      "cumulative": {
+        "en": "One PostgreSQL workshop database (stock, jobs, bookings, a scoring game) is seeded from the Python-produced data file; the SQL and the seed are tested against a throwaway cluster, and the same names and numbers appear as in sections 1 and 2."
+      },
+      "generalRelevance": {
+        "en": "How facts are stored so they stay consistent: schemas, keys, joins and scripts."
+      },
+      "derived": true
+    },
+    {
+      "n": 6,
+      "slug": "back-end-apis",
+      "code": "BEDA",
+      "kind": "primary",
+      "cert": "back-end-development-and-apis-v9",
+      "superblock": "back-end-development-and-apis-v9",
+      "title": "Back-End Development and APIs",
+      "combinesWith": [
+        "RDB",
+        "PY",
+        "JS",
+        "FEDL",
+        "RWD"
+      ],
+      "cumulative": {
+        "en": "A small HTTP API over the shared workshop data: stock, a tool-lending ledger with roles and signed tokens, crew profiles, a date service and a chat handshake. It runs in memory and is not yet connected to the database; the API reference page is generated from real requests."
+      },
+      "generalRelevance": {
+        "en": "How web services receive requests, send them to the right handler, check who may use them and push live updates."
+      },
+      "derived": true
+    },
+    {
+      "n": 7,
+      "slug": "data-visualization",
+      "code": "DV",
+      "kind": "legacy",
+      "cert": "data-visualization",
+      "superblock": "data-visualization",
+      "title": "Data Visualization",
+      "combinesWith": [
+        "RDB",
+        "BEDA",
+        "FEDL"
+      ],
+      "summary": {
+        "en": "Data visualization is the work of turning numbers into charts, graphs, and maps so patterns are easy to see. It matters in software work because reports and dashboards often need to show data clearly rather than list rows of figures."
+      },
+      "concepts": [
+        {
+          "en": "Charts and graphs with D3"
+        },
+        {
+          "en": "Maps"
+        },
+        {
+          "en": "JSON (a text format for data)"
+        },
+        {
+          "en": "Fetching data from an API (a service that returns data)"
+        },
+        {
+          "en": "Background requests that load data without reloading the page (AJAX)"
+        },
+        {
+          "en": "Presenting different data types"
+        }
+      ],
+      "majorBeyondSix": {
+        "en": "The six current certificates rarely cover turning stored data into charts and maps, or fetching JSON through an API, so this section adds a visual presentation layer on top of back-end and front-end work."
+      },
+      "cumulative": {
+        "en": "A workshop stock chart board that reads a synthetic ledger from the relational-database (RDB) piece through the back-end development and APIs (BEDA) piece's JSON route and lays the chart into the front-end development libraries (FEDL) piece's page, because charting data is natural once there are stored records, an API to fetch them, and a page to show them."
+      },
+      "status": "planned"
+    },
+    {
+      "n": 8,
+      "slug": "quality-assurance",
+      "code": "QA",
+      "kind": "legacy",
+      "cert": "quality-assurance-v7",
+      "superblock": "quality-assurance",
+      "title": "Quality Assurance",
+      "combinesWith": [
+        "BEDA",
+        "RDB"
+      ],
+      "summary": {
+        "en": "Quality assurance is the work of writing tests that check software still behaves as expected after changes. It matters in software work because untested programs break quietly, and tests let a team change code without guessing."
+      },
+      "concepts": [
+        {
+          "en": "Unit and functional HTTP tests"
+        },
+        {
+          "en": "Test assertions with Chai"
+        },
+        {
+          "en": "Advanced Node and Express server concepts"
+        },
+        {
+          "en": "Pug template engine"
+        },
+        {
+          "en": "Passport authentication"
+        },
+        {
+          "en": "Socket.io real-time communication"
+        }
+      ],
+      "majorBeyondSix": {
+        "en": "The six current certificates build features and test some of them along the way, but do not teach automated testing as its own subject (unit and functional tests, assertion libraries), so this section adds that."
+      },
+      "cumulative": {
+        "en": "A workshop ledger test bench that wraps the back-end development and APIs (BEDA) piece's routes and the relational-database (RDB) piece's synthetic records in unit and HTTP checks, because automated tests become meaningful when there is a real service and stored data to check."
+      },
+      "status": "planned"
+    },
+    {
+      "n": 9,
+      "slug": "data-analysis",
+      "code": "DA",
+      "kind": "legacy",
+      "cert": "data-analysis-with-python-v7",
+      "superblock": "data-analysis-with-python",
+      "title": "Data Analysis with Python",
+      "combinesWith": [
+        "RDB",
+        "PY",
+        "DV"
+      ],
+      "summary": {
+        "en": "Data analysis is the work of reading data from files or databases, cleaning it, and summarising it so patterns become clear. It matters in software work because products collect data and someone has to turn it into answers people can trust."
+      },
+      "concepts": [
+        {
+          "en": "Reading data from CSV files"
+        },
+        {
+          "en": "Reading data from SQL databases"
+        },
+        {
+          "en": "NumPy for numerical work"
+        },
+        {
+          "en": "Pandas for tabular data"
+        },
+        {
+          "en": "Matplotlib for plotting"
+        },
+        {
+          "en": "Seaborn for statistical plots"
+        },
+        {
+          "en": "Processing and visualising data"
+        }
+      ],
+      "majorBeyondSix": {
+        "en": "The six current certificates teach Python basics but not the analysis libraries that clean, summarise, and plot real datasets, so this section adds a data-processing layer that is largely new."
+      },
+      "cumulative": {
+        "en": "A workshop job-times report that takes the synthetic ledger from the relational-database (RDB) piece, cleans and summarises it with the Python (PY) piece's code, and passes a small table to the data-visualization (DV) chart board, because analysing data and then drawing it is the natural order of that work."
+      },
+      "status": "planned"
+    },
+    {
+      "n": 10,
+      "slug": "information-security",
+      "code": "IS",
+      "kind": "legacy",
+      "cert": "information-security-v7",
+      "superblock": "information-security",
+      "title": "Information Security",
+      "combinesWith": [
+        "BEDA",
+        "QA"
+      ],
+      "summary": {
+        "en": "Information security is the work of protecting data and systems by tightening settings, checking for weaknesses, and exposing only what is needed. It matters in software work because online services hold personal information and a small mistake can leak it."
+      },
+      "concepts": [
+        {
+          "en": "HTTP security headers with HelmetJS"
+        },
+        {
+          "en": "Content Security Policy"
+        },
+        {
+          "en": "Anonymising identifiers before storing them"
+        },
+        {
+          "en": "TCP client basics"
+        },
+        {
+          "en": "Port scanning with Nmap"
+        },
+        {
+          "en": "Penetration testing (probing for weaknesses)"
+        }
+      ],
+      "majorBeyondSix": {
+        "en": "The six current certificates cover login and back-end work, but not security headers, privacy by design or probing a system for weaknesses, so this section adds those defensive basics."
+      },
+      "cumulative": {
+        "en": "A locked-down workshop noticeboard that reuses the back-end development and APIs (BEDA) piece's routes and the quality-assurance (QA) test bench, with synthetic requests only, because security settings mean little unless a test can confirm every response carries them."
+      },
+      "status": "planned"
+    },
+    {
+      "n": 11,
+      "slug": "machine-learning",
+      "code": "ML",
+      "kind": "legacy",
+      "cert": "machine-learning-with-python-v7",
+      "superblock": "machine-learning-with-python",
+      "title": "Machine Learning with Python",
+      "combinesWith": [
+        "DA",
+        "DV"
+      ],
+      "summary": {
+        "en": "Machine learning is the work of training a program on examples so it can make predictions or find patterns instead of following hand-written rules. It matters in software work because recommendation, sorting, and forecasting features often depend on it."
+      },
+      "concepts": [
+        {
+          "en": "TensorFlow for building models"
+        },
+        {
+          "en": "How neural networks learn"
+        },
+        {
+          "en": "Deep neural networks"
+        },
+        {
+          "en": "Recurrent neural networks"
+        },
+        {
+          "en": "Convolutional neural networks"
+        },
+        {
+          "en": "Natural language processing"
+        },
+        {
+          "en": "Reinforcement learning"
+        }
+      ],
+      "majorBeyondSix": {
+        "en": "The six current certificates teach programming and data handling but do not strongly cover training models or how neural networks learn, so this section adds that predictive layer."
+      },
+      "cumulative": {
+        "en": "A workshop tool-wear predictor that reuses the data-analysis (DA) piece to clean synthetic sensor readings and the data-visualization (DV) piece to chart results, documenting side-by-side comparisons between several AI models alongside the classic machine-learning library demos, because comparing models is natural once the data is prepared and outcomes are visible."
+      },
+      "status": "planned"
+    },
+    {
+      "n": 12,
+      "slug": "college-algebra",
+      "code": "CA",
+      "kind": "legacy",
+      "cert": "college-algebra-with-python-v8",
+      "superblock": "college-algebra-with-python",
+      "title": "College Algebra with Python",
+      "combinesWith": [
+        "PY",
+        "DA",
+        "RDB"
+      ],
+      "summary": {
+        "en": "College algebra is the study of numbers, equations, and graphs that describe how quantities relate. It matters in software work because calculators, pricing rules, and data models all rest on algebra that a programmer must translate into code."
+      },
+      "concepts": [
+        {
+          "en": "Ratios and proportions"
+        },
+        {
+          "en": "Solving for X"
+        },
+        {
+          "en": "Fractions and decimals"
+        },
+        {
+          "en": "Functions and graphing"
+        },
+        {
+          "en": "Linear and quadratic equations"
+        },
+        {
+          "en": "Systems of equations"
+        },
+        {
+          "en": "Simple and compound interest"
+        }
+      ],
+      "majorBeyondSix": {
+        "en": "The six current certificates use arithmetic inside programs but do not strongly cover formal algebra, so this section fills in the equation-solving and graphing foundations behind financial and data work."
+      },
+      "cumulative": {
+        "en": "A workshop quote and loan calculator that reuses the Python (PY) piece for the formulas and the data-analysis (DA) piece to check results against the synthetic ledger from the relational-database (RDB) piece, because pricing and interest questions are algebra applied to stored figures."
+      },
+      "status": "planned"
+    },
+    {
+      "n": 13,
+      "slug": "csharp",
+      "code": "CS",
+      "kind": "legacy",
+      "cert": "foundational-c-sharp-with-microsoft",
+      "superblock": "foundational-c-sharp-with-microsoft",
+      "title": "Foundational C# with Microsoft",
+      "combinesWith": [
+        "JS",
+        "RDB"
+      ],
+      "summary": {
+        "en": "C# is a general-purpose programming language, and this section covers its core syntax, logic, methods, and debugging. It matters in software work because many workplaces use more than one language, and these ideas carry across them."
+      },
+      "concepts": [
+        {
+          "en": "Writing first C# code"
+        },
+        {
+          "en": "Console applications"
+        },
+        {
+          "en": "Adding logic to console applications"
+        },
+        {
+          "en": "Working with variable data"
+        },
+        {
+          "en": "Creating methods"
+        },
+        {
+          "en": "Debugging C# applications"
+        }
+      ],
+      "majorBeyondSix": {
+        "en": "The six current certificates teach programming mainly in JavaScript and Python, so this section is an honest addition of a second, statically typed language and its debugging workflow rather than a new concept area."
+      },
+      "cumulative": {
+        "en": "A small workshop ticket console that reuses the JavaScript (JS) piece's ticket rules and the relational-database (RDB) piece's synthetic records re-created in C#, because translating an existing job flow into another language is the clearest way to show what carries over."
+      },
+      "status": "planned"
+    },
+    {
+      "n": 14,
+      "slug": "english-for-developers",
+      "code": "EN",
+      "kind": "legacy",
+      "cert": "b1-english-for-developers",
+      "superblock": "b1-english-for-developers",
+      "title": "English for Developers (A2 and B1)",
+      "combinesWith": [
+        "QA",
+        "DV"
+      ],
+      "summary": {
+        "en": "English for developers covers the everyday English used in a software team, from greetings and short team updates to explaining code and sharing opinions. It matters in software work because teams often work across languages, and clear written English keeps plans, bug reports, and documentation understandable."
+      },
+      "concepts": [
+        {
+          "en": "Greetings and introductions"
+        },
+        {
+          "en": "Describing a current project"
+        },
+        {
+          "en": "Roles and responsibilities"
+        },
+        {
+          "en": "Basic programming vocabulary"
+        },
+        {
+          "en": "Documenting code"
+        },
+        {
+          "en": "Reading code documentation"
+        },
+        {
+          "en": "Conditionals and present perfect"
+        }
+      ],
+      "majorBeyondSix": {
+        "en": "The six current certificates do not cover workplace communication, so this section adds written and spoken English for developer settings rather than another technical skill."
+      },
+      "cumulative": {
+        "en": "In the workshop, the demo is the written text itself: the labels, job notes, and ledger explanations for the other pieces are written in the plain developer English that the section's A2 and B1 parts practise, reusing the quality-assurance (QA) and data-visualization (DV) pieces, because clear documentation of workshop work is the skill being shown."
+      },
+      "status": "planned"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "mcp",
+      "title": {
+        "en": "Model Context Protocol piece"
+      },
+      "attachesTo": [
+        "BEDA",
+        "IS"
+      ],
+      "status": "slot",
+      "note": {
+        "en": "No build yet. The back-end section is kept open so a Model Context Protocol piece can be added cleanly when it is wanted; see docs/EXTENDING.md."
+      }
+    },
+    {
+      "id": "ml-multi-ai",
+      "title": {
+        "en": "Multi-model comparison notes"
+      },
+      "attachesTo": [
+        "ML",
+        "PY"
+      ],
+      "status": "planned",
+      "note": {
+        "en": "Planned: documented experiments comparing several AI models, next to the classic machine-learning library demos in section 11."
+      }
+    },
+    {
+      "id": "agent-skills",
+      "title": {
+        "en": "Agent skills with bundled reference code"
+      },
+      "attachesTo": [
+        "ML"
+      ],
+      "status": "planned",
+      "spec": "extensions/agent-skills/SKILL-SPEC.md",
+      "note": {
+        "en": "Planned: one new skill that turns a programming concept into a small, tested demo, with a little bundled reference code that ties it to the curriculum. Skills I have published on Agensi have around 500 uses in total (December 2026). The specification is written; nothing is published until the skill exists."
+      }
+    },
+    {
+      "id": "xerj-demo",
+      "title": {
+        "en": "Corpus-style demo material"
+      },
+      "attachesTo": [
+        "PY",
+        "BEDA"
+      ],
+      "status": "planned",
+      "note": {
+        "en": "Planned: demo content to be reused or extended from a project that appears in an external code corpus."
+      }
+    }
+  ]
+}

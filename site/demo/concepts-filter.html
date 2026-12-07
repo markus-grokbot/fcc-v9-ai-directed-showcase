@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="demo.conceptFilter.title">Responsive concept filter</title>
+  <link rel="stylesheet" href="./demo.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="demo.conceptFilter.skipLink">Skip to main content</a>
+  <header class="site-header">
+    <p class="eyebrow" data-i18n="demo.conceptFilter.eyebrow">Synthetic curriculum data</p>
+    <h1 data-i18n="demo.conceptFilter.title">Responsive concept filter</h1>
+  </header>
+  <main id="main">
+    <div class="layout">
+      <form class="filters" aria-labelledby="filters-heading">
+        <h2 id="filters-heading" data-i18n="demo.conceptFilter.filtersHeading">Filter concepts</h2>
+        <fieldset>
+          <legend data-i18n="demo.conceptFilter.sectionLegend">Section</legend>
+          <div class="radio-row">
+            <label for="section-all"><input id="section-all" type="radio" name="section" value="all" checked> <span data-i18n="demo.conceptFilter.all">All</span></label>
+            <label for="section-rwd"><input id="section-rwd" type="radio" name="section" value="RWD"> RWD</label>
+            <label for="section-js"><input id="section-js" type="radio" name="section" value="JS"> JS</label>
+            <label for="section-fedl"><input id="section-fedl" type="radio" name="section" value="FEDL"> FEDL</label>
+            <label for="section-py"><input id="section-py" type="radio" name="section" value="PY"> PY</label>
+            <label for="section-rdb"><input id="section-rdb" type="radio" name="section" value="RDB"> RDB</label>
+            <label for="section-beda"><input id="section-beda" type="radio" name="section" value="BEDA"> BEDA</label>
+          </div>
+        </fieldset>
+        <div class="search-field">
+          <label for="concept-search" data-i18n="demo.conceptFilter.searchLabel">Search</label>
+          <input id="concept-search" type="search" name="query" aria-describedby="search-hint" autocomplete="off">
+          <p id="search-hint" class="hint" data-i18n="demo.conceptFilter.searchHint">Matches the concept text or identifier; leave blank to show every concept.</p>
+        </div>
+      </form>
+      <section class="results" aria-labelledby="results-heading">
+        <h2 id="results-heading" data-i18n="demo.conceptFilter.resultsHeading">Results</h2>
+        <p id="result-count" aria-live="polite" data-count-one="{n} concept" data-count-other="{n} concepts" data-i18n-attrs="data-count-one:demo.conceptFilter.countOne data-count-other:demo.conceptFilter.countOther">0 concepts</p>
+        <ul class="concept-list" data-concepts></ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p data-i18n="demo.conceptFilter.footer">Synthetic data only.</p>
+  </footer>
+  <script type="module" src="./concepts-filter.js"></script>
+</body>
+</html>

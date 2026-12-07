@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Section 6 API reference</title>
+  <link rel="stylesheet" href="../../styles/tokens.css">
+  <style>
+    body { color: var(--color-text); background: var(--color-background); font-family: var(--font-body); font-size: var(--type-body); margin: var(--space-4); }
+    a { color: var(--color-link); }
+    main { max-width: 56rem; margin: 0 auto; }
+    section { border-radius: var(--radius-medium); padding: var(--space-3); margin-block: var(--space-3); border: 1px solid var(--color-border); }
+    pre { overflow-x: auto; padding: var(--space-2); background: var(--color-surface); }
+  </style>
+</head>
+<body>
+  <a href="#main">Skip to content</a>
+  <header><p>Workshop showcase</p></header>
+  <nav aria-label="Section navigation"><a href="../">Section 6 overview</a></nav>
+  <main id="main" tabindex="-1">
+    <h1>Back-end API reference</h1>
+    <section><h2>GET /api/health</h2><p>Status: 200</p><pre><code>{
+  &quot;ok&quot;: true
+}</code></pre></section>
+<section><h2>GET /api/materials</h2><p>Status: 200</p><pre><code>[
+  {
+    &quot;name&quot;: &quot;Pine board&quot;,
+    &quot;unit&quot;: &quot;metre&quot;,
+    &quot;quantity&quot;: 24,
+    &quot;status&quot;: &quot;in stock&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Birch ply&quot;,
+    &quot;unit&quot;: &quot;sheet&quot;,
+    &quot;quantity&quot;: 6,
+    &quot;status&quot;: &quot;in stock&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Oak strip&quot;,
+    &quot;unit&quot;: &quot;metre&quot;,
+    &quot;quantity&quot;: 3,
+    &quot;status&quot;: &quot;low&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Brass screw&quot;,
+    &quot;unit&quot;: &quot;box&quot;,
+    &quot;quantity&quot;: 2,
+    &quot;status&quot;: &quot;low&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Hide glue&quot;,
+    &quot;unit&quot;: &quot;tin&quot;,
+    &quot;quantity&quot;: 0,
+    &quot;status&quot;: &quot;out&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Linseed oil&quot;,
+    &quot;unit&quot;: &quot;litre&quot;,
+    &quot;quantity&quot;: 8,
+    &quot;status&quot;: &quot;in stock&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Sandpaper&quot;,
+    &quot;unit&quot;: &quot;pack&quot;,
+    &quot;quantity&quot;: 1,
+    &quot;status&quot;: &quot;low&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Beeswax&quot;,
+    &quot;unit&quot;: &quot;block&quot;,
+    &quot;quantity&quot;: 0,
+    &quot;status&quot;: &quot;out&quot;
+  }
+]</code></pre></section>
+<section><h2>GET /api/materials?status=low</h2><p>Status: 200</p><pre><code>[
+  {
+    &quot;name&quot;: &quot;Oak strip&quot;,
+    &quot;unit&quot;: &quot;metre&quot;,
+    &quot;quantity&quot;: 3,
+    &quot;status&quot;: &quot;low&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Brass screw&quot;,
+    &quot;unit&quot;: &quot;box&quot;,
+    &quot;quantity&quot;: 2,
+    &quot;status&quot;: &quot;low&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Sandpaper&quot;,
+    &quot;unit&quot;: &quot;pack&quot;,
+    &quot;quantity&quot;: 1,
+    &quot;status&quot;: &quot;low&quot;
+  }
+]</code></pre></section>
+<section><h2>GET /api/materials/Oak%20strip</h2><p>Status: 200</p><pre><code>{
+  &quot;name&quot;: &quot;Oak strip&quot;,
+  &quot;unit&quot;: &quot;metre&quot;,
+  &quot;quantity&quot;: 3,
+  &quot;status&quot;: &quot;low&quot;
+}</code></pre></section>
+<section><h2>GET /api/tools</h2><p>Status: 200</p><pre><code>[
+  {
+    &quot;name&quot;: &quot;Saw&quot;,
+    &quot;use&quot;: &quot;Cuts stock to length.&quot;,
+    &quot;rank&quot;: &quot;A&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Sander&quot;,
+    &quot;use&quot;: &quot;Smooths a face before finish.&quot;,
+    &quot;rank&quot;: &quot;K&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Drill&quot;,
+    &quot;use&quot;: &quot;Bores holes for fixings.&quot;,
+    &quot;rank&quot;: &quot;Q&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Plane&quot;,
+    &quot;use&quot;: &quot;Trues an edge in long strokes.&quot;,
+    &quot;rank&quot;: &quot;J&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Chisel&quot;,
+    &quot;use&quot;: &quot;Pares waste from a joint.&quot;,
+    &quot;rank&quot;: &quot;10&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Clamp&quot;,
+    &quot;use&quot;: &quot;Holds parts while glue sets.&quot;,
+    &quot;rank&quot;: &quot;9&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Vise&quot;,
+    &quot;use&quot;: &quot;Grips work at the bench.&quot;,
+    &quot;rank&quot;: &quot;8&quot;
+  },
+  {
+    &quot;name&quot;: &quot;Lathe&quot;,
+    &quot;use&quot;: &quot;Turns round parts between centres.&quot;,
+    &quot;rank&quot;: &quot;7&quot;
+  }
+]</code></pre></section>
+<section><h2>GET /api/jobs</h2><p>Status: 200</p><pre><code>[
+  {
+    &quot;name&quot;: &quot;shelf&quot;,
+    &quot;start&quot;: &quot;10:15 AM&quot;,
+    &quot;minutes&quot;: 150,
+    &quot;end&quot;: &quot;12:45 PM&quot;
+  },
+  {
+    &quot;name&quot;: &quot;stool&quot;,
+    &quot;start&quot;: &quot;11:40 PM&quot;,
+    &quot;minutes&quot;: 95,
+    &quot;end&quot;: &quot;01:15 AM (next day)&quot;
+  },
+  {
+    &quot;name&quot;: &quot;frame&quot;,
+    &quot;start&quot;: &quot;02:30 PM&quot;,
+    &quot;minutes&quot;: 725,
+    &quot;end&quot;: &quot;02:35 AM (next day)&quot;
+  }
+]</code></pre></section>
+<section><h2>GET /api/date/0</h2><p>Status: 200</p><pre><code>{
+  &quot;unix&quot;: 0,
+  &quot;utc&quot;: &quot;Thu, 01 Jan 1970 00:00:00 GMT&quot;
+}</code></pre></section>
+<section><h2>GET /crew/crew-lead</h2><p>Status: 200</p><pre><code>&quot;&lt;!doctype html&gt;&lt;html lang=\&quot;en\&quot;&gt;&lt;head&gt;&lt;meta charset=\&quot;utf-8\&quot;&gt;&lt;title&gt;Crew lead&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;main&gt;&lt;h1&gt;Crew lead&lt;/h1&gt;&lt;p&gt;Coordinates safe work and keeps each job moving.&lt;/p&gt;&lt;/main&gt;&lt;/body&gt;&lt;/html&gt;&quot;</code></pre></section>
+<section><h2>POST /api/login</h2><p>Status: 200</p><pre><code>{
+  &quot;token&quot;: &quot;&lt;token&gt;&quot;
+}</code></pre></section>
+<section><h2>POST /api/lend</h2><p>Status: 201</p><pre><code>{
+  &quot;tool&quot;: &quot;Saw&quot;,
+  &quot;borrower&quot;: &quot;bench worker&quot;,
+  &quot;lentAt&quot;: &quot;2025-01-01T00:00:00.000Z&quot;
+}</code></pre></section>
+<section><h2>GET /api/lend</h2><p>Status: 200</p><pre><code>[
+  {
+    &quot;tool&quot;: &quot;Saw&quot;,
+    &quot;borrower&quot;: &quot;bench worker&quot;,
+    &quot;lentAt&quot;: &quot;2025-01-01T00:00:00.000Z&quot;
+  }
+]</code></pre></section>
+<section><h2>DELETE /api/lend/Saw</h2><p>Status: 204</p><pre><code>null</code></pre></section>
+  </main>
+  <footer>Synthetic workshop example.</footer>
+</body>
+</html>

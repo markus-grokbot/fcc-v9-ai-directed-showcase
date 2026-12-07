@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex">
+  <!-- Micro-page scaffold from style study F: dummy text and placeholder certificate names. Replace with content data before it is published (see MICRO-PAGES.md). -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Documentation-style — Portfolio</title>
+<style>
+  :root {
+    --bg: #f3f5f8;
+    --header: #fbfcfd;
+    --ink: #1c2430;
+    --muted: #3e4a5a;
+    --faint: #5c6b7c;
+    --line: #d5dce4;
+    --line-strong: #c3ccd6;
+    --blue: #1558c0;
+    --blue-soft: #e7eef8;
+    --callout: #eef3f8;
+    --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    --sans: system-ui, ui-sans-serif, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16.5px;
+    line-height: 1.55;
+  }
+
+  a {
+    color: var(--blue);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+  }
+
+  a:hover { text-decoration: underline; }
+
+  :focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+  }
+
+  .skip {
+    position: absolute;
+    left: 12px;
+    top: -40px;
+    background: var(--header);
+    color: var(--ink);
+    padding: 6px 10px;
+    z-index: 5;
+  }
+
+  .skip:focus { top: 8px; }
+
+  .site-header {
+    background: var(--header);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .header-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 14px 20px 12px;
+  }
+
+  .crumbs {
+    margin: 0 0 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.01em;
+    color: var(--faint);
+  }
+
+  .crumbs a { color: var(--faint); text-decoration: none; }
+  .crumbs a:hover { color: var(--blue); text-decoration: underline; }
+  .crumbs .sep { margin: 0 6px; color: var(--line-strong); }
+
+  .bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 20px;
+  }
+
+  .brand {
+    color: var(--ink);
+    font-weight: 650;
+    font-size: 1.05rem;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+  }
+
+  .brand:hover { color: var(--blue); }
+
+  .primary-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+  }
+
+  .primary-nav a {
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+
+  .primary-nav a:hover { color: var(--blue); text-decoration: underline; }
+
+  .shell {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 28px 20px 56px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .toc {
+    border: 1px solid var(--line);
+    background: var(--header);
+    padding: 12px 14px 14px;
+    margin: 0 0 8px;
+  }
+
+  .toc-label {
+    margin: 0 0 8px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+
+  .toc ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+
+  .toc a {
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+
+  .toc a:hover { text-decoration: underline; }
+
+  main { min-width: 0; }
+
+  section { padding: 8px 0 28px; }
+
+  section + section { border-top: 1px solid var(--line); padding-top: 28px; }
+
+  .kicker {
+    margin: 0 0 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+
+  h1 {
+    margin: 0 0 12px;
+    font-size: 1.85rem;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+
+  h2 {
+    margin: 0 0 8px;
+    font-size: 1.35rem;
+    font-weight: 650;
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+  }
+
+  h3 {
+    margin: 0 0 4px;
+    font-size: 1.02rem;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+  }
+
+  .lede, .section-intro, .body, .note {
+    margin: 0 0 16px;
+    max-width: 68ch;
+    color: var(--muted);
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    align-items: center;
+    margin: 4px 0 0;
+  }
+
+  .action {
+    font-size: 0.95rem;
+  }
+
+  .action-primary {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid var(--blue);
+    background: var(--blue-soft);
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .action-primary:hover { text-decoration: underline; }
+
+  .studies { margin: 0; padding: 0; }
+
+  .study {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px 16px;
+    padding: 14px 0;
+    border-top: 1px solid var(--line);
+    align-items: baseline;
+  }
+
+  .study:last-child { border-bottom: 1px solid var(--line); }
+
+  .tag {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--faint);
+  }
+
+  .summary {
+    margin: 0 0 6px;
+    color: var(--muted);
+  }
+
+  .study a { font-size: 0.92rem; }
+
+  .skills {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    border-top: 1px solid var(--line);
+  }
+
+  .skills li {
+    margin: 0;
+    padding: 9px 2px;
+    border-bottom: 1px solid var(--line);
+    font-family: var(--mono);
+    font-size: 13.5px;
+  }
+
+  .callout {
+    margin: 0 0 12px;
+    padding: 12px 14px;
+    background: var(--callout);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--blue);
+    max-width: 36rem;
+  }
+
+  .count {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 14px;
+  }
+
+  .count strong {
+    font-weight: 650;
+    font-size: 1.15rem;
+    letter-spacing: -0.02em;
+  }
+
+  .certs {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--line);
+    max-width: 36rem;
+  }
+
+  .certs li {
+    padding: 9px 2px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .email {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 14px;
+  }
+
+  .site-footer {
+    margin-top: 8px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--faint);
+  }
+
+  @media (min-width: 640px) {
+    .study {
+      grid-template-columns: 9.5rem minmax(0, 1fr) auto;
+      gap: 8px 20px;
+    }
+
+    .study .summary { margin-bottom: 0; }
+
+    .skills { grid-template-columns: 1fr 1fr; }
+
+    .skills li:nth-child(odd) { padding-right: 16px; }
+    .skills li:nth-child(even) {
+      padding-left: 16px;
+      border-left: 1px solid var(--line);
+    }
+  }
+
+  @media (min-width: 880px) {
+    .header-inner { padding: 16px 28px 14px; }
+
+    .shell {
+      grid-template-columns: 196px minmax(0, 1fr);
+      gap: 48px;
+      padding: 36px 28px 72px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 20px;
+      border: 0;
+      border-left: 1px solid var(--line);
+      background: transparent;
+      padding: 4px 0 4px 14px;
+      margin: 0;
+    }
+
+    .toc ol {
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    h1 { font-size: 2.15rem; }
+
+    section { padding-bottom: 36px; }
+    section + section { padding-top: 32px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#intro">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <p class="crumbs"><a href="#intro">Portfolio</a><span class="sep">/</span><span>Intro</span></p>
+    <div class="bar">
+      <a class="brand" href="#intro">Portfolio</a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#intro">Intro</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="toc" aria-label="On this page">
+    <p class="toc-label">On this page</p>
+    <ol>
+      <li><a href="#intro">Intro</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <section id="intro" aria-labelledby="intro-heading">
+      <p class="kicker">Sample showcase</p>
+      <h1 id="intro-heading">A full-stack portfolio</h1>
+      <p class="lede">Placeholder introduction. This page is a style study only. The words are dummy text, not a record of work or experience.</p>
+      <p class="actions">
+        <a class="action action-primary" href="#work">See the case studies</a>
+        <a class="action" href="#contact">Get in touch</a>
+      </p>
+    </section>
+
+    <section id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading">Case studies</h2>
+      <p class="section-intro">Three placeholder studies. Titles and summaries are dummy text.</p>
+      <div class="studies">
+        <article class="study">
+          <p class="tag">Concept demo</p>
+          <div>
+            <h3>Case study one</h3>
+            <p class="summary">A catalogue kept in one model and shown in three checked views.</p>
+          </div>
+          <a href="#">Read the study</a>
+        </article>
+        <article class="study">
+          <p class="tag">Design process</p>
+          <div>
+            <h3>Case study two</h3>
+            <p class="summary">A short design process, from constraints to a reviewed layout.</p>
+          </div>
+          <a href="#">Read the study</a>
+        </article>
+        <article class="study">
+          <p class="tag">Drafting pattern</p>
+          <div>
+            <h3>Case study three</h3>
+            <p class="summary">A drafting pattern with a publish gate and a written checklist.</p>
+          </div>
+          <a href="#">Read the study</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <p class="section-intro">A short placeholder list of topics, not a claim of seniority.</p>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>SQL</li>
+        <li>HTTP APIs</li>
+        <li>Automated tests</li>
+        <li>Accessibility</li>
+        <li>Responsive layout</li>
+      </ul>
+    </section>
+
+    <section id="certificates" aria-labelledby="certificates-heading">
+      <h2 id="certificates-heading">Certificates</h2>
+      <div class="callout">
+        <p class="count">Certificate count: <strong>16</strong></p>
+      </div>
+      <p class="note">Placeholder figure for layout only. Link targets are not live in this style study.</p>
+      <ol class="certs">
+        <li>Certificate one</li>
+        <li>Certificate two</li>
+        <li>Certificate three</li>
+        <li>Certificate four</li>
+      </ol>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p class="body">For this style study, use a placeholder address.</p>
+      <p class="email"><a href="mailto:hello@example.com">hello@example.com</a></p>
+    </section>
+
+    <footer class="site-footer">Style study. Dummy content only.</footer>
+  </main>
+</div>
+</body>
+</html>

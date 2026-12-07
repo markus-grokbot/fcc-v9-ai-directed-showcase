@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>8. Quality Assurance</title><link rel="stylesheet" href="../styles/tokens.css"><style>
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--type-base)/1.6 var(--font-sans); }
+a { color: var(--color-green); }
+a:hover { color: var(--color-cyan); }
+:focus-visible { outline: 3px solid var(--color-amber); outline-offset: 3px; }
+.skip { position: absolute; left: -9999px; top: var(--space-2); background: var(--color-panel); padding: var(--space-2); }
+.skip:focus { left: var(--space-2); z-index: 2; }
+header, main, footer { width: min(76rem, calc(100% - 2rem)); margin-inline: auto; }
+header { padding-block: var(--space-4); border-bottom: 1px solid var(--color-line); }
+main { padding-block: var(--space-8); }
+footer { padding-block: var(--space-4); border-top: 1px solid var(--color-line); }
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: var(--type-2xl); }
+h2 { font-size: var(--type-xl); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--space-4); }
+.card { background: var(--color-panel); border: 1px solid var(--color-line); border-radius: var(--radius-md); padding: var(--space-4); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; list-style: none; }
+.chip { display: inline-block; border: 1px solid var(--color-line-strong); border-radius: var(--radius-sm); padding: 0 var(--space-2); font: var(--type-sm)/1.7 var(--font-mono); }
+.meta { color: var(--color-muted); }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; padding: var(--space-2); color: var(--color-text); }
+th, td { text-align: left; vertical-align: top; border: 1px solid var(--color-line-strong); padding: var(--space-3); }
+th { background: var(--color-bg-raise); }
+code { font-family: var(--font-mono); overflow-wrap: anywhere; }
+.adaptation { color: var(--color-text); }
+nav.pager { display: flex; justify-content: space-between; margin-top: var(--space-8); }
+@media (max-width: 47.999rem) {
+  table, tbody, tr, td { display: block; width: 100%; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  th { border: 0; }
+  tr { margin-block: var(--space-4); border: 1px solid var(--color-line-strong); }
+  td { border: 0; border-bottom: 1px solid var(--color-line); }
+  td::before { content: attr(data-label); display: block; color: var(--color-muted); font: var(--type-sm) var(--font-mono); margin-bottom: var(--space-1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+</style></head><body><a class="skip" href="#main">Skip to main content</a><header><nav aria-label="Showcase navigation"><a href="../">Full-stack showcase</a></nav></header><main id="main" tabindex="-1"><p><a href="../">Back to the showcase</a></p>
+<h1>8. Quality Assurance</h1>
+<p><a class="meta" href="https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/quality-assurance-v7">Earned 2025-02-05 — Verify</a></p>
+<p><span class="chip">Section planned</span></p><p>Quality assurance is the work of writing tests that check software still behaves as expected after changes. It matters in software work because untested programs break quietly, and tests let a team change code without guessing.</p>
+<h2>What this section covers</h2><ul><li>Unit and functional HTTP tests</li><li>Test assertions with Chai</li><li>Advanced Node and Express server concepts</li><li>Pug template engine</li><li>Passport authentication</li><li>Socket.io real-time communication</li></ul>
+<h2>Beyond the six current certificates</h2><p>The six current certificates build features and test some of them along the way, but do not teach automated testing as its own subject (unit and functional tests, assertion libraries), so this section adds that.</p>
+<h2>Planned showcase piece</h2><p>A workshop ledger test bench that wraps the back-end development and APIs (BEDA) piece&#39;s routes and the relational-database (RDB) piece&#39;s synthetic records in unit and HTTP checks, because automated tests become meaningful when there is a real service and stored data to check.</p>
+<h2>Builds on</h2><p><a href="../06-back-end-apis/">Back-End Development and APIs</a>, <a href="../05-relational-databases/">Relational Databases</a></p>
+<p><span class="chip">Section planned</span></p><nav class="pager" aria-label="Previous and next sections"><a rel="prev" href="../07-data-visualization/">← Data Visualization</a><a rel="next" href="../09-data-analysis/">Data Analysis with Python →</a></nav></main><footer>Synthetic workshop examples. A showcase by Markus Isaksson.</footer></body></html>

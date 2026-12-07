@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Micro-pages — one style or layout concept each</title>
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <style>
+    body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: var(--font-sans); line-height: 1.55; }
+    main { width: min(46rem, calc(100% - 2rem)); margin: 0 auto; padding: var(--space-8) 0 var(--space-12); }
+    h1 { font-family: var(--font-mono); font-size: var(--type-xl); color: var(--color-green); margin: 0 0 var(--space-3); }
+    p { color: var(--color-muted); }
+    ul { list-style: none; padding: 0; margin: var(--space-6) 0; display: grid; gap: var(--space-3); }
+    li { border: 1px solid var(--color-line); background: var(--color-panel); border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); }
+    a { color: var(--color-cyan); font-family: var(--font-mono); }
+    a:hover { color: var(--color-green); }
+    a:focus-visible { outline: 2px solid var(--color-amber); outline-offset: 3px; }
+    span { display: block; color: var(--color-muted); font-size: var(--type-sm); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Micro-pages</h1>
+    <p>The main site uses style B (dark developer / terminal). Each page below shows one other style or layout concept on a single page. They are scaffolds with placeholder text.</p>
+    <ul>
+      <li><a href="style-a.html">A. Minimal editorial</a><span>Warm paper, serif headlines, typographic rows.</span></li>
+      <li><a href="style-c.html">C. Bold Swiss grid</a><span>Black, white and signal red; strict columns, thick rules.</span></li>
+      <li><a href="style-d.html">D. Soft card-based</a><span>Mist grey, white rounded cards, pill chips.</span></li>
+      <li><a href="style-e.html">E. Playful colour</a><span>Yellow, coral and cobalt blocks, sticker tags.</span></li>
+      <li><a href="style-f.html">F. Documentation-style</a><span>Cool greys, sticky "On this page" sidebar.</span></li>
+    </ul>
+  </main>
+</body>
+</html>

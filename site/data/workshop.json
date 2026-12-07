@@ -1,0 +1,114 @@
+{
+  "materials": [
+    {
+      "name": "Pine board",
+      "unit": "metre",
+      "quantity": 24,
+      "status": "in stock"
+    },
+    {
+      "name": "Birch ply",
+      "unit": "sheet",
+      "quantity": 6,
+      "status": "in stock"
+    },
+    {
+      "name": "Oak strip",
+      "unit": "metre",
+      "quantity": 3,
+      "status": "low"
+    },
+    {
+      "name": "Brass screw",
+      "unit": "box",
+      "quantity": 2,
+      "status": "low"
+    },
+    {
+      "name": "Hide glue",
+      "unit": "tin",
+      "quantity": 0,
+      "status": "out"
+    },
+    {
+      "name": "Linseed oil",
+      "unit": "litre",
+      "quantity": 8,
+      "status": "in stock"
+    },
+    {
+      "name": "Sandpaper",
+      "unit": "pack",
+      "quantity": 1,
+      "status": "low"
+    },
+    {
+      "name": "Beeswax",
+      "unit": "block",
+      "quantity": 0,
+      "status": "out"
+    }
+  ],
+  "tools": [
+    {
+      "name": "Saw",
+      "use": "Cuts stock to length.",
+      "rank": "A"
+    },
+    {
+      "name": "Sander",
+      "use": "Smooths a face before finish.",
+      "rank": "K"
+    },
+    {
+      "name": "Drill",
+      "use": "Bores holes for fixings.",
+      "rank": "Q"
+    },
+    {
+      "name": "Plane",
+      "use": "Trues an edge in long strokes.",
+      "rank": "J"
+    },
+    {
+      "name": "Chisel",
+      "use": "Pares waste from a joint.",
+      "rank": "10"
+    },
+    {
+      "name": "Clamp",
+      "use": "Holds parts while glue sets.",
+      "rank": "9"
+    },
+    {
+      "name": "Vise",
+      "use": "Grips work at the bench.",
+      "rank": "8"
+    },
+    {
+      "name": "Lathe",
+      "use": "Turns round parts between centres.",
+      "rank": "7"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "shelf",
+      "start": "10:15 AM",
+      "minutes": 150,
+      "end": "12:45 PM"
+    },
+    {
+      "name": "stool",
+      "start": "11:40 PM",
+      "minutes": 95,
+      "end": "01:15 AM (next day)"
+    },
+    {
+      "name": "frame",
+      "start": "02:30 PM",
+      "minutes": 725,
+      "end": "02:35 AM (next day)"
+    }
+  ]
+}

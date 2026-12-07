@@ -1,0 +1,42 @@
+[
+  {
+    "id": "guard",
+    "front": "When does the saw guard stay down?",
+    "back": "**Keep the guard down** for every cut. Lift it only while the blade is stopped."
+  },
+  {
+    "id": "clamp",
+    "front": "What holds the work before the drill starts?",
+    "back": "Clamp the piece, then start the drill.\n\n- Seat the clamp on solid stock\n- Keep fingers clear of the bit"
+  },
+  {
+    "id": "rags",
+    "front": "Where do oily rags go after a finish coat?",
+    "back": "Spread oily rags **flat to dry**, away from the stove. A piled rag can heat itself."
+  },
+  {
+    "id": "eyes",
+    "front": "What covers the eyes at the lathe?",
+    "back": "Wear a clear shield. Turning throws chips even when the cut feels light."
+  },
+  {
+    "id": "glue",
+    "front": "How do you treat an open tin of hide glue?",
+    "back": "Cap the tin when you step away. Warm glue smells strong and skins over if left open."
+  },
+  {
+    "id": "vise",
+    "front": "What is the pinch point on the vise?",
+    "back": "Keep hands off the **screw and jaws** while closing. The last turn is the one that nips."
+  },
+  {
+    "id": "dust",
+    "front": "Why sweep sanding dust before oiling?",
+    "back": "Dust in the oil leaves grit in the film.\n\n- Brush the face\n- Then wipe with oil"
+  },
+  {
+    "id": "hair",
+    "front": "What happens to loose hair near a spinning chuck?",
+    "back": "Tie hair back. A spinning chuck winds in anything that hangs."
+  }
+]

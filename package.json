@@ -1,0 +1,16 @@
+{
+  "name": "fcc-v9-ai-directed-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A full-stack portfolio that follows freeCodeCamp's study order, built with AI coding models under human direction.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node test/index.js",
+    "build:site": "node scripts/build-site.js",
+    "build:tokens": "node scripts/build-tokens.js"
+  }
+}

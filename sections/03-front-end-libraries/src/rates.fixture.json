@@ -1,0 +1,19 @@
+{
+  "base": "mark",
+  "currencies": ["mark", "crown", "florin"],
+  "prices": {
+    "Pine board": 18,
+    "Birch ply": 42,
+    "Oak strip": 27,
+    "Brass screw": 6,
+    "Hide glue": 9,
+    "Linseed oil": 14,
+    "Sandpaper": 4,
+    "Beeswax": 8
+  },
+  "rates": {
+    "mark": 1,
+    "crown": 2,
+    "florin": 0.5
+  }
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3. Front End Development Libraries</title><link rel="stylesheet" href="../styles/tokens.css"><style>
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--type-base)/1.6 var(--font-sans); }
+a { color: var(--color-green); }
+a:hover { color: var(--color-cyan); }
+:focus-visible { outline: 3px solid var(--color-amber); outline-offset: 3px; }
+.skip { position: absolute; left: -9999px; top: var(--space-2); background: var(--color-panel); padding: var(--space-2); }
+.skip:focus { left: var(--space-2); z-index: 2; }
+header, main, footer { width: min(76rem, calc(100% - 2rem)); margin-inline: auto; }
+header { padding-block: var(--space-4); border-bottom: 1px solid var(--color-line); }
+main { padding-block: var(--space-8); }
+footer { padding-block: var(--space-4); border-top: 1px solid var(--color-line); }
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: var(--type-2xl); }
+h2 { font-size: var(--type-xl); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--space-4); }
+.card { background: var(--color-panel); border: 1px solid var(--color-line); border-radius: var(--radius-md); padding: var(--space-4); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; list-style: none; }
+.chip { display: inline-block; border: 1px solid var(--color-line-strong); border-radius: var(--radius-sm); padding: 0 var(--space-2); font: var(--type-sm)/1.7 var(--font-mono); }
+.meta { color: var(--color-muted); }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; padding: var(--space-2); color: var(--color-text); }
+th, td { text-align: left; vertical-align: top; border: 1px solid var(--color-line-strong); padding: var(--space-3); }
+th { background: var(--color-bg-raise); }
+code { font-family: var(--font-mono); overflow-wrap: anywhere; }
+.adaptation { color: var(--color-text); }
+nav.pager { display: flex; justify-content: space-between; margin-top: var(--space-8); }
+@media (max-width: 47.999rem) {
+  table, tbody, tr, td { display: block; width: 100%; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  th { border: 0; }
+  tr { margin-block: var(--space-4); border: 1px solid var(--color-line-strong); }
+  td { border: 0; border-bottom: 1px solid var(--color-line); }
+  td::before { content: attr(data-label); display: block; color: var(--color-muted); font: var(--type-sm) var(--font-mono); margin-bottom: var(--space-1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+</style></head><body><a class="skip" href="#main">Skip to main content</a><header><nav aria-label="Showcase navigation"><a href="../">Full-stack showcase</a></nav></header><main id="main" tabindex="-1"><p><a href="../">Back to the showcase</a></p>
+<h1>3. Front End Development Libraries</h1>
+<p><a class="meta" href="https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/front-end-development-libraries-v9">Earned 2026-12-06 — Verify</a></p>
+<p><span class="chip">Built</span></p><p>Interactive UI pieces built with React and TypeScript: a quote converter, a peg board, a gallery, a safety quiz, a mascot.</p>
+<p>How interfaces stay manageable as they grow: components, state, effects, typed data and testing.</p>
+<p>Medium: a game, a converter and a quiz share little, so each is adapted to read the same workshop fixture and the same style tokens.</p>
+<h2>How it combines</h2>
+<p>A React and TypeScript app with one panel per project (currency quote, peg board, gallery, flashcards, mascot) and a shop-floor panel. It imports the section 2 modules (the ledger, the vote and the notes converter), reads the shared workshop data and uses the same style settings.</p>
+<p>Builds on: <a href="../01-responsive-web-design/">Responsive Web Design</a>, <a href="../02-javascript/">JavaScript</a></p>
+<p class="adaptation">Adaptation levels: low keeps the original brief and only changes names to the workshop theme; medium reshapes the data and wording around the workshop; high rebuilds the idea so far-apart projects share one story. “From an earlier certificate” marks a project from the older Scientific Computing with Python certificate that the newer Python certificate does not repeat.</p>
+<div class="table-wrap"><table><caption>Certification projects and their workshop adaptations</caption><thead><tr><th scope="col">freeCodeCamp project</th><th scope="col">Showcase piece</th><th scope="col">Code ground covered</th><th scope="col">Why it matters in general</th><th scope="col">Adaptation (level + note)</th><th scope="col">Status</th></tr></thead><tbody><tr><td data-label="freeCodeCamp project">Build a Currency Converter</td><td data-label="Showcase piece"><a href="app/"><strong>Supplier quote converter</strong></a><br><code>sections/03-front-end-libraries/src/quote/SupplierQuote.tsx</code></td><td data-label="Code ground covered"><ul><li>component state</li><li>controlled inputs</li><li>derived values</li></ul></td><td data-label="Why it matters in general">Derived values from inputs: the core of every calculator-like interface.</td><td data-label="Adaptation (level + note)"><strong>medium</strong>: Fixed synthetic rates; shares the fixture with the ledger.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Build a Tic-Tac-Toe Game</td><td data-label="Showcase piece"><a href="app/"><strong>Peg board game</strong></a><br><code>sections/03-front-end-libraries/src/pegs/PegBoard.tsx</code></td><td data-label="Code ground covered"><ul><li>state as a grid</li><li>turn logic and win checks</li><li>lifting state up</li></ul></td><td data-label="Why it matters in general">Game logic is a clean exercise in state transitions.</td><td data-label="Adaptation (level + note)"><strong>high</strong>: Pegs replace marks; same board logic.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Design a Photography Exhibit</td><td data-label="Showcase piece"><a href="app/"><strong>Workshop gallery</strong></a><br><code>sections/03-front-end-libraries/src/gallery/WorkGallery.tsx</code></td><td data-label="Code ground covered"><ul><li>composition from components</li><li>props</li><li>responsive layout</li></ul></td><td data-label="Why it matters in general">Breaking a page into reusable parts.</td><td data-label="Adaptation (level + note)"><strong>medium</strong>: Gallery of workshop pieces using the RWD card tokens.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Build a Flashcard Quiz App</td><td data-label="Showcase piece"><a href="app/"><strong>Safety flashcards</strong></a><br><code>sections/03-front-end-libraries/src/cards/SafetyCards.tsx</code></td><td data-label="Code ground covered"><ul><li>list rendering</li><li>state across steps</li><li>typed card data</li></ul></td><td data-label="Why it matters in general">Stepping through data with state: wizards, quizzes, checkouts.</td><td data-label="Adaptation (level + note)"><strong>medium</strong>: Safety rules as cards.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Build a Digital Pet Game</td><td data-label="Showcase piece"><a href="app/"><strong>Workshop mascot</strong></a><br><code>sections/03-front-end-libraries/src/mascot/Mascot.tsx</code></td><td data-label="Code ground covered"><ul><li>state that changes over time</li><li>effects and cleanup</li><li>persisted state</li></ul></td><td data-label="Why it matters in general">Time-driven state is where effects earn their keep.</td><td data-label="Adaptation (level + note)"><strong>high</strong>: The mascot reacts to the ledger fixture.</td><td data-label="Status"><span class="chip">Built</span></td></tr></tbody></table></div>
+<nav class="pager" aria-label="Previous and next sections"><a rel="prev" href="../02-javascript/">← JavaScript</a><a rel="next" href="../04-python/">Python →</a></nav></main><footer>Synthetic workshop examples. A showcase by Markus Isaksson.</footer></body></html>

@@ -1,0 +1,231 @@
+[
+  {
+    "id": "responsive-web-design-v9",
+    "title": "Responsive Web Design",
+    "track": "v9",
+    "priority": 1,
+    "earned": true,
+    "section": "RWD",
+    "date": "2026-11-30",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/responsive-web-design-v9"
+  },
+  {
+    "id": "javascript-v9",
+    "title": "JavaScript",
+    "track": "v9",
+    "priority": 1,
+    "earned": true,
+    "section": "JS",
+    "date": "2026-11-16",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/javascript-v9"
+  },
+  {
+    "id": "front-end-development-libraries-v9",
+    "title": "Front End Development Libraries",
+    "track": "v9",
+    "priority": 1,
+    "earned": true,
+    "section": "FEDL",
+    "date": "2026-12-06",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/front-end-development-libraries-v9"
+  },
+  {
+    "id": "python-v9",
+    "title": "Python",
+    "track": "v9",
+    "priority": 1,
+    "earned": true,
+    "section": "PY",
+    "date": "2026-12-07",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/python-v9"
+  },
+  {
+    "id": "relational-databases-v9",
+    "title": "Relational Database",
+    "track": "v9",
+    "priority": 1,
+    "earned": true,
+    "section": "RDB",
+    "date": "2026-11-22",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/relational-databases-v9"
+  },
+  {
+    "id": "back-end-development-and-apis-v9",
+    "title": "Backend Development and APIs",
+    "track": "v9",
+    "priority": 1,
+    "earned": true,
+    "section": "BEDA",
+    "date": "2026-11-16",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/back-end-development-and-apis-v9"
+  },
+  {
+    "id": "full-stack-developer-v9",
+    "title": "Full Stack Developer",
+    "track": "v9-umbrella",
+    "priority": "meta",
+    "earned": false
+  },
+  {
+    "id": "responsive-web-design",
+    "title": "Legacy Responsive Web Design V8",
+    "track": "legacy",
+    "priority": 3,
+    "earned": true,
+    "date": "2024-10-06",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/responsive-web-design"
+  },
+  {
+    "id": "javascript-algorithms-and-data-structures",
+    "title": "Legacy JavaScript Algorithms and Data Structures V7",
+    "track": "legacy",
+    "priority": 3,
+    "earned": true,
+    "date": "2025-11-11",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/javascript-algorithms-and-data-structures"
+  },
+  {
+    "id": "javascript-algorithms-and-data-structures-v8",
+    "title": "Legacy JavaScript Algorithms and Data Structures V8",
+    "track": "legacy",
+    "priority": 3,
+    "earned": true,
+    "date": "2024-10-23",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/javascript-algorithms-and-data-structures-v8"
+  },
+  {
+    "id": "front-end-development-libraries",
+    "title": "Frontend Development Libraries V8",
+    "track": "legacy",
+    "priority": 3,
+    "earned": true,
+    "date": "2024-11-04",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/front-end-development-libraries"
+  },
+  {
+    "id": "data-visualization",
+    "title": "Data Visualization V8",
+    "track": "legacy",
+    "priority": 2,
+    "earned": true,
+    "date": "2024-11-10",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/data-visualization"
+  },
+  {
+    "id": "relational-database-v8",
+    "title": "Relational Database V8",
+    "track": "legacy",
+    "priority": 3,
+    "earned": true,
+    "date": "2024-11-11",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/relational-database-v8"
+  },
+  {
+    "id": "back-end-development-and-apis",
+    "title": "Backend Development and APIs V8",
+    "track": "legacy",
+    "priority": 3,
+    "earned": true,
+    "date": "2024-11-12",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/back-end-development-and-apis"
+  },
+  {
+    "id": "quality-assurance-v7",
+    "title": "Quality Assurance",
+    "track": "legacy",
+    "priority": 2,
+    "earned": true,
+    "date": "2025-02-05",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/quality-assurance-v7"
+  },
+  {
+    "id": "information-security-and-quality-assurance",
+    "title": "Legacy Information Security and Quality Assurance",
+    "track": "legacy",
+    "priority": 2,
+    "earned": true,
+    "date": "2025-11-07",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/information-security-and-quality-assurance"
+  },
+  {
+    "id": "scientific-computing-with-python-v7",
+    "title": "Scientific Computing with Python",
+    "track": "legacy",
+    "priority": 3,
+    "earned": true,
+    "date": "2024-11-29",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/scientific-computing-with-python-v7"
+  },
+  {
+    "id": "data-analysis-with-python-v7",
+    "title": "Data Analysis with Python",
+    "track": "legacy",
+    "priority": 2,
+    "earned": true,
+    "date": "2025-02-07",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/data-analysis-with-python-v7"
+  },
+  {
+    "id": "information-security-v7",
+    "title": "Information Security",
+    "track": "legacy",
+    "priority": 2,
+    "earned": true,
+    "date": "2025-02-27",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/information-security-v7"
+  },
+  {
+    "id": "machine-learning-with-python-v7",
+    "title": "Machine Learning with Python",
+    "track": "legacy",
+    "priority": 2,
+    "earned": true,
+    "date": "2025-02-13",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/machine-learning-with-python-v7"
+  },
+  {
+    "id": "college-algebra-with-python-v8",
+    "title": "College Algebra with Python",
+    "track": "legacy",
+    "priority": 2,
+    "earned": true,
+    "date": "2025-02-27",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/college-algebra-with-python-v8"
+  },
+  {
+    "id": "full-stack",
+    "title": "Legacy Full-Stack",
+    "track": "legacy",
+    "priority": "meta",
+    "earned": true,
+    "date": "2025-11-11",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/full-stack"
+  },
+  {
+    "id": "foundational-c-sharp-with-microsoft",
+    "title": "Foundational C# with Microsoft",
+    "track": "legacy",
+    "priority": 2,
+    "earned": true,
+    "date": "2025-03-22",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/foundational-c-sharp-with-microsoft"
+  },
+  {
+    "id": "a2-english-for-developers",
+    "title": "A2 English for Developers",
+    "track": "legacy",
+    "priority": 2,
+    "earned": true,
+    "date": "2025-12-22",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/a2-english-for-developers"
+  },
+  {
+    "id": "b1-english-for-developers",
+    "title": "B1 English for Developers",
+    "track": "legacy",
+    "priority": 2,
+    "earned": true,
+    "date": "2026-01-09",
+    "verify": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/b1-english-for-developers"
+  }
+]

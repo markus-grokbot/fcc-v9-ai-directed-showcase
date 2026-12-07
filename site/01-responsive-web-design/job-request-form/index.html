@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job request form</title>
+<link rel="stylesheet" href="../../styles/tokens.css">
+<link rel="stylesheet" href="../workshop.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main</a>
+<header class="site-header">
+<p class="brand">The workshop</p>
+<nav aria-label="Section pages">
+<a href="../">Section 1 overview</a>
+<a href="../tool-cards/">Tool cards</a>
+<a href="../stock-list/">Stock list</a>
+<a href="../handbook/">Handbook</a>
+<a href="../open-day/">Open day</a>
+</nav>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+<h1>Job request</h1>
+<p class="note">Nothing is sent. This form is a static demonstration.</p>
+<form action="#" method="get">
+<div class="form-grid">
+<div>
+<label for="crew-role">Crew role</label>
+<input id="crew-role" name="crew-role" type="text" required minlength="3" maxlength="40" placeholder="Bench hand" autocomplete="off">
+</div>
+<div>
+<label for="email">Email</label>
+<input id="email" name="email" type="email" required placeholder="name@workshop.test" autocomplete="off">
+</div>
+<div>
+<label for="ref">Job reference</label>
+<p id="ref-hint" class="hint">Two letters, a hyphen, then three digits.</p>
+<input id="ref" name="ref" type="text" required pattern="[A-Za-z]{2}-[0-9]{3}" placeholder="AB-104" aria-describedby="ref-hint">
+</div>
+<div>
+<label for="qty">Quantity</label>
+<p id="qty-hint" class="hint">Whole units from 1 to 40.</p>
+<input id="qty" name="qty" type="number" required min="1" max="40" placeholder="1" aria-describedby="qty-hint">
+</div>
+<div>
+<label for="due">Date needed</label>
+<input id="due" name="due" type="date" required>
+</div>
+<div>
+<label for="job">Job type</label>
+<select id="job" name="job" required>
+<option value="">Choose a job type</option>
+<option>Repair</option>
+<option>Fit</option>
+<option>Finish</option>
+</select>
+</div>
+</div>
+<fieldset>
+<legend>Priority</legend>
+<label class="choice"><input type="radio" name="priority" value="routine" required> Routine</label>
+<label class="choice"><input type="radio" name="priority" value="soon"> Soon</label>
+<label class="choice"><input type="radio" name="priority" value="urgent"> Urgent</label>
+</fieldset>
+<fieldset>
+<legend>Materials on hand</legend>
+<label class="choice"><input type="checkbox" name="mat" value="timber"> Timber</label>
+<label class="choice"><input type="checkbox" name="mat" value="sheet"> Sheet goods</label>
+<label class="choice"><input type="checkbox" name="mat" value="fixings"> Fixings</label>
+</fieldset>
+<div>
+<label for="notes">Notes</label>
+<textarea id="notes" name="notes" rows="4" maxlength="400"></textarea>
+</div>
+<button type="submit">Submit request</button>
+</form>
+</main>
+<footer class="site-footer">
+<p>Synthetic workshop example.</p>
+<p>Demonstrates labelled form controls, fieldsets and constraint attributes.</p>
+</footer>
+</body>
+</html>

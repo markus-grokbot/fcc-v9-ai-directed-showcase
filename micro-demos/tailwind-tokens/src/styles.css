@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0c0e0c;
+  --color-panel: #101410;
+  --color-line: #2a332c;
+  --color-text: #d7e2d8;
+  --color-muted: #8e9d90;
+  --color-green: #7dcea0;
+  --color-cyan: #7ec8c4;
+  --color-amber: #e0b15a;
+  --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+  --font-sans: system-ui, ui-sans-serif, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-cyan);
+  outline-offset: 2px;
+}

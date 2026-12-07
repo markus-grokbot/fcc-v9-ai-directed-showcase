@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>1. Responsive Web Design</title><link rel="stylesheet" href="../styles/tokens.css"><style>
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--type-base)/1.6 var(--font-sans); }
+a { color: var(--color-green); }
+a:hover { color: var(--color-cyan); }
+:focus-visible { outline: 3px solid var(--color-amber); outline-offset: 3px; }
+.skip { position: absolute; left: -9999px; top: var(--space-2); background: var(--color-panel); padding: var(--space-2); }
+.skip:focus { left: var(--space-2); z-index: 2; }
+header, main, footer { width: min(76rem, calc(100% - 2rem)); margin-inline: auto; }
+header { padding-block: var(--space-4); border-bottom: 1px solid var(--color-line); }
+main { padding-block: var(--space-8); }
+footer { padding-block: var(--space-4); border-top: 1px solid var(--color-line); }
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: var(--type-2xl); }
+h2 { font-size: var(--type-xl); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--space-4); }
+.card { background: var(--color-panel); border: 1px solid var(--color-line); border-radius: var(--radius-md); padding: var(--space-4); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; list-style: none; }
+.chip { display: inline-block; border: 1px solid var(--color-line-strong); border-radius: var(--radius-sm); padding: 0 var(--space-2); font: var(--type-sm)/1.7 var(--font-mono); }
+.meta { color: var(--color-muted); }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; padding: var(--space-2); color: var(--color-text); }
+th, td { text-align: left; vertical-align: top; border: 1px solid var(--color-line-strong); padding: var(--space-3); }
+th { background: var(--color-bg-raise); }
+code { font-family: var(--font-mono); overflow-wrap: anywhere; }
+.adaptation { color: var(--color-text); }
+nav.pager { display: flex; justify-content: space-between; margin-top: var(--space-8); }
+@media (max-width: 47.999rem) {
+  table, tbody, tr, td { display: block; width: 100%; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  th { border: 0; }
+  tr { margin-block: var(--space-4); border: 1px solid var(--color-line-strong); }
+  td { border: 0; border-bottom: 1px solid var(--color-line); }
+  td::before { content: attr(data-label); display: block; color: var(--color-muted); font: var(--type-sm) var(--font-mono); margin-bottom: var(--space-1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+</style></head><body><a class="skip" href="#main">Skip to main content</a><header><nav aria-label="Showcase navigation"><a href="../">Full-stack showcase</a></nav></header><main id="main" tabindex="-1"><p><a href="../">Back to the showcase</a></p>
+<h1>1. Responsive Web Design</h1>
+<p><a class="meta" href="https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/responsive-web-design-v9">Earned 2026-11-30 — Verify</a></p>
+<p><span class="chip">Built</span></p><p>The workshop&#39;s public face: a job request form, a handbook, a stock list, tool cards and an open-day page. All static HTML and CSS.</p>
+<p>How a page is built and made usable for everyone: semantic structure, accessible forms, layout (flexbox, grid, media queries) and shared colour, spacing and type settings.</p>
+<p>Already coherent (a form, a list, a card page, a document page and a landing page, all static HTML and CSS), so adaptation is mostly the shared theme and shared tokens.</p>
+<h2>How it combines</h2>
+<p>Five static pages for the workshop&#39;s public face. They stand alone: this is the first toolkit, so nothing earlier exists to combine with.</p>
+
+<p class="adaptation">Adaptation levels: low keeps the original brief and only changes names to the workshop theme; medium reshapes the data and wording around the workshop; high rebuilds the idea so far-apart projects share one story. “From an earlier certificate” marks a project from the older Scientific Computing with Python certificate that the newer Python certificate does not repeat.</p>
+<div class="table-wrap"><table><caption>Certification projects and their workshop adaptations</caption><thead><tr><th scope="col">freeCodeCamp project</th><th scope="col">Showcase piece</th><th scope="col">Code ground covered</th><th scope="col">Why it matters in general</th><th scope="col">Adaptation (level + note)</th><th scope="col">Status</th></tr></thead><tbody><tr><td data-label="freeCodeCamp project">Build a Survey Form</td><td data-label="Showcase piece"><a href="job-request-form/"><strong>Workshop job request form</strong></a></td><td data-label="Code ground covered"><ul><li>page title and short description</li><li>text, email and number inputs with labels and placeholder text</li><li>built-in validation (required, email format, min and max)</li><li>select with options, radio group sharing a name, checkbox series with values, textarea, submit button</li></ul></td><td data-label="Why it matters in general">Forms are how people hand information to a system. Done well they work for everyone and for screen readers.</td><td data-label="Adaptation (level + note)"><strong>low</strong>: Same brief, workshop wording.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Build a Page of Playing Cards</td><td data-label="Showcase piece"><a href="tool-cards/"><strong>Tool cards</strong></a></td><td data-label="Code ground covered"><ul><li>flexbox only: cards wrap, centre and keep an even gap</li><li>each card has a left, middle and right part (space-between, start, centre, end)</li><li>middle part laid out as a column</li><li>symbols as plain text characters</li></ul></td><td data-label="Why it matters in general">Layout without images: the same markup rearranges for phone, laptop and projector.</td><td data-label="Adaptation (level + note)"><strong>medium</strong>: Cards become workshop tool cards so the page shares tokens and data with the stock list.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Build a Book Inventory App</td><td data-label="Showcase piece"><a href="stock-list/"><strong>Materials stock list</strong></a></td><td data-label="Code ground covered"><ul><li>table with heading row and at least four rows</li><li>row class per state, state shown as text in a span</li><li>a small rating built from spans</li><li>attribute selectors and gradients for the state and rating styling</li></ul></td><td data-label="Why it matters in general">A list of things with a state is a very common screen in business software.</td><td data-label="Adaptation (level + note)"><strong>low</strong>: Books become materials; same structure.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Build a Technical Documentation Page</td><td data-label="Showcase piece"><a href="handbook/"><strong>Workshop handbook page</strong></a></td><td data-label="Code ground covered"><ul><li>main with at least five sections, each starting with a header and an id taken from its text</li><li>paragraphs, code samples and list items in the sections</li><li>side navigation with one link per section that scrolls to it</li><li>navigation fixed on wide screens and at least one media query</li></ul></td><td data-label="Why it matters in general">Documentation is a product. Anchors, headings and contrast decide whether it is usable.</td><td data-label="Adaptation (level + note)"><strong>low</strong>: Same brief, handbook content.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Build a Product Landing Page</td><td data-label="Showcase piece"><a href="open-day/"><strong>Workshop open-day page</strong></a></td><td data-label="Code ground covered"><ul><li>header with a logo image and a nav of at least three links to page sections</li><li>an embedded product video</li><li>email form with placeholder, format validation and a submit button</li><li>navigation always at the top, flexbox, at least one media query</li></ul></td><td data-label="Why it matters in general">A landing page is layout, typography and clear intent in one screen.</td><td data-label="Adaptation (level + note)"><strong>low</strong>: Same brief, open-day event.</td><td data-label="Status"><span class="chip">Built</span></td></tr></tbody></table></div>
+<h2>Project overlap</h2><ul><li><strong>Workshop job request form</strong>: Also a legacy RWD V8 project (same title).</li><li><strong>Workshop handbook page</strong>: Also a legacy RWD V8 project (same title).</li><li><strong>Workshop open-day page</strong>: Also a legacy RWD V8 project (same title).</li></ul><nav class="pager" aria-label="Previous and next sections"><span></span><a rel="next" href="../02-javascript/">JavaScript →</a></nav></main><footer>Synthetic workshop examples. A showcase by Markus Isaksson.</footer></body></html>

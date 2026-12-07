@@ -1,0 +1,3 @@
+import { loadForecast, outdoorDay } from './forecast.js'
+const loading = document.querySelector('#loading'), error = document.querySelector('#error'), days = document.querySelector('#days')
+try { const data = await loadForecast((url) => fetch(url), './forecast.json'); days.replaceChildren(...data.days.map((day) => { const item = document.createElement('li'); item.textContent = `${day.day}: ${day.windKph} kph wind, ${day.rainMm} mm rain — good for gluing outdoors: ${outdoorDay(day) ? 'Yes' : 'No'}`; return item })) } catch (problem) { error.textContent = problem.message } finally { loading.textContent = '' }

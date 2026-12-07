@@ -1,0 +1,10 @@
+{
+  "note": "Only these exact URLs (or FCC certificate URLs for this profile) may appear in public content. Add a repo here deliberately, one at a time. Course submission repos are concept sources, not links (D-28), so none are listed. The XERJ contributor page is listed as an external quality signal (D-33). The flywheel repository is listed for section 11 only (D-39); the denylist scopes it to that section's folders.",
+  "certPrefix": "https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/",
+  "urls": [
+    "https://github.com/MarkusIsaksson1982/ops-pack-demo",
+    "https://github.com/MarkusIsaksson1982/desk-and-room",
+    "https://hub.xerj.org/contributors/MarkusIsaksson1982",
+    "https://github.com/MarkusIsaksson1982/ai-data-flywheel"
+  ]
+}

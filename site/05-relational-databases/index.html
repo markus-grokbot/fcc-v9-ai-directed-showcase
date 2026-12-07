@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>5. Relational Databases</title><link rel="stylesheet" href="../styles/tokens.css"><style>
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--type-base)/1.6 var(--font-sans); }
+a { color: var(--color-green); }
+a:hover { color: var(--color-cyan); }
+:focus-visible { outline: 3px solid var(--color-amber); outline-offset: 3px; }
+.skip { position: absolute; left: -9999px; top: var(--space-2); background: var(--color-panel); padding: var(--space-2); }
+.skip:focus { left: var(--space-2); z-index: 2; }
+header, main, footer { width: min(76rem, calc(100% - 2rem)); margin-inline: auto; }
+header { padding-block: var(--space-4); border-bottom: 1px solid var(--color-line); }
+main { padding-block: var(--space-8); }
+footer { padding-block: var(--space-4); border-top: 1px solid var(--color-line); }
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: var(--type-2xl); }
+h2 { font-size: var(--type-xl); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--space-4); }
+.card { background: var(--color-panel); border: 1px solid var(--color-line); border-radius: var(--radius-md); padding: var(--space-4); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; list-style: none; }
+.chip { display: inline-block; border: 1px solid var(--color-line-strong); border-radius: var(--radius-sm); padding: 0 var(--space-2); font: var(--type-sm)/1.7 var(--font-mono); }
+.meta { color: var(--color-muted); }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; padding: var(--space-2); color: var(--color-text); }
+th, td { text-align: left; vertical-align: top; border: 1px solid var(--color-line-strong); padding: var(--space-3); }
+th { background: var(--color-bg-raise); }
+code { font-family: var(--font-mono); overflow-wrap: anywhere; }
+.adaptation { color: var(--color-text); }
+nav.pager { display: flex; justify-content: space-between; margin-top: var(--space-8); }
+@media (max-width: 47.999rem) {
+  table, tbody, tr, td { display: block; width: 100%; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  th { border: 0; }
+  tr { margin-block: var(--space-4); border: 1px solid var(--color-line-strong); }
+  td { border: 0; border-bottom: 1px solid var(--color-line); }
+  td::before { content: attr(data-label); display: block; color: var(--color-muted); font: var(--type-sm) var(--font-mono); margin-bottom: var(--space-1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+</style></head><body><a class="skip" href="#main">Skip to main content</a><header><nav aria-label="Showcase navigation"><a href="../">Full-stack showcase</a></nav></header><main id="main" tabindex="-1"><p><a href="../">Back to the showcase</a></p>
+<h1>5. Relational Databases</h1>
+<p><a class="meta" href="https://www.freecodecamp.org/certification/fccfb1888e4-715c-408f-9fcb-887123f4d08b/relational-databases-v9">Earned 2026-11-22 — Verify</a></p>
+<p><span class="chip">Built</span></p><p>One workshop database with five views of use: catalogue schema, job log, bench bookings, a cleaned materials table and a small scoring game.</p>
+<p>How facts are stored so they stay consistent: schemas, keys, joins, scripts and data cleaning.</p>
+<p>Fairly coherent (five databases built in the same way), so mostly light adaptation: one shared workshop schema instead of five unrelated ones. Some rows may deserve a higher level (DP-11).</p>
+<h2>How it combines</h2>
+<p>One PostgreSQL workshop database (stock, jobs, bookings, a scoring game) is seeded from the Python-produced data file; the SQL and the seed are tested against a throwaway cluster, and the same names and numbers appear as in sections 1 and 2.</p>
+<p>Builds on: <a href="../04-python/">Python</a>, <a href="../02-javascript/">JavaScript</a></p>
+<p class="adaptation">Adaptation levels: low keeps the original brief and only changes names to the workshop theme; medium reshapes the data and wording around the workshop; high rebuilds the idea so far-apart projects share one story. “From an earlier certificate” marks a project from the older Scientific Computing with Python certificate that the newer Python certificate does not repeat.</p>
+<div class="table-wrap"><table><caption>Certification projects and their workshop adaptations</caption><thead><tr><th scope="col">freeCodeCamp project</th><th scope="col">Showcase piece</th><th scope="col">Code ground covered</th><th scope="col">Why it matters in general</th><th scope="col">Adaptation (level + note)</th><th scope="col">Status</th></tr></thead><tbody><tr><td data-label="freeCodeCamp project">Build a Celestial Bodies Database</td><td data-label="Showcase piece"><strong>Workshop catalogue schema</strong><br><code>sections/05-relational-databases/catalogue.sql</code></td><td data-label="Code ground covered"><ul><li>tables, primary and foreign keys</li><li>data types and constraints</li><li>insert scripts</li></ul></td><td data-label="Why it matters in general">Designing tables and keys is deciding what the system is allowed to believe.</td><td data-label="Adaptation (level + note)"><strong>low</strong>: The five databases become one workshop schema.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Build a World Cup Database</td><td data-label="Showcase piece"><strong>Job log database</strong><br><code>sections/05-relational-databases/job_log.sql</code></td><td data-label="Code ground covered"><ul><li>a script that loads rows</li><li>joins and aggregate queries</li><li>parameterised input</li></ul></td><td data-label="Why it matters in general">Loading data with a script and asking questions with joins.</td><td data-label="Adaptation (level + note)"><strong>low</strong>: Jobs and crews instead of games and teams.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Build a Salon Appointment Scheduler</td><td data-label="Showcase piece"><strong>Bench booking</strong><br><code>sections/05-relational-databases/bookings.sql</code></td><td data-label="Code ground covered"><ul><li>a CLI script against a database</li><li>input loops and validation</li><li>insert and select</li></ul></td><td data-label="Why it matters in general">A small program that talks to a database end to end.</td><td data-label="Adaptation (level + note)"><strong>low</strong>: Bench slots instead of salon appointments.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Build a Periodic Table Database</td><td data-label="Showcase piece"><strong>Materials table clean-up</strong><br><code>sections/05-relational-databases/cleanup.sql</code></td><td data-label="Code ground covered"><ul><li>altering tables and fixing data</li><li>renaming and type changes</li><li>a query script</li></ul></td><td data-label="Why it matters in general">Real data is messy; migrations fix it without losing it.</td><td data-label="Adaptation (level + note)"><strong>low</strong>: Materials table with deliberate errors to repair.</td><td data-label="Status"><span class="chip">Built</span></td></tr><tr><td data-label="freeCodeCamp project">Build a Number Guessing Game</td><td data-label="Showcase piece"><strong>Scoring game with stored results</strong><br><code>sections/05-relational-databases/scoring_game.sql</code></td><td data-label="Code ground covered"><ul><li>a script reading and writing scores</li><li>aggregates over stored results</li><li>user records</li></ul></td><td data-label="Why it matters in general">Persisting small facts and summarising them.</td><td data-label="Adaptation (level + note)"><strong>low</strong>: Scores stored per crew member.</td><td data-label="Status"><span class="chip">Built</span></td></tr></tbody></table></div>
+<h2>Project overlap</h2><ul><li><strong>Workshop catalogue schema</strong>: Also a Relational Database V8 project (same title).</li><li><strong>Job log database</strong>: Also a Relational Database V8 project (same title).</li><li><strong>Bench booking</strong>: Also a Relational Database V8 project (same title).</li><li><strong>Materials table clean-up</strong>: Also a Relational Database V8 project (same title).</li><li><strong>Scoring game with stored results</strong>: Also a Relational Database V8 project (same title).</li></ul><nav class="pager" aria-label="Previous and next sections"><a rel="prev" href="../04-python/">← Python</a><a rel="next" href="../06-back-end-apis/">Back-End Development and APIs →</a></nav></main><footer>Synthetic workshop examples. A showcase by Markus Isaksson.</footer></body></html>

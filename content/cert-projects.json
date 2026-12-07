@@ -1,0 +1,1125 @@
+{
+  "_note": "Per-section mapping from freeCodeCamp certification projects to showcase pieces (t896u). fcc.block is the FCC block name from the pinned snapshot. groundBasis says how the code-ground list was derived. 'built' = code and tests exist in this repo; 'planned' = mapping only. Adaptation level: low = same brief with the shared workshop theme; medium = adapted to the theme; high = project reshaped so far-apart projects fit one story (t896u).",
+  "workshopTheme": {
+    "en": "One invented makers' workshop (\"the workshop\") is the shared setting for every showcase piece: tools, materials, jobs, a ledger, a crew. The pieces are small and use synthetic data. Pieces marked Built have code and tests in this repository; pieces marked Planned are mappings only. A reader who knows freeCodeCamp sees the same briefs; a general reader sees one small business from six angles."
+  },
+  "sections": [
+    {
+      "code": "RWD",
+      "cert": "responsive-web-design-v9",
+      "title": "Responsive Web Design",
+      "overview": {
+        "en": "The workshop's public face: a job request form, a handbook, a stock list, tool cards and an open-day page. All static HTML and CSS."
+      },
+      "generalRelevance": {
+        "en": "How a page is built and made usable for everyone: semantic structure, accessible forms, layout (flexbox, grid, media queries) and shared colour, spacing and type settings."
+      },
+      "coherence": {
+        "en": "Already coherent (a form, a list, a card page, a document page and a landing page, all static HTML and CSS), so adaptation is mostly the shared theme and shared tokens."
+      }
+    },
+    {
+      "code": "JS",
+      "cert": "javascript-v9",
+      "title": "JavaScript",
+      "overview": {
+        "en": "Small programs that run in the browser or in Node: notes to HTML, timer pads, a tool vote, a ledger class, a forecast lookup."
+      },
+      "generalRelevance": {
+        "en": "How a program thinks, before any framework: text handling and patterns, events, data structures, classes, asynchronous calls and JSON."
+      },
+      "coherence": {
+        "en": "Far apart in the original (text converter, instrument, vote, bank, weather), so adapted more: every piece reads or changes the same workshop data."
+      }
+    },
+    {
+      "code": "FEDL",
+      "cert": "front-end-development-libraries-v9",
+      "title": "Front End Development Libraries",
+      "overview": {
+        "en": "Interactive UI pieces built with React and TypeScript: a quote converter, a peg board, a gallery, a safety quiz, a mascot."
+      },
+      "generalRelevance": {
+        "en": "How interfaces stay manageable as they grow: components, state, effects, typed data and testing."
+      },
+      "coherence": {
+        "en": "Medium: a game, a converter and a quiz share little, so each is adapted to read the same workshop fixture and the same style tokens."
+      }
+    },
+    {
+      "code": "PY",
+      "cert": "python-v9",
+      "title": "Python",
+      "overview": {
+        "en": "Eight small, tested Python modules: settings, budget, board areas, a tool-tag index, crate moves, quote lines, job durations and random draws."
+      },
+      "generalRelevance": {
+        "en": "How data and logic are organised in code: dictionaries, classes and inheritance, recursion, clock arithmetic and simulation."
+      },
+      "coherence": {
+        "en": "Far apart in the original (settings, money, shapes, hash table, recursion), so adapted more: all eight draw on one shared set of workshop examples (tools, materials, boards, jobs, quotes)."
+      }
+    },
+    {
+      "code": "RDB",
+      "cert": "relational-databases-v9",
+      "title": "Relational Databases",
+      "overview": {
+        "en": "One workshop database with five views of use: catalogue schema, job log, bench bookings, a cleaned materials table and a small scoring game."
+      },
+      "generalRelevance": {
+        "en": "How facts are stored so they stay consistent: schemas, keys, joins, scripts and data cleaning."
+      },
+      "coherence": {
+        "en": "Fairly coherent (five databases built in the same way), so mostly light adaptation: one shared workshop schema instead of five unrelated ones. Some rows may deserve a higher level (DP-11)."
+      }
+    },
+    {
+      "code": "BEDA",
+      "cert": "back-end-development-and-apis-v9",
+      "title": "Back-End Development and APIs",
+      "overview": {
+        "en": "The workshop's services: a utility module, a profile page, a date service, a crew chat and a tool-lending API."
+      },
+      "generalRelevance": {
+        "en": "How programs talk to each other: HTTP, routing, middleware, authentication and real-time messages."
+      },
+      "coherence": {
+        "en": "Medium: the services share a framework but not a purpose, so each is adapted to a workshop service (tool lending, profiles, dates, chat, number tools)."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "rwd-survey-form",
+      "section": "RWD",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Survey Form",
+        "block": "lab-survey-form"
+      },
+      "showcase": {
+        "title": "Workshop job request form",
+        "status": "built",
+        "page": "01-responsive-web-design/job-request-form/"
+      },
+      "codeGround": [
+        "page title and short description",
+        "text, email and number inputs with labels and placeholder text",
+        "built-in validation (required, email format, min and max)",
+        "select with options, radio group sharing a name, checkbox series with values, textarea, submit button"
+      ],
+      "relevance": {
+        "en": "Forms are how people hand information to a system. Done well they work for everyone and for screen readers."
+      },
+      "adaptation": {
+        "level": "low",
+        "note": {
+          "en": "Same brief, workshop wording."
+        }
+      },
+      "groundBasis": "fcc lab text read 2026-12-07 (paraphrased, not copied)",
+      "overlap": {
+        "en": "Also a legacy RWD V8 project (same title)."
+      }
+    },
+    {
+      "id": "rwd-playing-cards",
+      "section": "RWD",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Page of Playing Cards",
+        "block": "lab-page-of-playing-cards"
+      },
+      "showcase": {
+        "title": "Tool cards",
+        "status": "built",
+        "page": "01-responsive-web-design/tool-cards/"
+      },
+      "codeGround": [
+        "flexbox only: cards wrap, centre and keep an even gap",
+        "each card has a left, middle and right part (space-between, start, centre, end)",
+        "middle part laid out as a column",
+        "symbols as plain text characters"
+      ],
+      "relevance": {
+        "en": "Layout without images: the same markup rearranges for phone, laptop and projector."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Cards become workshop tool cards so the page shares tokens and data with the stock list."
+        }
+      },
+      "groundBasis": "fcc lab text read 2026-12-07 (paraphrased, not copied)"
+    },
+    {
+      "id": "rwd-book-inventory",
+      "section": "RWD",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Book Inventory App",
+        "block": "lab-book-inventory-app"
+      },
+      "showcase": {
+        "title": "Materials stock list",
+        "status": "built",
+        "page": "01-responsive-web-design/stock-list/"
+      },
+      "codeGround": [
+        "table with heading row and at least four rows",
+        "row class per state, state shown as text in a span",
+        "a small rating built from spans",
+        "attribute selectors and gradients for the state and rating styling"
+      ],
+      "relevance": {
+        "en": "A list of things with a state is a very common screen in business software."
+      },
+      "adaptation": {
+        "level": "low",
+        "note": {
+          "en": "Books become materials; same structure."
+        }
+      },
+      "groundBasis": "fcc lab text read 2026-12-07 (paraphrased, not copied)"
+    },
+    {
+      "id": "rwd-technical-doc",
+      "section": "RWD",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Technical Documentation Page",
+        "block": "lab-technical-documentation-page"
+      },
+      "showcase": {
+        "title": "Workshop handbook page",
+        "status": "built",
+        "page": "01-responsive-web-design/handbook/"
+      },
+      "codeGround": [
+        "main with at least five sections, each starting with a header and an id taken from its text",
+        "paragraphs, code samples and list items in the sections",
+        "side navigation with one link per section that scrolls to it",
+        "navigation fixed on wide screens and at least one media query"
+      ],
+      "relevance": {
+        "en": "Documentation is a product. Anchors, headings and contrast decide whether it is usable."
+      },
+      "adaptation": {
+        "level": "low",
+        "note": {
+          "en": "Same brief, handbook content."
+        }
+      },
+      "groundBasis": "fcc lab text read 2026-12-07 (paraphrased, not copied)",
+      "overlap": {
+        "en": "Also a legacy RWD V8 project (same title)."
+      }
+    },
+    {
+      "id": "rwd-landing-page",
+      "section": "RWD",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Product Landing Page",
+        "block": "lab-product-landing-page"
+      },
+      "showcase": {
+        "title": "Workshop open-day page",
+        "status": "built",
+        "page": "01-responsive-web-design/open-day/"
+      },
+      "codeGround": [
+        "header with a logo image and a nav of at least three links to page sections",
+        "an embedded product video",
+        "email form with placeholder, format validation and a submit button",
+        "navigation always at the top, flexbox, at least one media query"
+      ],
+      "relevance": {
+        "en": "A landing page is layout, typography and clear intent in one screen."
+      },
+      "adaptation": {
+        "level": "low",
+        "note": {
+          "en": "Same brief, open-day event."
+        }
+      },
+      "groundBasis": "fcc lab text read 2026-12-07 (paraphrased, not copied)",
+      "overlap": {
+        "en": "Also a legacy RWD V8 project (same title)."
+      }
+    },
+    {
+      "id": "js-markdown",
+      "section": "JS",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Markdown to HTML Converter",
+        "block": "lab-markdown-to-html-converter"
+      },
+      "showcase": {
+        "title": "Job notes converter",
+        "status": "built",
+        "page": "02-javascript/job-notes/",
+        "test": "test/section-02-pieces.test.js"
+      },
+      "codeGround": [
+        "string processing and regular expressions",
+        "transform pipelines",
+        "escaping output"
+      ],
+      "relevance": {
+        "en": "Turning text into markup safely is string handling plus a security habit."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Converts a crew member's job notes; shares the escape helper already in this repo."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "js-drum-machine",
+      "section": "JS",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Drum Machine",
+        "block": "lab-drum-machine"
+      },
+      "showcase": {
+        "title": "Bench timer pads",
+        "status": "built",
+        "page": "02-javascript/timer-pads/",
+        "test": "test/section-02-pieces.test.js"
+      },
+      "codeGround": [
+        "DOM events and keyboard handling",
+        "pad state shown on screen (sound deliberately left out)",
+        "separating data from handlers"
+      ],
+      "relevance": {
+        "en": "Event-driven code: something happens, the program reacts."
+      },
+      "adaptation": {
+        "level": "high",
+        "note": {
+          "en": "A drum pad becomes a timer pad that logs a job step. Same events, workshop meaning; audio playback is left out on purpose (DP-12)."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building",
+      "overlap": {
+        "en": "Same title as a legacy Front End Libraries V8 project; the tests may differ (unverified)."
+      }
+    },
+    {
+      "id": "js-voting",
+      "section": "JS",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Voting System",
+        "block": "lab-voting-system"
+      },
+      "showcase": {
+        "title": "Next-tool vote",
+        "status": "built",
+        "page": "02-javascript/tool-vote/",
+        "test": "test/section-02-pieces.test.js"
+      },
+      "codeGround": [
+        "maps and objects as counters",
+        "input validation",
+        "deterministic tallies"
+      ],
+      "relevance": {
+        "en": "Counting and validating input without a database: the smallest honest data system."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "The crew votes on the next tool to buy; the tally is a pure function with tests."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "js-bank-account",
+      "section": "JS",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Bank Account Management Program",
+        "block": "lab-bank-account-manager"
+      },
+      "showcase": {
+        "title": "Workshop ledger class",
+        "status": "built",
+        "page": "02-javascript/ledger/",
+        "test": "test/section-02-pieces.test.js"
+      },
+      "codeGround": [
+        "classes and encapsulation",
+        "methods that validate state changes",
+        "error handling"
+      ],
+      "relevance": {
+        "en": "Objects that guard their own rules are a common basis for application code."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "The same ledger idea is reused by the Python budget app so the two languages compare directly."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "js-weather",
+      "section": "JS",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Weather App",
+        "block": "lab-weather-app"
+      },
+      "showcase": {
+        "title": "Outdoor-day forecast lookup",
+        "status": "built",
+        "page": "02-javascript/forecast/",
+        "test": "test/section-02-pieces.test.js"
+      },
+      "codeGround": [
+        "async functions and promises",
+        "fetch against JSON",
+        "handling failure and empty results"
+      ],
+      "relevance": {
+        "en": "Calling something that may be slow or fail is everyday programming."
+      },
+      "adaptation": {
+        "level": "high",
+        "note": {
+          "en": "Reads a local synthetic forecast file, not a live service."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "fedl-currency",
+      "section": "FEDL",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Currency Converter",
+        "block": "lab-currency-converter"
+      },
+      "showcase": {
+        "title": "Supplier quote converter",
+        "status": "built",
+        "page": "03-front-end-libraries/app/",
+        "path": "sections/03-front-end-libraries/src/quote/SupplierQuote.tsx",
+        "test": "test/section-03-app.test.js"
+      },
+      "codeGround": [
+        "component state",
+        "controlled inputs",
+        "derived values"
+      ],
+      "relevance": {
+        "en": "Derived values from inputs: the core of every calculator-like interface."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Fixed synthetic rates; shares the fixture with the ledger."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "fedl-tictactoe",
+      "section": "FEDL",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Tic-Tac-Toe Game",
+        "block": "lab-tic-tac-toe"
+      },
+      "showcase": {
+        "title": "Peg board game",
+        "status": "built",
+        "page": "03-front-end-libraries/app/",
+        "path": "sections/03-front-end-libraries/src/pegs/PegBoard.tsx",
+        "test": "test/section-03-app.test.js"
+      },
+      "codeGround": [
+        "state as a grid",
+        "turn logic and win checks",
+        "lifting state up"
+      ],
+      "relevance": {
+        "en": "Game logic is a clean exercise in state transitions."
+      },
+      "adaptation": {
+        "level": "high",
+        "note": {
+          "en": "Pegs replace marks; same board logic."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "fedl-photo",
+      "section": "FEDL",
+      "origin": "v9",
+      "fcc": {
+        "title": "Design a Photography Exhibit",
+        "block": "lab-photography-exhibit"
+      },
+      "showcase": {
+        "title": "Workshop gallery",
+        "status": "built",
+        "page": "03-front-end-libraries/app/",
+        "path": "sections/03-front-end-libraries/src/gallery/WorkGallery.tsx",
+        "test": "test/section-03-app.test.js"
+      },
+      "codeGround": [
+        "composition from components",
+        "props",
+        "responsive layout"
+      ],
+      "relevance": {
+        "en": "Breaking a page into reusable parts."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Gallery of workshop pieces using the RWD card tokens."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "fedl-flashcards",
+      "section": "FEDL",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Flashcard Quiz App",
+        "block": "lab-flashcard-quiz-app"
+      },
+      "showcase": {
+        "title": "Safety flashcards",
+        "status": "built",
+        "page": "03-front-end-libraries/app/",
+        "path": "sections/03-front-end-libraries/src/cards/SafetyCards.tsx",
+        "test": "test/section-03-app.test.js"
+      },
+      "codeGround": [
+        "list rendering",
+        "state across steps",
+        "typed card data"
+      ],
+      "relevance": {
+        "en": "Stepping through data with state: wizards, quizzes, checkouts."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Safety rules as cards."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "fedl-digital-pet",
+      "section": "FEDL",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Digital Pet Game",
+        "block": "lab-digital-pet-game"
+      },
+      "showcase": {
+        "title": "Workshop mascot",
+        "status": "built",
+        "page": "03-front-end-libraries/app/",
+        "path": "sections/03-front-end-libraries/src/mascot/Mascot.tsx",
+        "test": "test/section-03-app.test.js"
+      },
+      "codeGround": [
+        "state that changes over time",
+        "effects and cleanup",
+        "persisted state"
+      ],
+      "relevance": {
+        "en": "Time-driven state is where effects earn their keep."
+      },
+      "adaptation": {
+        "level": "high",
+        "note": {
+          "en": "The mascot reacts to the ledger fixture."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "py-config-manager",
+      "section": "PY",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a User Configuration Manager",
+        "block": "lab-user-configuration-manager"
+      },
+      "showcase": {
+        "title": "Workshop settings manager",
+        "status": "built",
+        "path": "sections/04-python/settings_manager.py"
+      },
+      "codeGround": [
+        "dictionaries: add, update, delete, view",
+        "string normalising (lowercase)",
+        "functions that return status messages instead of raising"
+      ],
+      "relevance": {
+        "en": "Settings are key-value state. Small functions with clear return messages keep that state predictable."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Settings of the workshop (units, currency, opening hours) instead of user theme and language."
+        }
+      },
+      "groundBasis": "fcc lab text read 2026-12-07"
+    },
+    {
+      "id": "py-budget",
+      "section": "PY",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Budget App",
+        "block": "lab-budget-app"
+      },
+      "showcase": {
+        "title": "Workshop budget",
+        "status": "built",
+        "path": "sections/04-python/budget.py"
+      },
+      "codeGround": [
+        "classes with a ledger list",
+        "deposit, withdraw, transfer and balance checks (one check_funds used by both; zero and negative amounts rejected)",
+        "formatted text output and a text bar chart of spending shares"
+      ],
+      "relevance": {
+        "en": "Keeping track of money with rules, for example that you cannot spend more than you have, is a simple way to practise writing code that protects itself from mistakes."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Categories are workshop cost centres (materials, tools, rent); the same ledger idea as the JavaScript piece."
+        }
+      },
+      "groundBasis": "fcc lab text read 2026-12-07",
+      "overlap": {
+        "en": "Also a Scientific Computing with Python project (same title)."
+      }
+    },
+    {
+      "id": "py-polygon",
+      "section": "PY",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Polygon Area Calculator",
+        "block": "lab-polygon-area-calculator"
+      },
+      "showcase": {
+        "title": "Board cut areas",
+        "status": "built",
+        "path": "sections/04-python/board_shapes.py"
+      },
+      "codeGround": [
+        "class inheritance (Square from Rectangle, overridden setters)",
+        "computed methods (area, perimeter, diagonal, picture, amount inside)",
+        "string representation and validated dimensions"
+      ],
+      "relevance": {
+        "en": "A square is a special rectangle, and the code reuses the rectangle's rules instead of repeating them. Geometry makes the idea easy to see."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Boards and panels are the shapes; areas feed the budget (material cost)."
+        }
+      },
+      "groundBasis": "fcc lab text read 2026-12-07",
+      "overlap": {
+        "en": "Also a Scientific Computing with Python project (same title)."
+      }
+    },
+    {
+      "id": "py-hash-table",
+      "section": "PY",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Hash Table",
+        "block": "lab-hash-table"
+      },
+      "showcase": {
+        "title": "Tool-tag index",
+        "status": "built",
+        "path": "sections/04-python/tool_index.py"
+      },
+      "codeGround": [
+        "a class with a dict-backed store",
+        "own hash function (sum of code points)",
+        "handling collisions and missing keys"
+      ],
+      "relevance": {
+        "en": "How a dictionary works underneath: hashing, buckets, collisions."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Indexes tool tags the way a workshop would label shelves; collisions shown with real tag pairs."
+        }
+      },
+      "groundBasis": "fcc lab text read 2026-12-07"
+    },
+    {
+      "id": "py-hanoi",
+      "section": "PY",
+      "origin": "v9",
+      "fcc": {
+        "title": "Implement the Tower of Hanoi Algorithm",
+        "block": "lab-tower-of-hanoi"
+      },
+      "showcase": {
+        "title": "Crate stacking moves",
+        "status": "built",
+        "path": "sections/04-python/crate_moves.py"
+      },
+      "codeGround": [
+        "recursion with a base case",
+        "move generation in 2^n - 1 steps",
+        "state snapshots as text"
+      ],
+      "relevance": {
+        "en": "Recursion: solving a problem by solving a smaller copy of it."
+      },
+      "adaptation": {
+        "level": "high",
+        "note": {
+          "en": "Crates on three pallets; the moves are the same, the story is shared with the workshop."
+        }
+      },
+      "groundBasis": "fcc lab text read 2026-12-07",
+      "overlap": {
+        "en": "A Scientific Computing with Python lesson block covers the same puzzle."
+      }
+    },
+    {
+      "id": "py-arithmetic",
+      "section": "PY",
+      "origin": "scicomp-only",
+      "fcc": {
+        "title": "Build an Arithmetic Formatter Project",
+        "block": "build-an-arithmetic-formatter-project"
+      },
+      "showcase": {
+        "title": "Quote line formatter",
+        "status": "built",
+        "path": "sections/04-python/quote_lines.py"
+      },
+      "codeGround": [
+        "string alignment and joining",
+        "input validation with clear errors",
+        "fixed-width layout"
+      ],
+      "relevance": {
+        "en": "Formatting numbers into aligned columns: the first step to any report."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Formats workshop quote lines (sum of parts) in columns."
+        }
+      },
+      "groundBasis": "legacy project, from general knowledge of the brief; unverified detail"
+    },
+    {
+      "id": "py-time-calc",
+      "section": "PY",
+      "origin": "scicomp-only",
+      "fcc": {
+        "title": "Build a Time Calculator Project",
+        "block": "build-a-time-calculator-project"
+      },
+      "showcase": {
+        "title": "Job end-time calculator",
+        "status": "built",
+        "path": "sections/04-python/job_time.py"
+      },
+      "codeGround": [
+        "modular arithmetic on minutes",
+        "12-hour clock formatting",
+        "day roll-over"
+      ],
+      "relevance": {
+        "en": "Adding minutes to a clock is easy to get wrong at the hour and day boundary. Wrapping the numbers around is the reliable fix."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Start time plus job duration gives the end time and day count."
+        }
+      },
+      "groundBasis": "legacy project, from general knowledge of the brief; unverified detail"
+    },
+    {
+      "id": "py-probability",
+      "section": "PY",
+      "origin": "scicomp-only",
+      "fcc": {
+        "title": "Build a Probability Calculator Project",
+        "block": "build-a-probability-calculator-project"
+      },
+      "showcase": {
+        "title": "Tool-token draw experiment",
+        "status": "built",
+        "path": "sections/04-python/token_draw.py"
+      },
+      "codeGround": [
+        "a class holding contents",
+        "random sampling without replacement",
+        "estimating probabilities by repeated experiments"
+      ],
+      "relevance": {
+        "en": "You can estimate a hard-to-calculate answer by repeating a random experiment many times and counting the results."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Draws tool tokens from a hat with a seeded random generator, so tests are deterministic."
+        }
+      },
+      "groundBasis": "legacy project, from general knowledge of the brief; unverified detail"
+    },
+    {
+      "id": "rdb-celestial",
+      "section": "RDB",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Celestial Bodies Database",
+        "block": "lab-celestial-bodies-database"
+      },
+      "showcase": {
+        "title": "Workshop catalogue schema",
+        "status": "built",
+        "path": "sections/05-relational-databases/catalogue.sql",
+        "test": "test/section-05-sql.test.js"
+      },
+      "codeGround": [
+        "tables, primary and foreign keys",
+        "data types and constraints",
+        "insert scripts"
+      ],
+      "relevance": {
+        "en": "Designing tables and keys is deciding what the system is allowed to believe."
+      },
+      "adaptation": {
+        "level": "low",
+        "note": {
+          "en": "The five databases become one workshop schema."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building",
+      "overlap": {
+        "en": "Also a Relational Database V8 project (same title)."
+      }
+    },
+    {
+      "id": "rdb-world-cup",
+      "section": "RDB",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a World Cup Database",
+        "block": "lab-world-cup-database"
+      },
+      "showcase": {
+        "title": "Job log database",
+        "status": "built",
+        "path": "sections/05-relational-databases/job_log.sql",
+        "test": "test/section-05-sql.test.js"
+      },
+      "codeGround": [
+        "a script that loads rows",
+        "joins and aggregate queries",
+        "parameterised input"
+      ],
+      "relevance": {
+        "en": "Loading data with a script and asking questions with joins."
+      },
+      "adaptation": {
+        "level": "low",
+        "note": {
+          "en": "Jobs and crews instead of games and teams."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building",
+      "overlap": {
+        "en": "Also a Relational Database V8 project (same title)."
+      }
+    },
+    {
+      "id": "rdb-salon",
+      "section": "RDB",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Salon Appointment Scheduler",
+        "block": "lab-salon-appointment-scheduler"
+      },
+      "showcase": {
+        "title": "Bench booking",
+        "status": "built",
+        "path": "sections/05-relational-databases/bookings.sql",
+        "test": "test/section-05-sql.test.js"
+      },
+      "codeGround": [
+        "a CLI script against a database",
+        "input loops and validation",
+        "insert and select"
+      ],
+      "relevance": {
+        "en": "A small program that talks to a database end to end."
+      },
+      "adaptation": {
+        "level": "low",
+        "note": {
+          "en": "Bench slots instead of salon appointments."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building",
+      "overlap": {
+        "en": "Also a Relational Database V8 project (same title)."
+      }
+    },
+    {
+      "id": "rdb-periodic",
+      "section": "RDB",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Periodic Table Database",
+        "block": "lab-periodic-table-database"
+      },
+      "showcase": {
+        "title": "Materials table clean-up",
+        "status": "built",
+        "path": "sections/05-relational-databases/cleanup.sql",
+        "test": "test/section-05-sql.test.js"
+      },
+      "codeGround": [
+        "altering tables and fixing data",
+        "renaming and type changes",
+        "a query script"
+      ],
+      "relevance": {
+        "en": "Real data is messy; migrations fix it without losing it."
+      },
+      "adaptation": {
+        "level": "low",
+        "note": {
+          "en": "Materials table with deliberate errors to repair."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building",
+      "overlap": {
+        "en": "Also a Relational Database V8 project (same title)."
+      }
+    },
+    {
+      "id": "rdb-guessing",
+      "section": "RDB",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Number Guessing Game",
+        "block": "lab-number-guessing-game"
+      },
+      "showcase": {
+        "title": "Scoring game with stored results",
+        "status": "built",
+        "path": "sections/05-relational-databases/scoring_game.sql",
+        "test": "test/section-05-sql.test.js"
+      },
+      "codeGround": [
+        "a script reading and writing scores",
+        "aggregates over stored results",
+        "user records"
+      ],
+      "relevance": {
+        "en": "Persisting small facts and summarising them."
+      },
+      "adaptation": {
+        "level": "low",
+        "note": {
+          "en": "Scores stored per crew member."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building",
+      "overlap": {
+        "en": "Also a Relational Database V8 project (same title)."
+      }
+    },
+    {
+      "id": "beda-prime-module",
+      "section": "BEDA",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Prime Number Checker Module",
+        "block": "lab-prime-number-checker-module"
+      },
+      "showcase": {
+        "title": "Workshop utility module",
+        "status": "built",
+        "path": "sections/06-back-end-apis/prime.js",
+        "page": "06-back-end-apis/api-reference/",
+        "test": "test/section-06-api.test.js"
+      },
+      "codeGround": [
+        "module exports",
+        "pure functions and unit tests",
+        "npm-style packaging"
+      ],
+      "relevance": {
+        "en": "Small, tested, reusable modules are how big systems stay maintainable."
+      },
+      "adaptation": {
+        "level": "low",
+        "note": {
+          "en": "Already demonstrated in this repository (numbers.js)."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "beda-profile",
+      "section": "BEDA",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Personal Profile App",
+        "block": "lab-personal-profile-app"
+      },
+      "showcase": {
+        "title": "Crew profile page service",
+        "status": "built",
+        "path": "sections/06-back-end-apis/app.js",
+        "page": "06-back-end-apis/api-reference/",
+        "test": "test/section-06-api.test.js"
+      },
+      "codeGround": [
+        "Express routing",
+        "serving HTML",
+        "route parameters"
+      ],
+      "relevance": {
+        "en": "The shape of a web server: route in, response out."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Crew profiles with synthetic people."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "beda-timestamp",
+      "section": "BEDA",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Timestamp Microservice",
+        "block": "lab-timestamp-microservice"
+      },
+      "showcase": {
+        "title": "Job date service",
+        "status": "built",
+        "path": "sections/06-back-end-apis/app.js",
+        "page": "06-back-end-apis/api-reference/",
+        "test": "test/section-06-api.test.js"
+      },
+      "codeGround": [
+        "a JSON endpoint",
+        "date parsing and validation",
+        "error responses"
+      ],
+      "relevance": {
+        "en": "A tiny API with careful input handling."
+      },
+      "adaptation": {
+        "level": "low",
+        "note": {
+          "en": "Dates for job scheduling. Demonstrated in this repository's date demo."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building",
+      "overlap": {
+        "en": "Also a Back End Development and APIs V8 project (same title; tests unverified)."
+      }
+    },
+    {
+      "id": "beda-chat",
+      "section": "BEDA",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Chat App",
+        "block": "lab-chat-app"
+      },
+      "showcase": {
+        "title": "Crew chat",
+        "status": "built",
+        "path": "sections/06-back-end-apis/chat-handshake.js",
+        "page": "06-back-end-apis/api-reference/",
+        "test": "test/section-06-api.test.js"
+      },
+      "codeGround": [
+        "WebSockets",
+        "broadcast and message framing",
+        "connection state"
+      ],
+      "relevance": {
+        "en": "Real time: the server pushes, the client does not poll."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Crew chat with synthetic messages. Demonstrated in this repository's websocket demo."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    },
+    {
+      "id": "beda-watchlist",
+      "section": "BEDA",
+      "origin": "v9",
+      "fcc": {
+        "title": "Build a Family Movie Watchlist API",
+        "block": "lab-family-movie-watchlist-api"
+      },
+      "showcase": {
+        "title": "Tool-lending API",
+        "status": "built",
+        "path": "sections/06-back-end-apis/app.js",
+        "page": "06-back-end-apis/api-reference/",
+        "test": "test/section-06-api.test.js"
+      },
+      "codeGround": [
+        "REST resources and status codes",
+        "authentication and roles",
+        "validation and persistence"
+      ],
+      "relevance": {
+        "en": "A small service that lists, adds, changes and removes records, and checks who is allowed to do what. This is the shape of many real back-end tasks."
+      },
+      "adaptation": {
+        "level": "medium",
+        "note": {
+          "en": "Lending a tool to a crew member instead of watching a movie."
+        }
+      },
+      "groundBasis": "title and general knowledge only; check the fcc lab text before building"
+    }
+  ]
+}
